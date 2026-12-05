@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-05",
+  "date": "2026-12-05",
+  "title": "Early December 2026: SIGGRAPH Asia, wings, shared breath, Yuasa",
+  "title_zh": "2026 年 12 月初：SIGGRAPH Asia、翅膀、共同的呼吸与汤浅泰雄",
+  "summary": "Works that appeared since late November: from SIGGRAPH Asia 2026, a VR reading of Zhuangzi set to guzheng, an inflatable suit for reliving a baby's body, avatar bodies whose material you can feel and a human–robot dance duet; Joakinator turning muscle tension into sound (ACII 2026), virtual wings moved by the belly, a sleeve that lets an esports team breathe together, and new philosophy on Merleau-Ponty with Yuasa Yasuo, the body in early China and Greece, trans phenomenology and Miriam Kyselo's The Relational Mind.",
+  "summary_zh": "11 月下旬以来出现的作品：来自 SIGGRAPH Asia 2026 的随古筝展开的庄子 VR、让人重历婴儿身体的充气服、能感到材质的虚拟化身身体，以及一段人与机器人的双人舞；把肌肉张力变成声音的 Joakinator（ACII 2026）、用腹部扇动的虚拟翅膀、让电竞队伍一起呼吸的袖套；还有新的哲学著述：梅洛-庞蒂与汤浅泰雄、早期中国与希腊的身体观、跨性别现象学，以及 Miriam Kyselo 的《The Relational Mind》。",
+  "batches": ["latest-2026-12"]
+ },
+ {
   "id": "2026-11-23",
   "date": "2026-11-23",
   "title": "November 2026: heartbeats in AI, breath in VR, tai chi in AR",

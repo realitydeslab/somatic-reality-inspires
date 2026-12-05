@@ -1,0 +1,1495 @@
+{
+ "batch": "latest-2026-12",
+ "creators": [
+  {
+   "id": "jiaxin-he",
+   "name": "Jiaxin He",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Communication University of China",
+   "role_zh": "中国传媒大学研究者",
+   "based": "Beijing, CN",
+   "based_zh": "北京，中国",
+   "bio": "Designer-researcher working on VR experiences that join music, movement and Chinese philosophy.",
+   "bio_zh": "设计研究者，创作把音乐、动作与中国哲学结合起来的 VR 体验。",
+   "why": "Turns Zhuangzi's thinking on bodily form into a two-stage experience the visitor moves through.",
+   "why_zh": "把庄子关于形体的思想做成一段观众亲身走过的两阶段体验。",
+   "disciplines": [
+    "design",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yusuke-kawashima",
+   "name": "Yusuke Kawashima",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, The University of Tokyo and Mitsubishi Electric",
+   "role_zh": "东京大学与三菱电机研究者",
+   "based": "Tokyo, JP",
+   "based_zh": "东京，日本",
+   "bio": "Haptics researcher working on how virtual bodies feel to the person wearing them.",
+   "bio_zh": "触觉研究者，研究虚拟身体对穿戴者本人而言是什么感觉。",
+   "why": "Asks what an avatar body is made of, and lets that material be felt at the wrist.",
+   "why_zh": "追问虚拟化身的身体由什么构成，并让这种材质在手腕上被感受到。",
+   "disciplines": [
+    "engineering",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "eveliina-toivonen",
+   "name": "Eveliina Toivonen",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, HAMK Tech, Häme University of Applied Sciences",
+   "role_zh": "海门应用科学大学 HAMK Tech 研究者",
+   "based": "Hämeenlinna, FI",
+   "based_zh": "海门林纳，芬兰",
+   "bio": "Researcher in smart textiles and wellbeing technology for teams.",
+   "bio_zh": "研究面向团队的智能纺织品与身心安适技术。",
+   "why": "Moves haptic breathing guidance from one body to a whole team breathing together.",
+   "why_zh": "把触觉呼吸引导从一个人的身体扩展到整支队伍的共同呼吸。",
+   "disciplines": [
+    "design",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yuheng-tao",
+   "name": "Yuheng Tao",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, College of Design and Engineering, National University of Singapore",
+   "role_zh": "新加坡国立大学设计与工程学院研究者",
+   "based": "Singapore, SG",
+   "based_zh": "新加坡",
+   "bio": "Researcher building soft pneumatic wearables for sport and breathing.",
+   "bio_zh": "研究用于运动与呼吸的柔性气动可穿戴设备。",
+   "why": "Cues breathing through pressure on the belly, in step with the runner's own stride.",
+   "why_zh": "用腹部的压力来提示呼吸，并与跑者自己的步频同步。",
+   "disciplines": [
+    "engineering",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "chaolu-wang",
+   "name": "Chaolu Wang",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist-researcher in dance and robotics",
+   "role_zh": "舞蹈与机器人领域的艺术研究者",
+   "based": "China",
+   "based_zh": "中国",
+   "bio": "Artist-researcher working between dance, humanoid robots and real-time visuals.",
+   "bio_zh": "艺术研究者，工作于舞蹈、人形机器人与实时影像之间。",
+   "why": "Reads a robot's malfunction on stage as a moment of intimacy between two differently built bodies.",
+   "why_zh": "把机器人在舞台上的一次故障读作两种构造不同的身体之间的亲密时刻。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "gabriela-vega",
+   "name": "Gabriela Vega",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher in human augmentation, working with Sony CSL, OIST and the Max Planck Institute for Informatics",
+   "role_zh": "人体增强研究者，与索尼计算机科学研究所、冲绳科学技术大学院大学及马克斯·普朗克信息学研究所合作",
+   "based": "Japan / Germany",
+   "based_zh": "日本 / 德国",
+   "bio": "HCI researcher studying agency in human augmentation with EMG and actuated hands.",
+   "bio_zh": "人机交互研究者，用肌电与受驱动的手研究人体增强中的能动感。",
+   "why": "Speeds up an action without taking its initiation away from the person.",
+   "why_zh": "在不夺走动作发起权的前提下让动作变得更快。",
+   "disciplines": [
+    "hci",
+    "engineering"
+   ],
+   "links": {},
+   "connected_to": [
+    "shunichi-kasahara",
+    "paul-strohmeier"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ghazal-hosseini",
+   "name": "Ghazal Hosseini",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist-researcher, Interface Cultures, University of Arts Linz and IT:U",
+   "role_zh": "林茨艺术大学 Interface Cultures 与 IT:U 艺术研究者",
+   "based": "Linz, AT",
+   "based_zh": "林茨，奥地利",
+   "bio": "Media artist building robotic works that learn from the people in front of them.",
+   "bio_zh": "媒体艺术家，创作向面前的人学习的机器人作品。",
+   "why": "Lets a robot's movement be shaped by the visitor's visible feelings, closing a loop between the two.",
+   "why_zh": "让机器人的动作被观众流露出的情绪塑造，在两者之间闭合出一个回路。",
+   "disciplines": [
+    "art",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "liaoruo-liu",
+   "name": "Liaoruo Liu",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Beijing Normal University",
+   "role_zh": "北京师范大学研究者",
+   "based": "Beijing, CN",
+   "based_zh": "北京，中国",
+   "bio": "Designer working on immersive translations of Chinese intangible cultural heritage.",
+   "bio_zh": "设计者，从事中国非物质文化遗产的沉浸式转译。",
+   "why": "Has visitors enter a legend through Peking Opera hand gestures and voice rather than by watching it.",
+   "why_zh": "让观众通过京剧手势与唱念进入一个传说，而不是旁观它。",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "taisuke-murakami",
+   "name": "Taisuke Murakami",
+   "name_zh": "村上泰介",
+   "kind": "person",
+   "role": "Professor, Department of Creation and Representation, Aichi Shukutoku University",
+   "role_zh": "爱知淑德大学创造表现学系教授",
+   "based": "Nagakute, JP",
+   "based_zh": "长久手，日本",
+   "bio": "Media artist and researcher who builds XR works about infant perception and the body.",
+   "bio_zh": "媒体艺术家与研究者，创作关于婴儿知觉与身体的 XR 作品。",
+   "why": "Changes the adult body's proportions and posture so that a baby's world can be approached from inside.",
+   "why_zh": "改变成年人身体的比例与姿态，让人从内部去接近婴儿的世界。",
+   "disciplines": [
+    "art",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tian-zhao",
+   "name": "Tian Zhao",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, School of Arts and Communication, Beijing Normal University",
+   "role_zh": "北京师范大学艺术与传媒学院研究者",
+   "based": "Beijing, CN",
+   "based_zh": "北京，中国",
+   "bio": "Designer working on augmented reality for autistic children.",
+   "bio_zh": "设计者，为孤独症儿童做增强现实设计。",
+   "why": "Treats emotion as something a child can hold, feel on the body and pass on, not a face to label.",
+   "why_zh": "把情绪当作孩子可以拿在手里、在身上感受并传递的东西，而不是一张要贴标签的脸。",
+   "disciplines": [
+    "design",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "romman-jahandideh",
+   "name": "Romman Jahandideh",
+   "name_zh": "",
+   "kind": "person",
+   "role": "HCI researcher, working with Simon Fraser University and Politecnico di Torino",
+   "role_zh": "人机交互研究者，与西蒙菲莎大学及都灵理工大学合作",
+   "based": "Canada / Italy",
+   "based_zh": "加拿大 / 意大利",
+   "bio": "HCI researcher working on physiological cues for remote teamwork.",
+   "bio_zh": "人机交互研究者，研究远程协作中的生理线索。",
+   "why": "Gives remote teammates back a sense of each other's strain without naming an emotion.",
+   "why_zh": "让远程队友重新感到彼此的吃力，却不给情绪贴标签。",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "joaquin-diaz-duran",
+   "name": "Joaquín R. Díaz Durán",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher and musician, Universidad Carlos III de Madrid",
+   "role_zh": "马德里卡洛斯三世大学研究者、音乐人",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Musician and HCI researcher who built Joakinator, a wearable that turns muscle activity into sound.",
+   "bio_zh": "音乐人与人机交互研究者，制作了把肌肉活动变成声音的可穿戴装置 Joakinator。",
+   "why": "Shows that hearing your own muscle tone can turn attention inward rather than outward to performance.",
+   "why_zh": "表明听见自己的肌张力会把注意力引向内部，而不是引向表演。",
+   "disciplines": [
+    "hci",
+    "dance"
+   ],
+   "links": {},
+   "connected_to": [
+    "laia-turmo-vidal",
+    "elena-marquez-segura",
+    "ana-tajadura-jimenez"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "kenta-tanizawa",
+   "name": "Kenta Tanizawa",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Haptics researcher, working with Kyushu University and Ritsumeikan University",
+   "role_zh": "触觉研究者，与九州大学及立命馆大学合作",
+   "based": "Japan",
+   "based_zh": "日本",
+   "bio": "Haptics researcher working on body extensions in XR.",
+   "bio_zh": "触觉研究者，研究 XR 中的身体延伸。",
+   "why": "Builds the feeling of having wings from belly-muscle effort, skin stretch and vibration.",
+   "why_zh": "用腹肌的用力、皮肤拉伸与振动搭建出“长了翅膀”的感觉。",
+   "disciplines": [
+    "engineering",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yunsun-shim",
+   "name": "Yunsun Shim",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Design researcher, South Korea",
+   "role_zh": "韩国设计研究者",
+   "based": "South Korea",
+   "based_zh": "韩国",
+   "bio": "Design researcher working on breathing interfaces in virtual reality.",
+   "bio_zh": "设计研究者，研究虚拟现实中的呼吸界面。",
+   "why": "Applies somaesthetics to move breath pacing away from numbers toward a surrounding atmosphere.",
+   "why_zh": "用身体美学把呼吸节奏的引导从数字转向环绕身体的氛围。",
+   "disciplines": [
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "maria-del-carmen-lopez-saenz",
+   "name": "María del Carmen López Sáenz",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Professor of Philosophy, UNED (National Distance Education University)",
+   "role_zh": "西班牙国立远程教育大学哲学教授",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Phenomenologist and Merleau-Ponty scholar.",
+   "bio_zh": "现象学家，梅洛-庞蒂研究者。",
+   "why": "Brings Merleau-Ponty and Yuasa Yasuo into dialogue on body-mind unity.",
+   "why_zh": "让梅洛-庞蒂与汤浅泰雄就身心一如展开对话。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "lisa-raphals",
+   "name": "Lisa Raphals",
+   "name_zh": "瑞丽",
+   "kind": "person",
+   "role": "Professor of Chinese and Comparative Literature, University of California, Riverside",
+   "role_zh": "加州大学河滨分校中国文学与比较文学教授",
+   "based": "Riverside, US",
+   "based_zh": "河滨，美国",
+   "bio": "Scholar of early Chinese and ancient Greek thought.",
+   "bio_zh": "早期中国与古希腊思想研究者。",
+   "why": "Compares how \"the body\" first became a concept in China and in Greece.",
+   "why_zh": "比较“身体”在中国与希腊最初如何成为一个概念。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "miriam-kyselo",
+   "name": "Miriam Kyselo",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Philosopher and cognitive scientist",
+   "role_zh": "哲学家、认知科学家",
+   "based": "Norway",
+   "based_zh": "挪威",
+   "bio": "Philosopher of mind working on enactive accounts of the self.",
+   "bio_zh": "心灵哲学家，研究关于自我的生成主义理论。",
+   "why": "Argues that the self is made in relations with others, not before them.",
+   "why_zh": "主张自我是在与他人的关系中形成的，而不是先于关系存在。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "esteban-andres-garcia",
+   "name": "Esteban Andrés García",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, CONICET and Universidad de Buenos Aires",
+   "role_zh": "阿根廷国家科学技术研究理事会与布宜诺斯艾利斯大学研究者",
+   "based": "Buenos Aires, AR",
+   "based_zh": "布宜诺斯艾利斯，阿根廷",
+   "bio": "Phenomenologist working on Merleau-Ponty, the body and gender.",
+   "bio_zh": "现象学家，研究梅洛-庞蒂、身体与性别。",
+   "why": "Shows what trans studies has drawn from first-person bodily experience and what questions that raises.",
+   "why_zh": "梳理跨性别研究从第一人称身体经验中汲取了什么，以及由此带来的问题。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "samory-houzangbe",
+   "name": "Samory Houzangbe",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, CHU Sainte-Justine Research Center",
+   "role_zh": "圣朱斯汀大学医院研究中心研究者",
+   "based": "Montréal, CA",
+   "based_zh": "蒙特利尔，加拿大",
+   "bio": "VR researcher working with rehabilitation teams and young people with motor disabilities.",
+   "bio_zh": "虚拟现实研究者，与康复团队及有运动障碍的青少年合作。",
+   "why": "Tests whether dancing together in social VR is safe, accessible and enjoyable for these young people.",
+   "why_zh": "检验在社交 VR 里一起跳舞对这些青少年是否安全、可及而且有乐趣。",
+   "disciplines": [
+    "health",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "casondra-sobieralski",
+   "name": "Casondra Sobieralski",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and game designer",
+   "role_zh": "艺术家、游戏设计师",
+   "based": "United States",
+   "based_zh": "美国",
+   "bio": "Artist-researcher making VR works that link ecology, myth and mind-body care.",
+   "bio_zh": "艺术研究者，创作把生态、神话与身心照护联系起来的 VR 作品。",
+   "why": "Uses the player's breath as the interface for healing a sea and calming oneself.",
+   "why_zh": "把玩家的呼吸当作疗愈海洋、安顿自己的界面。",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "jiaxin-he--within-and-beyond-form",
+   "creator_ids": [
+    "jiaxin-he"
+   ],
+   "title": "Within and Beyond Form",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "movement",
+    "voice-sound",
+    "vibration"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "movement-expression"
+   ],
+   "kind": "artwork",
+   "description": "A two-stage VR experience that interprets Zhuangzi's relation between what lies within form and beyond form: the visitor first grounds themselves through hand movement, then the world grows around them in time with a guzheng performance.",
+   "description_zh": "一段分为两个阶段的 VR 体验，诠释庄子“形之内”与“形之外”的关系：观众先通过手的动作安住于自己的身体，随后世界随着一段古筝演奏在周围生长开来。",
+   "idea_en": "A philosophical idea about the body can organise an experience in time: first settle in the body, then let perception widen beyond it.",
+   "idea_zh": "一个关于身体的哲学观念可以用来安排体验的时间顺序：先安住于身体，再让知觉越出身体之外。",
+   "method": "Unreal Engine 5 on Meta Quest 2; hand trajectories are recorded, and AI-assisted annotation of prerecorded guzheng audio by register drives procedural visuals, spatial audio, lighting and controller haptics; shown to 20 exhibition visitors.",
+   "method_zh": "基于 Unreal Engine 5 与 Meta Quest 2；系统记录手的轨迹，并用 AI 辅助为预录古筝音频按高、中、低音区做时间标注，以此驱动程序化视觉、空间音频、灯光与手柄触觉；曾在展览中由 20 位观众体验。",
+   "keywords": [
+    "Zhuangzi",
+    "guzheng",
+    "VR",
+    "Chinese philosophy",
+    "SIGGRAPH Asia"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829333.3847939",
+    "doi": "10.1145/3829333.3847939",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Posters",
+    "title": "Within and Beyond Form: Embodying Zhuangzi’s Body Dialectic through a Guzheng-Synchronized VR Experience"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "yusuke-kawashima--avatarfeel",
+   "creator_ids": [
+    "yusuke-kawashima"
+   ],
+   "title": "AvatarFeel",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [],
+   "modalities": [
+    "vibration",
+    "touch"
+   ],
+   "lenses": [
+    "extended-body",
+    "touching-back"
+   ],
+   "kind": "prototype",
+   "description": "A VR demonstration in which what you feel on contact depends on the body you are wearing: touching the same object, a metal avatar body keeps ringing at the wrist after release while a skin body falls silent at once.",
+   "description_zh": "一个 VR 演示：接触时的感觉取决于你“穿着”的身体。触碰同一件物体，金属化身的身体在松手后仍在手腕处余振，而皮肤的身体立刻安静下来。",
+   "idea_en": "Haptics usually tells you what you touch; it can also tell you what you yourself are made of.",
+   "idea_zh": "触觉反馈通常告诉你碰到了什么；它也可以告诉你，你自己是由什么构成的。",
+   "method": "Two vibrotactile channels: an object channel on the back of the hand and an avatar channel at the wrist that renders the worn body's material, in a three-minute booth experience without new hardware.",
+   "method_zh": "两个振动触觉通道：手背上的“物体通道”与手腕上的“化身通道”，后者呈现所穿戴身体的材质；整个体验约三分钟，不需要新硬件。",
+   "keywords": [
+    "avatar",
+    "haptics",
+    "virtual body",
+    "materiality",
+    "SIGGRAPH Asia"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829251.3839415",
+    "doi": "10.1145/3829251.3839415",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Emerging Technologies",
+    "title": "AvatarFeel: Avatar-Conditioned Haptics and the Felt Materiality of Virtual Bodies"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "eveliina-toivonen--ripple",
+   "creator_ids": [
+    "eveliina-toivonen"
+   ],
+   "title": "Ripple",
+   "year": 2026,
+   "field": "social",
+   "sub": "synchrony",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "breath",
+    "vibration"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "touching-back",
+    "attunement"
+   ],
+   "kind": "prototype",
+   "description": "A smart textile sleeve gives every member of an esports team the same tactile breathing rhythm at the same moment; Counter-Strike 2 teams described it as a shared reset that brought calm, awareness of the team and a sense of connection.",
+   "description_zh": "一只智能织物袖套在同一时刻把同样的触觉呼吸节奏传给电竞队伍的每一位成员；参与研究的 CS2 队伍把它形容为一次共同的“重置”，带来平静、对队伍的觉察和彼此相连的感觉。",
+   "idea_en": "Breathing guidance felt by everyone at once becomes a team practice, not only a personal one.",
+   "idea_zh": "所有人同时感受到的呼吸引导，就不再只是个人的练习，而成了队伍的练习。",
+   "method": "Wearable sleeve with embedded electronics and a mobile app delivering synchronised haptic breathing cues; mixed-methods evaluation with surveys, interviews and physiological measures.",
+   "method_zh": "内嵌电子元件的可穿戴袖套配合手机应用，同步发出触觉呼吸提示；评估结合了问卷、访谈与生理测量。",
+   "keywords": [
+    "esports",
+    "synchronised breathing",
+    "smart textile",
+    "team",
+    "MUM"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3861188.3861211",
+    "doi": "10.1145/3861188.3861211",
+    "arxiv": "",
+    "venue": "MUM 2026",
+    "title": "Ripple: Enhancing Esports Teams’ Systems Intelligence through Haptic Breathing Guidance"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "yuheng-tao--breatho",
+   "creator_ids": [
+    "yuheng-tao"
+   ],
+   "title": "Breatho",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "breath",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "breath",
+    "shape-change",
+    "movement"
+   ],
+   "lenses": [
+    "touching-back",
+    "attunement"
+   ],
+   "kind": "prototype",
+   "description": "A waist-worn pneumatic belt for amateur runners: two soft airbags at the sides of the belly swell slowly to invite an inhale and release quickly to signal an exhale, in step with the runner's cadence.",
+   "description_zh": "一条为业余跑者设计的腰部气动腰带：腹部两侧的柔软气囊缓缓充气以引导吸气，迅速放气以提示呼气，并与跑者的步频合拍。",
+   "idea_en": "Pressure on the belly can guide breath from where breathing is felt, leaving eyes and ears free.",
+   "idea_zh": "落在腹部的压力可以从呼吸被感受到的地方引导呼吸，同时让眼睛和耳朵保持自由。",
+   "method": "Two lateral soft airbags with step-synchronised inflation and deflation, cadence-adaptive and timer modes, and a pressure display; preliminary treadmill and outdoor trials.",
+   "method_zh": "两个位于体侧的柔性气囊按步伐同步充放气，提供随步频自适应与定时两种模式，并显示实时压力；已做初步的跑步机与户外试用。",
+   "keywords": [
+    "running",
+    "pneumatic",
+    "breathing guidance",
+    "airbag",
+    "SIGGRAPH Asia"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829251.3839421",
+    "doi": "10.1145/3829251.3839421",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Emerging Technologies",
+    "title": "Demonstration of Breatho: Cadence-Synchronized Breathing Guidance for Amateur Runners"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "chaolu-wang--boundary",
+   "creator_ids": [
+    "chaolu-wang"
+   ],
+   "title": "Boundary",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "robots-drones",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "light-vision"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "more-than-human",
+    "movement-expression"
+   ],
+   "kind": "performance",
+   "description": "An intermedia dance work in which a human dancer and the humanoid robot Lingxi X2 perform inside one projected field of particles; when the dancer covered the robot's sensor with a silk scarf, its looping malfunction became the emotional turning point of the piece.",
+   "description_zh": "一部跨媒介舞蹈作品：人类舞者与人形机器人灵犀 X2 在同一片投影粒子场中共舞；当舞者用丝巾盖住机器人的传感器，它陷入循环的故障反而成了全场情感的转折点。",
+   "idea_en": "Dancing with a robot is not copying movement across bodies but negotiating between two differently built bodies.",
+   "idea_zh": "与机器人共舞不是把动作在身体之间照搬，而是在两种构造不同的身体之间协商。",
+   "method": "Kinect V2 motion capture and TouchDesigner translate both performers' movement into projected organic and geometric particles.",
+   "method_zh": "用 Kinect V2 动作捕捉与 TouchDesigner 把两位表演者的动作转化为投影中的有机与几何粒子。",
+   "keywords": [
+    "human-robot dance",
+    "humanoid robot",
+    "malfunction",
+    "intimacy",
+    "SIGGRAPH Asia"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829333.3847962",
+    "doi": "10.1145/3829333.3847962",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Posters",
+    "title": "Boundary: Veiling, Malfunction, and Emergent Intimacy in a Human–Robot Dance Duet"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "gabriela-vega--faster-than-muscle",
+   "creator_ids": [
+    "gabriela-vega",
+    "shunichi-kasahara",
+    "paul-strohmeier"
+   ],
+   "title": "Faster Than Muscle",
+   "year": 2026,
+   "field": "augmented",
+   "sub": "body-integration",
+   "also": [],
+   "modalities": [
+    "muscle",
+    "extra-body"
+   ],
+   "lenses": [
+    "extended-body"
+   ],
+   "kind": "prototype",
+   "description": "A bionic hand that starts moving about 25 milliseconds before your own hand does, triggered by the first electrical sign of your decision to move, so the action is faster yet still begun by you.",
+   "description_zh": "一只仿生手会比你自己的手早约 25 毫秒动起来，由你决定动作时最早出现的肌电信号触发；动作更快了，却仍然是你发起的。",
+   "idea_en": "Augmentation can keep the sense of agency if it acts on the body's own signal of starting, not on a prediction of what you intend.",
+   "idea_zh": "如果增强技术依据的是身体自己发出的“开始”信号，而不是对你意图的预测，能动感就可以保留。",
+   "method": "EMG detects voluntary action onset and uses the electromechanical delay between muscle activation and movement to actuate a bionic hand early.",
+   "method_zh": "用肌电检测自主动作的起始，并利用肌肉激活与实际运动之间的机电延迟，让仿生手提前启动。",
+   "keywords": [
+    "EMG",
+    "bionic hand",
+    "agency",
+    "human augmentation",
+    "SIGGRAPH Asia"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829251.3839404",
+    "doi": "10.1145/3829251.3839404",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Emerging Technologies",
+    "title": "Faster Than Muscle: Human-in-the-Loop Action Acceleration bypasses Muscle Delay via a Bionic Hand"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "ghazal-hosseini--feel-back-loop",
+   "creator_ids": [
+    "ghazal-hosseini"
+   ],
+   "title": "Feel.Back.Loop",
+   "year": 2025,
+   "field": "affect",
+   "sub": "affective-loops",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "movement",
+    "light-vision"
+   ],
+   "lenses": [
+    "affective-loop",
+    "more-than-human"
+   ],
+   "kind": "artwork",
+   "description": "A robotic tail with a camera watches visitors' faces and learns how to move from them: smiles and surprise reward a movement, sadness, fear and anger discourage it, and people come to see intention and animal character in what it does.",
+   "description_zh": "一条带摄像头的机器人尾巴注视着观众的脸，并从中学习如何摆动：微笑与惊讶会奖励某个动作，悲伤、恐惧与愤怒则会抑制它；人们渐渐在它的举动里看出了意图和动物般的性格。",
+   "idea_en": "When a machine's movement is trained by our expressions, feeling becomes something produced between the two bodies.",
+   "idea_zh": "当机器的动作由我们的表情训练出来，情感就成了在两个身体之间产生的东西。",
+   "method": "Facial expression recognition feeds a Q-learning policy over movement primitives with learnable amplitude; shown at Ars Electronica Festival 2025 and studied with thirteen participants.",
+   "method_zh": "面部表情识别的结果输入一个 Q 学习策略，在带可学习幅度的动作基元之间选择；曾在 2025 年 Ars Electronica 艺术节展出，并有十三位参与者的用户研究。",
+   "keywords": [
+    "robotic tail",
+    "reinforcement learning",
+    "facial expression",
+    "robotic art",
+    "Ars Electronica"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3840416.3840420",
+    "doi": "10.1145/3840416.3840420",
+    "arxiv": "",
+    "venue": "Expanded 2026",
+    "title": "Feel.Back.Loop: Affective Co-Adaptation between Humans and Embodied Intelligent Systems through Reinforcement Learning"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [
+    "Ars Electronica Festival 2025"
+   ]
+  },
+  {
+   "id": "liaoruo-liu--ebb-within",
+   "creator_ids": [
+    "liaoruo-liu"
+   ],
+   "title": "Ebb Within",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "voice-sound",
+    "movement"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "movement-expression"
+   ],
+   "kind": "artwork",
+   "description": "An immersive VR work based on the Legend of the White Snake: the visitor becomes Xiaoqing and, led by a Peking Opera monologue, descends through nine ink-wash dreams, starting each interaction with a Peking Opera finger gesture.",
+   "description_zh": "一部取材于《白蛇传》的沉浸式 VR 作品：观众化身小青，在一段京剧念白的引领下穿过九个水墨写意的梦境，每一次互动都由一个京剧指法开启。",
+   "idea_en": "Heritage can be passed on by doing its gestures with your own body and turning the story inward.",
+   "idea_zh": "传统可以通过用自己的身体做出它的手势、并把故事转向内心来传承。",
+   "method": "VR with Peking Opera hand-gesture recognition, vocal delivery as dynamic soundscape, and ritual objects such as the lotus lantern and oil-paper umbrella.",
+   "method_zh": "VR 中识别京剧手势，以唱念构成动态声景，并使用莲花灯、油纸伞等仪式性物件。",
+   "keywords": [
+    "Peking Opera",
+    "White Snake",
+    "VR",
+    "ritual",
+    "intangible cultural heritage"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829342.3838206",
+    "doi": "10.1145/3829342.3838206",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 XR",
+    "title": "Ebb Within: Weaving the White Snake and Peking Opera into an Embodied Inner Tidal Soundscape Ritual"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "taisuke-murakami--primordial-reality",
+   "creator_ids": [
+    "taisuke-murakami"
+   ],
+   "title": "Primordial Reality",
+   "year": 2025,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [],
+   "modalities": [
+    "shape-change",
+    "posture-balance",
+    "light-vision"
+   ],
+   "lenses": [
+    "estrangement",
+    "first-person"
+   ],
+   "kind": "artwork",
+   "description": "Visitors put on an inflatable bodysuit with an infant's proportions and enter VR at baby scale, so that vision, posture and movement are all changed at once.",
+   "description_zh": "观众穿上一套按婴儿身体比例制作的充气服，并以婴儿的尺度进入 VR，视觉、姿态与动作同时被改变。",
+   "idea_en": "Constraining the adult body is a way to approach another body's world; the work says it approaches infant experience and does not reproduce it.",
+   "idea_zh": "约束成年人的身体，是接近另一个身体的世界的一种办法；作品说明它是在接近婴儿的体验，而不是复制。",
+   "method": "Baby-scale VR combined with an infant-proportioned inflatable suit, based on measured data and refined through public exhibitions.",
+   "method_zh": "把婴儿尺度的 VR 与婴儿比例的充气服结合，依据实测数据制作，并在公开展览中不断改进。",
+   "keywords": [
+    "infant",
+    "inflatable suit",
+    "XR",
+    "body scale",
+    "SIGGRAPH Asia"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829342.3838198",
+    "doi": "10.1145/3829342.3838198",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 XR",
+    "title": "Primordial Reality: A Publicly Developed Embodied XR Experience for Reliving a Baby’s Mind and Body"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "tian-zhao--parcels-from-the-lonely-planet",
+   "creator_ids": [
+    "tian-zhao"
+   ],
+   "title": "Parcels from the Lonely Planet",
+   "year": 2026,
+   "field": "care",
+   "sub": "neuro-motor",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "touch",
+    "vibration"
+   ],
+   "lenses": [
+    "affective-loop",
+    "care-healing"
+   ],
+   "kind": "prototype",
+   "description": "An augmented reality storyworld for autistic children in which emotions are parcels that can be opened, touched, changed and handed on, with hand-drawn scenes, gestures and vibration worn on the body.",
+   "description_zh": "一个为孤独症儿童设计的增强现实故事世界：情绪是一个个包裹，可以打开、触摸、改变并传给别人，配有手绘场景、手势互动和穿在身上的振动反馈。",
+   "idea_en": "Emotional learning can start from sensation and handling, not from labelling faces.",
+   "idea_zh": "情绪的学习可以从感觉与动手开始，而不是从给表情贴标签开始。",
+   "method": "AR glasses and mobile AR cards share one parcel-based interaction grammar with gesture input, spatial audiovisual responses and body-worn vibrotactile feedback.",
+   "method_zh": "AR 眼镜与手机 AR 卡片共用一套以包裹为中心的交互语法，包含手势输入、空间视听反馈和穿戴式振动反馈。",
+   "keywords": [
+    "autism",
+    "augmented reality",
+    "emotion",
+    "vibrotactile",
+    "children"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3829333.3847899",
+    "doi": "10.1145/3829333.3847899",
+    "arxiv": "",
+    "venue": "SIGGRAPH Asia 2026 Posters",
+    "title": "Parcels from the Lonely Planet: Affective Weaving through Embodied Augmented Reality"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "romman-jahandideh--reading-a-remote-teammates-body",
+   "creator_ids": [
+    "romman-jahandideh"
+   ],
+   "title": "Reading a Remote Teammate's Body",
+   "year": 2026,
+   "field": "social",
+   "sub": "synchrony",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "heartbeat"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "body-data"
+   ],
+   "kind": "prototype",
+   "description": "A remote teammate's heart rate and heart rate variability appear as one animated halo in a game display, read against that person's own baseline and without any emotion label; teams responded to a struggling teammate about four seconds sooner.",
+   "description_zh": "远程队友的心率与心率变异性在游戏界面里显示为一个会动的光环，以这个人自己的基线为参照，不贴任何情绪标签；队伍对吃力的队友的支援快了约四秒。",
+   "idea_en": "A bodily cue can be shared as an ambient presence that leaves interpretation to the teammate.",
+   "idea_zh": "身体线索可以作为一种环境式的存在被分享，把解读留给队友自己。",
+   "method": "Apple Watch sensing; pulse, brightness and expansion of the halo encode heart rate and ring coherence encodes variability; a recognition study (N = 36) and a study with 12 three-player teams.",
+   "method_zh": "用 Apple Watch 采集数据；光环的脉动、亮度与扩张表示心率，环的整齐程度表示心率变异性；包含一项辨识研究（36 人）和一项 12 支三人队伍的研究。",
+   "keywords": [
+    "shared biosignals",
+    "heart rate",
+    "remote teamwork",
+    "ambient display",
+    "ISS"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3845796.3859311",
+    "doi": "10.1145/3845796.3859311",
+    "arxiv": "",
+    "venue": "ISS 2026 Companion",
+    "title": "Reading a Remote Teammate's Body: A Body-Worn Sensing Interface for Group Coordination in a Distributed Interactive Space"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "joaquin-diaz-duran--joakinator-hearing-the-invisible",
+   "creator_ids": [
+    "joaquin-diaz-duran",
+    "laia-turmo-vidal",
+    "elena-marquez-segura",
+    "ana-tajadura-jimenez"
+   ],
+   "title": "Hearing the Invisible (Joakinator)",
+   "year": 2026,
+   "field": "affect",
+   "sub": "interoception",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "muscle",
+    "voice-sound",
+    "pain-interoception"
+   ],
+   "lenses": [
+    "attunement",
+    "body-data",
+    "first-person"
+   ],
+   "kind": "prototype",
+   "description": "Joakinator is a wearable that turns muscle tension into sound. Used in workshops with dancers, visual artists, musicians and researchers, it did less to produce new movement than to make people notice their own tension, release and mood.",
+   "description_zh": "Joakinator 是一件把肌肉张力变成声音的可穿戴装置。在与舞者、视觉艺术家、音乐人和研究者的工作坊中，它带来的主要不是新的动作，而是让人注意到自己的紧张、放松与情绪。",
+   "idea_en": "Sonifying muscle tone works as a way of perceiving oneself: sound directs attention to inner sensation.",
+   "idea_zh": "把肌张力变成声音，是一种感知自己的方式：声音把注意力引向内在的感觉。",
+   "method": "Wearable with EMG and force-sensing resistors, with machine learning mapping muscle activity to sound; workshops in 2023–2024 within the BODYinTRANSIT project combined somatic practices, situated sound and body maps.",
+   "method_zh": "可穿戴装置结合肌电与压力传感电阻，用机器学习把肌肉活动映射为声音；2023 至 2024 年在 BODYinTRANSIT 项目中举办的工作坊结合了身体修习、情境声音与身体地图。",
+   "keywords": [
+    "EMG sonification",
+    "Joakinator",
+    "BODYinTRANSIT",
+    "body maps",
+    "interoception"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/acii71584.2026.11799244",
+    "doi": "10.1109/acii71584.2026.11799244",
+    "arxiv": "",
+    "venue": "ACII 2026",
+    "title": "Hearing the Invisible: Affective Bodily Awareness through EMG Sonification and Situated Sound with Joakinator"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "kenta-tanizawa--virtual-wing-embodiment",
+   "creator_ids": [
+    "kenta-tanizawa"
+   ],
+   "title": "Virtual-Wing Embodiment",
+   "year": 2026,
+   "field": "augmented",
+   "sub": "extra-limbs",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "extra-body",
+    "muscle",
+    "vibration"
+   ],
+   "lenses": [
+    "extended-body",
+    "touching-back"
+   ],
+   "kind": "prototype",
+   "description": "People in VR flap a pair of wings by tensing their belly muscles, feel skin stretch at the waist as the wings move and vibration when they touch something; the wings felt most like their own when each kind of feedback matched its own wing event.",
+   "description_zh": "人们在 VR 里通过绷紧腹肌来扇动一对翅膀，翅膀运动时腰部有皮肤拉伸感，翅膀碰到东西时有振动；当每种反馈各自对应翅膀的相应事件时，翅膀最像自己的。",
+   "idea_en": "A new body part feels like yours when effort, movement and contact each get their own bodily cue.",
+   "idea_zh": "当用力、运动与接触各自得到相应的身体线索时，一个新的身体部位才会像是你自己的。",
+   "method": "Wearable combining EMG of the rectus abdominis under isometric contraction with skin-stretch and vibrotactile actuators at the waist; user studies on wing placement and haptic mapping.",
+   "method_zh": "可穿戴设备结合腹直肌等长收缩的肌电输入，以及腰部的皮肤拉伸与振动触觉执行器；用户研究考察了翅膀的位置与触觉映射。",
+   "keywords": [
+    "virtual wings",
+    "body extension",
+    "skin stretch",
+    "EMG",
+    "body ownership"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/frvir.2026.1898599",
+    "doi": "10.3389/frvir.2026.1898599",
+    "arxiv": "",
+    "venue": "Frontiers in Virtual Reality",
+    "title": "Virtual-wing embodiment through event-specific multimodal haptic feedback"
+   },
+   "source_url": "https://www.frontiersin.org/articles/10.3389/frvir.2026.1898599/full",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g001.webp",
+    "https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g002.webp"
+   ]
+  },
+  {
+   "id": "yunsun-shim--quantification-to-atmosphere",
+   "creator_ids": [
+    "yunsun-shim"
+   ],
+   "title": "From Quantification to Atmosphere",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "breath",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "breath",
+    "light-vision"
+   ],
+   "lenses": [
+    "attunement",
+    "body-data"
+   ],
+   "kind": "paper",
+   "description": "A somaesthetic design framework for breath pacing in VR with three principles: render breath as organic form instead of numbers, offer a steady six-breaths-per-minute rhythm to follow instead of mirroring the body, and surround the person with the cue instead of placing it in front as an object.",
+   "description_zh": "一个用于 VR 呼吸节奏引导的身体美学设计框架，包含三条原则：把呼吸呈现为有机的形态而不是数字；提供每分钟六次的稳定节奏供人跟随，而不是镜像身体；让提示环绕着人，而不是作为一个物件摆在面前。",
+   "idea_en": "Biofeedback can be something you dwell in, not a reading you inspect.",
+   "idea_zh": "生物反馈可以是你身处其中的东西，而不是一个供你查看的读数。",
+   "method": "Design principles of pre-symbolic abstraction, rhythmic scaffolding and atmospheric enclosure, implemented in a VR prototype with an egocentric layout.",
+   "method_zh": "三条设计原则：前符号的抽象、节律支架与氛围包裹，并在一个以自我为中心布局的 VR 原型中实现。",
+   "keywords": [
+    "somaesthetics",
+    "breath pacing",
+    "VR",
+    "biofeedback",
+    "atmosphere"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.15187/adr.2026.11.39.4.135",
+    "doi": "10.15187/adr.2026.11.39.4.135",
+    "arxiv": "",
+    "venue": "Archives of Design Research 39(4)",
+    "title": "From Quantification to Atmosphere: A Somaesthetic Design Framework for Atmospheric Pacing Interfaces in VR"
+   },
+   "source_url": "https://aodr.org/_common/do.php?a=full&b=12&bidx=4605&aidx=51637",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "maria-del-carmen-lopez-saenz--lived-body-merleau-ponty-yuasa",
+   "creator_ids": [
+    "maria-del-carmen-lopez-saenz"
+   ],
+   "title": "Lived Body: Maurice Merleau-Ponty and Yasuo Yuasa",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "east-asian-thought",
+   "also": [],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "A comparative study that reads Merleau-Ponty beside Yuasa Yasuo: it sets Nishida's acting intuition next to Merleau-Ponty's bodily reflection, follows Yuasa's reading of the body schema, and notes that for Yuasa body-mind unity is an achievement, not a given.",
+   "description_zh": "一篇把梅洛-庞蒂与汤浅泰雄放在一起读的比较研究：把西田的“行为的直观”与梅洛-庞蒂的身体性反思并置，追踪汤浅对身体图式的解读，并指出在汤浅那里，身心一如是修成的，而不是既定的。",
+   "idea_en": "Body-mind unity can be described, as phenomenology does, and also cultivated, as Yuasa insists.",
+   "idea_zh": "身心一如既可以像现象学那样被描述，也可以像汤浅坚持的那样被修养出来。",
+   "method": "Comparative phenomenological analysis of texts by Merleau-Ponty, Nishida and Yuasa, with attention to the body schema in current neuroscience.",
+   "method_zh": "对梅洛-庞蒂、西田与汤浅文本的比较现象学分析，并关注身体图式在当代神经科学中的运用。",
+   "keywords": [
+    "Merleau-Ponty",
+    "Yuasa Yasuo",
+    "body schema",
+    "acting intuition",
+    "Japanese philosophy"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1353/jjp.2027.a1008687",
+    "doi": "10.1353/jjp.2027.a1008687",
+    "arxiv": "",
+    "venue": "Journal of Japanese Philosophy",
+    "title": "Lived Body: Maurice Merleau-Ponty and Yasuo Yuasa: A Comparative Phenomenological Approach"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "lisa-raphals--invention-of-the-body-china-greece",
+   "creator_ids": [
+    "lisa-raphals"
+   ],
+   "title": "Comparative Perspectives on Embodiment: The Invention of the Body in China and Greece",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "east-asian-thought",
+   "also": [],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "body-politics"
+   ],
+   "kind": "paper",
+   "description": "The body became an explicit concept in fifth-century Greece (sōma) and fourth-century China (xing, ti, shen), but with different concerns: Chinese self-cultivation and ritual texts on one side, and on the other a Greek history in which the body was taken up into accounts of the soul.",
+   "description_zh": "“身体”在公元前五世纪的希腊（sōma）与公元前四世纪的中国（形、体、身）分别成为明确的概念，但关切各不相同：一边是中国的修身与礼仪文献，另一边是希腊那段把身体纳入灵魂论述的历史。",
+   "idea_en": "The word soma has a history; early Chinese texts offer other ways of dividing up what a body is.",
+   "idea_zh": "“soma”这个词有它自己的历史；早期中国文献提供了划分“身体是什么”的其他方式。",
+   "method": "Close reading of Chinese texts from the fourth to second centuries BCE and Greek texts from Homer to Plato.",
+   "method_zh": "细读公元前四至前二世纪的中国文献，以及从荷马到柏拉图的希腊文献。",
+   "keywords": [
+    "sōma",
+    "xing",
+    "ti",
+    "shen",
+    "self-cultivation",
+    "comparative philosophy"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1353/pew.2026.a1008665",
+    "doi": "10.1353/pew.2026.a1008665",
+    "arxiv": "",
+    "venue": "Philosophy East and West",
+    "title": "Comparative Perspectives on Embodiment: The Invention of the Body in China and Greece"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "miriam-kyselo--the-relational-mind",
+   "creator_ids": [
+    "miriam-kyselo"
+   ],
+   "title": "The Relational Mind: An Enactive Theory of the Self",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "enactive",
+   "also": [],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "body-mind-unity"
+   ],
+   "kind": "publication",
+   "description": "A book that challenges the view that the self exists before its social relations and presents the self as an interface that is made and kept up with others.",
+   "description_zh": "这本书质疑“自我先于社会关系而存在”的看法，把自我呈现为一个与他人共同形成并共同维持的界面。",
+   "idea_en": "If the self is enacted between people, designing for one body always involves the others it is in relation with.",
+   "idea_zh": "如果自我是在人与人之间生成的，那么为一个身体做设计，总是牵涉到与它相关的其他身体。",
+   "method": "Philosophical argument within the enactive approach to cognition.",
+   "method_zh": "在认知的生成主义进路之内展开的哲学论证。",
+   "keywords": [
+    "enactivism",
+    "self",
+    "social cognition",
+    "MIT Press"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.7551/mitpress/16111.001.0001",
+    "doi": "10.7551/mitpress/16111.001.0001",
+    "arxiv": "",
+    "venue": "MIT Press",
+    "title": "The Relational Mind"
+   },
+   "source_url": "https://mitpress.mit.edu/9780262056984/the-relational-mind/",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://images2.penguinrandomhouse.com/smedia/9780262056984"
+   ]
+  },
+  {
+   "id": "esteban-andres-garcia--trans-phenomenologies",
+   "creator_ids": [
+    "esteban-andres-garcia"
+   ],
+   "title": "Merleau-Ponty, Trans Phenomenologies, and the Politics of Bodily Experience",
+   "year": 2026,
+   "field": "intimate",
+   "sub": "queer-trans",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma",
+    "intimate-body"
+   ],
+   "lenses": [
+    "first-person",
+    "body-politics"
+   ],
+   "kind": "paper",
+   "description": "An article on why trans studies has turned to Merleau-Ponty: his appeal to bodily experience lived in the first person offers a way to speak of transness and transition, and raises questions about first-person authority, the trans \"we\" and the phenomenological \"I\".",
+   "description_zh": "一篇讨论跨性别研究为何转向梅洛-庞蒂的文章：他诉诸第一人称亲历的身体经验，为言说跨性别与性别过渡提供了一条路径，也带出了关于第一人称权威、跨性别的“我们”与现象学的“我”的问题。",
+   "idea_en": "First-person bodily experience is a source of knowledge and also a political matter: who is believed about their own body.",
+   "idea_zh": "第一人称的身体经验是知识的来源，也是政治问题：谁关于自己身体的说法会被相信。",
+   "method": "Philosophical reading of trans phenomenological works alongside Merleau-Ponty.",
+   "method_zh": "把跨性别现象学著作与梅洛-庞蒂放在一起做哲学解读。",
+   "keywords": [
+    "trans phenomenology",
+    "Merleau-Ponty",
+    "critical phenomenology",
+    "first-person authority"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61372/puncta.v9i2.3169",
+    "doi": "10.61372/puncta.v9i2.3169",
+    "arxiv": "",
+    "venue": "Puncta: Journal of Critical Phenomenology 9(2)",
+    "title": "Merleau-Ponty, Trans Phenomenologies, and the Politics of Bodily Experience"
+   },
+   "source_url": "https://jbh.journals.villanova.edu/index.php/puncta/article/view/3169",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "samory-houzangbe--dancing-in-the-metaverse",
+   "creator_ids": [
+    "samory-houzangbe"
+   ],
+   "title": "Dancing in the Metaverse",
+   "year": 2026,
+   "field": "care",
+   "sub": "neuro-motor",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement"
+   ],
+   "lenses": [
+    "care-healing",
+    "pleasure-play",
+    "intercorporeality"
+   ],
+   "kind": "paper",
+   "description": "Adolescents with motor impairments, therapists and dance instructors danced together in VRChat, seated and standing. They rated it safe, accessible and fun and felt each other's presence, while control of the avatar body was mixed.",
+   "description_zh": "有运动障碍的青少年、治疗师与舞蹈教师在 VRChat 里一起跳舞，有坐姿也有站姿。他们认为这种体验安全、可及而且有趣，也感到了彼此的在场，但对化身身体的控制评价不一。",
+   "idea_en": "A shared virtual room can keep the group feeling of a dance class that video calls lose, if the avatar fits the body that moves it.",
+   "idea_zh": "共享的虚拟房间可以保住视频通话丢掉的舞蹈课的集体感，前提是化身与驱动它的身体相称。",
+   "method": "Cross-sectional mixed-methods study with 23 participants in six groups; two 10-minute VRChat dance sessions on Meta Quest 3, questionnaires and mini focus groups.",
+   "method_zh": "横断面的混合方法研究，23 位参与者分为六组；用 Meta Quest 3 在 VRChat 中进行两段各 10 分钟的舞蹈，辅以问卷与小型焦点小组。",
+   "keywords": [
+    "VRChat",
+    "dance",
+    "motor disabilities",
+    "rehabilitation",
+    "social VR"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/s10055-026-01547-4",
+    "doi": "10.1007/s10055-026-01547-4",
+    "arxiv": "",
+    "venue": "Virtual Reality",
+    "title": "Dancing in the metaverse: evaluating virtual reality dance experiences for youth with motor disabilities"
+   },
+   "source_url": "https://link.springer.com/article/10.1007/s10055-026-01547-4",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10055-026-01547-4/MediaObjects/10055_2026_1547_Figa_HTML.png"
+   ]
+  },
+  {
+   "id": "xinglin-sun--stitching-well-being",
+   "creator_ids": [
+    "xinglin-sun"
+   ],
+   "title": "Stitching Well-being",
+   "year": 2026,
+   "field": "methods",
+   "sub": "material-exploration",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "touch",
+    "movement"
+   ],
+   "lenses": [
+    "first-person",
+    "attunement"
+   ],
+   "kind": "prototype",
+   "description": "Eleven female STEM students lived with an Embodied Embroidery Toolkit over two five-day phases. They used repetitive stitching to steady attention, stitched bodily experience into \"somatic anchors\", and adapted the materials and optional e-textiles to their own bodies and routines.",
+   "description_zh": "十一位理工科女生在两个各为期五天的阶段里使用一套“具身刺绣工具包”。她们借重复的针脚安定注意力，把身体经验绣成“身体锚点”，并按自己的身体与日常调整材料和可选的电子织物。",
+   "idea_en": "Embodied engagement is not something a design elicits; people negotiate it themselves, so a toolkit should scaffold and leave room.",
+   "idea_zh": "身体性的投入不是设计“引发”出来的，而是人们自己协商出来的，所以工具包应当提供支架并留出余地。",
+   "method": "Exploratory design study combining interviews, journals, artefact making and physiological measures.",
+   "method_zh": "探索性的设计研究，结合访谈、日志、手作物与生理测量。",
+   "keywords": [
+    "embroidery",
+    "e-textiles",
+    "soma design",
+    "toolkit",
+    "well-being"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.36961",
+    "doi": "",
+    "arxiv": "2611.36961",
+    "venue": "arXiv",
+    "title": "Stitching Well-being: Negotiating Embodied Engagement with an Embroidery Toolkit among Female STEM Students"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "casondra-sobieralski--allies-of-atargatis",
+   "creator_ids": [
+    "casondra-sobieralski"
+   ],
+   "title": "Allies of Atargatis",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "breath",
+   "also": [
+    "care",
+    "machines-xr"
+   ],
+   "modalities": [
+    "breath",
+    "light-vision"
+   ],
+   "lenses": [
+    "attunement",
+    "care-healing",
+    "more-than-human"
+   ],
+   "kind": "prototype",
+   "description": "A meditative VR game in which players work across borders to heal the Eastern Mediterranean Sea, steering with their own breath; it is made for young people living with anxiety from war and displacement and for children before and after surgery.",
+   "description_zh": "一款冥想式的 VR 游戏：玩家跨越国界合作疗愈东地中海，用自己的呼吸来操控；它为因战争与流离而焦虑的青少年、以及手术前后的孩子而作。",
+   "idea_en": "Tying breath to the recovery of a sea links caring for oneself with caring for a place.",
+   "idea_zh": "把呼吸与一片海的恢复绑在一起，就把照顾自己与照顾一个地方连了起来。",
+   "method": "Breath-driven interface with a calming underwater environment and cooperative game mechanics; developed in consultation with a paediatric trauma surgeon.",
+   "method_zh": "以呼吸驱动的界面，配合令人平静的水下环境与合作式游戏机制；开发时咨询了一位儿科创伤外科医生。",
+   "keywords": [
+    "breath interface",
+    "VR game",
+    "Mediterranean",
+    "trauma",
+    "ICIDS"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-032-46125-4_20",
+    "doi": "10.1007/978-3-032-46125-4_20",
+    "arxiv": "2611.35823",
+    "venue": "ICIDS 2026",
+    "title": "Allies of Atargatis: A VR Game for Healing the Eastern Mediterranean Sea and the Self"
+   },
+   "source_url": "",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  }
+ ],
+ "leads": [
+  {
+   "name": "Zou, Wang, Moreau, Kelley et al. — Tai Chi as a Model System for Embodied Predictive Regulation (National Psychological Sciences, Dec 2026)",
+   "why": "DOI verified but the abstract could not be read (publisher page is script-rendered); strong fit for East Asian practices once readable.",
+   "link": "https://doi.org/10.3724/nps-20260025",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Val Meneau & Sydney Hutchinson (eds.) — Queering Partner Dance (Bloomsbury, 2026)",
+   "why": "Edited volume on queer tango, ballroom and salsa; publication date within 2026 not confirmed.",
+   "link": "https://doi.org/10.5040/9781350562752",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Amy Diane Morrow — Somatic Revolutions: Gender, Sexuality, and Decolonial Embodiment in Afro-Latin Partner Dance (Studies in Gender and Sexuality, Oct 2026)",
+   "why": "Autoethnographic somatic inquiry via Katherine Dunham; published in October, indexed in December.",
+   "link": "https://doi.org/10.1080/15240657.2026.2750632",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Chen, Park, Ren, Balaam, Andrikopoulos — Press-Based Haptic Interaction via Structural Design of Pneumatic Soft Actuators (IROS 2026)",
+   "why": "KTH (Balaam) work on press-based social touch; engineering framing, check for a felt-experience companion paper.",
+   "link": "https://doi.org/10.1109/iros61738.2026.11776817",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Fan, Zhou, Maekawa, Sasaki, Inami et al. — Armonii Sway (SIGGRAPH Asia 2026 Emerging Technologies)",
+   "why": "Follow-up to Armonii (already in the gallery): body sway guides wearable robot arms; add as media or sibling work.",
+   "link": "https://doi.org/10.1145/3829251.3839412",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Liu, Xie, Huang et al. — Escaping Dunhuang Cave 736 (SIGGRAPH Asia 2026 XR)",
+   "why": "AR game where players reproduce Dunhuang mural dance postures; the body is mostly an input, borderline.",
+   "link": "https://doi.org/10.1145/3829342.3838219",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Hubert Froyen — From Designing for the Disabled Self to Designing for All: An Analytic Autoethnography (Journal of Contemporary Ethnography, Nov 2026)",
+   "why": "Seven decades of first-person experience of buildings with one hand; architecture rather than soma design, possible methods entry.",
+   "link": "https://doi.org/10.1177/08912416261492480",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Petra Kuppers — \"Disable the River\": Eco Soma Methods of Painting and AI Surrealism (Ecozon@ 17(2), 2026)",
+   "why": "Short visual-arts essay extending Eco Soma to painting with generative AI.",
+   "link": "https://doi.org/10.37536/ecozona.2026.17.2.6251",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Yao, Lam, Stokes — Wolf and Tahr: Designing Mixed Reality Dance Performances for Expanded Theatre (Expanded 2026)",
+   "why": "Practice-based MR dance performance; focus is on spectatorship more than the felt body.",
+   "link": "https://doi.org/10.1145/3840416.3840457",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Hossain & Lopez — When the Body Knows but the Mind Does Not: Few-Shot Personalization for Affective Thermal Blindness (ACII 2026)",
+   "why": "Title suggests a gap between bodily and reported affect; abstract not read.",
+   "link": "https://doi.org/10.1109/acii71584.2026.11799208",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "eMBody — interactive dance work on HKBU nVis 360° immersive cinema (Tai Kwun 2026; Museum of Contemporary Art Suzhou, Dec 2026)",
+   "why": "Multi-participant interactive dance installation; somatic angle and media not verified.",
+   "link": "https://www.hkbu.edu.hk/en/whats-new/discover-hkbu/2026/jul-2026/Unlocking-the-immersive-interactive-dance-experience.html",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Megan Beckwith — Networked Flesh (Now or Never festival, Victorian College of the Arts, 2026)",
+   "why": "Augmented reality dance on humans and AI; premiere date and media not verified.",
+   "link": "https://finearts-music.unimelb.edu.au/about-us/news/innovative-dance-performance-explores-the-relationship-between-humans-and-ai",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  },
+  {
+   "name": "Colleen Wahl — Embodied Knowing: Somatic Wisdom in Motion (Satiama Publishing, 2026)",
+   "why": "Laban/Bartenieff-based somatic book with video links; publication date not verified.",
+   "link": "https://www.alfred.edu/about/news/pressreleases/general/2026/book-by-dance-professor-colleen-wahl-published.cfm",
+   "found_via": "latest-2026-12",
+   "status": "open"
+  }
+ ]
+}

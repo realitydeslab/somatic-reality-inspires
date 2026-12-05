@@ -16662,5 +16662,225 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "doi:10.1145/3829333.3847939": {
+  "doi": "10.1145/3829333.3847939",
+  "ok": true,
+  "type": "doi",
+  "title": "Within and Beyond Form: Embodying Zhuangzi’s Body Dialectic through a Guzheng-Synchronized VR Experience",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Posters",
+  "url": "https://doi.org/10.1145/3829333.3847939"
+ },
+ "doi:10.1145/3829251.3839415": {
+  "doi": "10.1145/3829251.3839415",
+  "ok": true,
+  "type": "doi",
+  "title": "AvatarFeel: Avatar-Conditioned Haptics and the Felt Materiality of Virtual Bodies",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 Emerging Technologies",
+  "url": "https://doi.org/10.1145/3829251.3839415"
+ },
+ "doi:10.1145/3861188.3861211": {
+  "doi": "10.1145/3861188.3861211",
+  "ok": true,
+  "type": "doi",
+  "title": "Ripple: Enhancing Esports Teams’ Systems Intelligence through Haptic Breathing Guidance",
+  "year": 2026,
+  "venue": "Proceedings of the 25th International Conference on Mobile and Ubiquitous Multimedia",
+  "url": "https://doi.org/10.1145/3861188.3861211"
+ },
+ "doi:10.1145/3829251.3839421": {
+  "doi": "10.1145/3829251.3839421",
+  "ok": true,
+  "type": "doi",
+  "title": "Demonstration of Breatho: Cadence-Synchronized Breathing Guidance for Amateur Runners",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 Emerging Technologies",
+  "url": "https://doi.org/10.1145/3829251.3839421"
+ },
+ "doi:10.1145/3829333.3847962": {
+  "doi": "10.1145/3829333.3847962",
+  "ok": true,
+  "type": "doi",
+  "title": "Boundary: Veiling, Malfunction, and Emergent Intimacy in a Human–Robot Dance Duet",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Posters",
+  "url": "https://doi.org/10.1145/3829333.3847962"
+ },
+ "doi:10.1145/3829251.3839404": {
+  "doi": "10.1145/3829251.3839404",
+  "ok": true,
+  "type": "doi",
+  "title": "Faster Than Muscle: Human-in-the-Loop Action Acceleration bypasses Muscle Delay via a Bionic Hand",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 Emerging Technologies",
+  "url": "https://doi.org/10.1145/3829251.3839404"
+ },
+ "doi:10.1145/3840416.3840420": {
+  "doi": "10.1145/3840416.3840420",
+  "ok": true,
+  "type": "doi",
+  "title": "Feel.Back.Loop: Affective Co-Adaptation between Humans and Embodied Intelligent Systems through Reinforcement Learning",
+  "year": 2026,
+  "venue": "Proceedings of the Expanded 2026: Conference on Animation and Interactive Art",
+  "url": "https://doi.org/10.1145/3840416.3840420"
+ },
+ "doi:10.1145/3829342.3838206": {
+  "doi": "10.1145/3829342.3838206",
+  "ok": true,
+  "type": "doi",
+  "title": "Ebb Within: Weaving the White Snake and Peking Opera into an Embodied Inner Tidal Soundscape Ritual",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 XR",
+  "url": "https://doi.org/10.1145/3829342.3838206"
+ },
+ "doi:10.1145/3829342.3838198": {
+  "doi": "10.1145/3829342.3838198",
+  "ok": true,
+  "type": "doi",
+  "title": "Primordial Reality: A Publicly Developed Embodied XR Experience for Reliving a Baby’s Mind and Body",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia 2026 XR",
+  "url": "https://doi.org/10.1145/3829342.3838198"
+ },
+ "doi:10.1145/3829333.3847899": {
+  "doi": "10.1145/3829333.3847899",
+  "ok": true,
+  "type": "doi",
+  "title": "Parcels from the Lonely Planet: Affective Weaving through Embodied Augmented Reality",
+  "year": 2026,
+  "venue": "SIGGRAPH Asia 2026 Posters",
+  "url": "https://doi.org/10.1145/3829333.3847899"
+ },
+ "doi:10.1145/3845796.3859311": {
+  "doi": "10.1145/3845796.3859311",
+  "ok": true,
+  "type": "doi",
+  "title": "Reading a Remote Teammate's Body: A Body-Worn Sensing Interface for Group Coordination in a Distributed Interactive Space",
+  "year": 2026,
+  "venue": "Companion Proceedings of the 2026 Conference on Interactive Surfaces and Spaces",
+  "url": "https://doi.org/10.1145/3845796.3859311"
+ },
+ "doi:10.1109/acii71584.2026.11799244": {
+  "doi": "10.1109/acii71584.2026.11799244",
+  "ok": true,
+  "type": "doi",
+  "title": "Hearing the Invisible: Affective Bodily Awareness through EMG Sonification and Situated Sound with Joakinator",
+  "year": 2026,
+  "venue": "2026 14th International Conference on Affective Computing and Intelligent Interaction (ACII)",
+  "url": "https://doi.org/10.1109/acii71584.2026.11799244"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g001.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g001.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "img:https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g002.webp": {
+  "url": "https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g002.webp",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.3389/frvir.2026.1898599": {
+  "doi": "10.3389/frvir.2026.1898599",
+  "ok": true,
+  "type": "doi",
+  "title": "Virtual-wing embodiment through event-specific multimodal haptic feedback",
+  "year": 2026,
+  "venue": "Frontiers in Virtual Reality",
+  "url": "https://doi.org/10.3389/frvir.2026.1898599"
+ },
+ "doi:10.15187/adr.2026.11.39.4.135": {
+  "doi": "10.15187/adr.2026.11.39.4.135",
+  "ok": true,
+  "type": "doi",
+  "title": "From Quantification to Atmosphere: A Somaesthetic Design Framework for Atmospheric Pacing Interfaces in VR",
+  "year": 2026,
+  "venue": "Archives of Design Research",
+  "url": "https://doi.org/10.15187/adr.2026.11.39.4.135"
+ },
+ "doi:10.1353/jjp.2027.a1008687": {
+  "doi": "10.1353/jjp.2027.a1008687",
+  "ok": true,
+  "type": "doi",
+  "title": "Lived Body: Maurice Merleau-Ponty and Yasuo Yuasa: A Comparative Phenomenological Approach",
+  "year": 2027,
+  "venue": "Journal of Japanese Philosophy",
+  "url": "https://doi.org/10.1353/jjp.2027.a1008687"
+ },
+ "doi:10.1353/pew.2026.a1008665": {
+  "doi": "10.1353/pew.2026.a1008665",
+  "ok": true,
+  "type": "doi",
+  "title": "Comparative Perspectives on Embodiment: The Invention of the Body in China and Greece",
+  "year": 2026,
+  "venue": "Philosophy East and West",
+  "url": "https://doi.org/10.1353/pew.2026.a1008665"
+ },
+ "img:https://images2.penguinrandomhouse.com/smedia/9780262056984": {
+  "url": "https://images2.penguinrandomhouse.com/smedia/9780262056984",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.7551/mitpress/16111.001.0001": {
+  "doi": "10.7551/mitpress/16111.001.0001",
+  "ok": true,
+  "type": "doi",
+  "title": "The Relational Mind",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.7551/mitpress/16111.001.0001"
+ },
+ "doi:10.61372/puncta.v9i2.3169": {
+  "doi": "10.61372/puncta.v9i2.3169",
+  "ok": true,
+  "type": "doi",
+  "title": "Merleau-Ponty, Trans Phenomenologies, and the Politics of Bodily Experience",
+  "year": 2026,
+  "venue": "Puncta",
+  "url": "https://doi.org/10.61372/puncta.v9i2.3169"
+ },
+ "img:https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10055-026-01547-4/MediaObjects/10055_2026_1547_Figa_HTML.png": {
+  "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10055-026-01547-4/MediaObjects/10055_2026_1547_Figa_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1007/s10055-026-01547-4": {
+  "doi": "10.1007/s10055-026-01547-4",
+  "ok": true,
+  "type": "doi",
+  "title": "Dancing in the metaverse: evaluating virtual reality dance experiences for youth with motor disabilities",
+  "year": 2026,
+  "venue": "Virtual Reality",
+  "url": "https://doi.org/10.1007/s10055-026-01547-4"
+ },
+ "arxiv:2611.36961": {
+  "arxiv": "2611.36961",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Stitching Well-being: Negotiating Embodied Engagement with an Embroidery Toolkit among Female STEM Students",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.36961"
+ },
+ "doi:10.1007/978-3-032-46125-4_20": {
+  "doi": "10.1007/978-3-032-46125-4_20",
+  "ok": true,
+  "type": "doi",
+  "title": "Allies of Atargatis: A VR Game for Healing the Eastern Mediterranean Sea and the Self",
+  "year": 2027,
+  "venue": "Lecture Notes in Computer Science",
+  "url": "https://doi.org/10.1007/978-3-032-46125-4_20"
+ },
+ "arxiv:2611.35823": {
+  "arxiv": "2611.35823",
+  "ok": true,
+  "type": "arxiv",
+  "title": "Allies of Atargatis: A VR Game for Healing the Eastern Mediterranean Sea and the Self",
+  "year": 2026,
+  "url": "https://arxiv.org/abs/2611.35823"
  }
 }

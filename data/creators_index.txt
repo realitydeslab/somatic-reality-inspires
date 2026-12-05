@@ -24,7 +24,7 @@ amirhosein-asghari-tavana | Amirhosein Asghari Tavana | 1 works
 amon-rapp | Amon Rapp | 1 works
 amy-huggard | Amy Huggard | 1 works
 ana-paiva | Ana Paiva | 1 works
-ana-tajadura-jimenez | Ana Tajadura-Jiménez | 11 works
+ana-tajadura-jimenez | Ana Tajadura-Jiménez | 12 works
 andrea-stevenson-won | Andrea Stevenson Won | 2 works
 andres-lucero | Andrés Lucero | 1 works
 andy-clark | Andy Clark | 2 works
@@ -77,11 +77,13 @@ carl-unander-scharin | Carl Unander-Scharin | 2 works
 carman-neustaedter | Carman Neustaedter | 2 works
 caroline-hummels | Caroline Hummels | 4 works
 caroline-yan-zheng | Caroline Yan Zheng | 3 works
+casondra-sobieralski | Casondra Sobieralski | 1 works
 casper-preisler | Casper Preisler | 1 works
 catherine-dignazio | Catherine D'Ignazio | 1 works
 cathy-treadaway | Cathy Treadaway | 1 works
 celine-offerman | Céline Offerman | 1 works
 chan-qiu | Chan Qiu | 1 works
+chaolu-wang | Chaolu Wang | 1 works
 char-davies | Char Davies | 2 works
 charles-windlin | Charles Windlin | 1 works
 charlotte-selver | Charlotte Selver | 1 works
@@ -147,7 +149,7 @@ edward-chang | Edward F. Chang | 1 works
 ekat-osipova | Ekat Osipova | 1 works
 ekaterina-stepanova | Ekaterina R. Stepanova | 3 works
 eleanor-rosch | Eleanor Rosch | 1 works
-elena-marquez-segura | Elena Márquez Segura | 8 works
+elena-marquez-segura | Elena Márquez Segura | 9 works
 eleni-economidou | Eleni Economidou | 1 works
 elke-reinhuber | Elke Reinhuber | 1 works
 ellen-pearlman | Ellen Pearlman | 1 works
@@ -157,9 +159,11 @@ emilie-conrad | Emilie Conrad | 1 works
 erin-gee | Erin Gee | 1 works
 erin-kunz | Erin M. Kunz | 1 works
 ernesto-neto | Ernesto Neto | 1 works
+esteban-andres-garcia | Esteban Andrés García | 1 works
 eugene-gendlin | Eugene Gendlin | 3 works
 eva-hornecker | Eva Hornecker | 1 works
 evan-thompson | Evan Thompson | 2 works
+eveliina-toivonen | Eveliina Toivonen | 1 works
 ezequiel-di-paolo | Ezequiel Di Paolo | 1 works
 f-matthias-alexander | F. Matthias Alexander | 1 works
 fan-zhang | Fan Zhang | 1 works
@@ -173,6 +177,7 @@ francis-fukuyama | Francis Fukuyama | 1 works
 francisco-varela | Francisco Varela | 2 works
 frederic-bevilacqua | Frédéric Bevilacqua | 7 works
 frederic-gilbert | Frederic Gilbert | 1 works
+gabriela-vega | Gabriela Vega | 1 works
 galen-cranz | Galen Cranz | 1 works
 game-oven | Game Oven | 1 works
 genevieve-bell | Genevieve Bell | 1 works
@@ -180,6 +185,7 @@ george-fejer | George Fejer | 1 works
 george-lakoff | George Lakoff | 2 works
 george-poonkhin-khut | George Poonkhin Khut | 5 works
 gerda-alexander | Gerda Alexander | 1 works
+ghazal-hosseini | Ghazal Hosseini | 1 works
 giacomo-valle | Giacomo Valle | 1 works
 gijs-huisman | Gijs Huisman | 2 works
 gina-priano-keyser | Gina Priano-Keyser | 1 works
@@ -245,6 +251,7 @@ jeremy-frey | Jérémy Frey | 2 works
 jerome-bel | Jérôme Bel | 1 works
 jiabao-li | Jiabao Li | 6 works
 jiage-yin | Jiage Yin | 1 works
+jiaxin-he | Jiaxin He | 1 works
 jiayi-shen | Jiayi Shen | 1 works
 jin-moen | Jin Moen | 2 works
 jiyun-bae | Jiyun Bae | 1 works
@@ -252,6 +259,7 @@ joan-mora-guiard | Joan Mora-Guiard | 1 works
 joan-skinner | Joan Skinner | 1 works
 joan-sol-roo | Joan Sol Roo | 1 works
 joana-chicau | Joana Chicau | 1 works
+joaquin-diaz-duran | Joaquín R. Díaz Durán | 1 works
 joe-marshall | Joe Marshall | 6 works
 johannes-kogel | Johannes Kögel | 1 works
 john-desnoyers-stewart | John Desnoyers-Stewart | 3 works
@@ -300,6 +308,7 @@ ke-huang | Ke Huang | 1 works
 kelsey-cotton | Kelsey Cotton | 5 works
 kenichi-okada | Kenichi Okada | 1 works
 kensuke-katori | Kensuke Katori | 1 works
+kenta-tanizawa | Kenta Tanizawa | 1 works
 kevin-warwick | Kevin Warwick | 1 works
 kirsten-boehner | Kirsten Boehner | 1 works
 konstantina-kilteni | Konstantina Kilteni | 1 works
@@ -311,7 +320,7 @@ kristina-popova | Kristina Popova | 4 works
 kyrill-potapov | Kyrill Potapov | 1 works
 kyung-sub-lee | Kyung Sub Lee | 1 works
 kyung-yun-choi | Kyung Yun Choi | 2 works
-laia-turmo-vidal | Laia Turmo Vidal | 12 works
+laia-turmo-vidal | Laia Turmo Vidal | 13 works
 lala-guluzade | Lala Guluzade | 1 works
 lancel-maat | Lancel & Maat | 2 works
 laura-devendorf | Laura Devendorf | 1 works
@@ -322,11 +331,13 @@ leigh-hochberg | Leigh R. Hochberg | 2 works
 lenart-skof | Lenart Škof | 1 works
 leo-chedin | Léo Chédin | 1 works
 lian-loke | Lian Loke | 12 works
+liaoruo-liu | Liaoruo Liu | 1 works
 lin-hwai-min | Lin Hwai-min | 1 works
 linas-gabrielaitis | Linas Kristupas Gabrielaitis | 1 works
 lisa-feldman-barrett | Lisa Feldman Barrett | 1 works
 lisa-hofer | Lisa Hofer | 1 works
 lisa-park | Lisa Park | 1 works
+lisa-raphals | Lisa Raphals | 1 works
 lone-koefoed-hansen | Lone Koefoed Hansen | 1 works
 lonnie-chien | Lonnie Chien | 1 works
 louise-grebel | Louise Grebel | 1 works
@@ -352,6 +363,7 @@ marco-donnarumma | Marco Donnarumma | 4 works
 marco-gillies | Marco Gillies | 3 works
 margherita-pevere | Margherita Pevere | 1 works
 maria-concepcion-valdez-gastelum | María Concepción Valdez Gastelum | 1 works
+maria-del-carmen-lopez-saenz | María del Carmen López Sáenz | 1 works
 maria-fernanda-montoya | Maria F. Montoya | 8 works
 maria-molina-sanchez | Maria Molina-Sanchez | 1 works
 mariam-hassib | Mariam Hassib | 1 works
@@ -407,6 +419,7 @@ miles-greenberg | Miles Greenberg | 1 works
 milica-zec | Milica Zec | 1 works
 min-tanaka | Min Tanaka | 1 works
 miquel-alfaras | Miquel Alfaras | 3 works
+miriam-kyselo | Miriam Kyselo | 1 works
 mirjana-prpa | Mirjana Prpa | 3 works
 mirna-zordan | Mirna Zordan | 2 works
 mithil-guruvugari | Mithil Guruvugari | 1 works
@@ -472,7 +485,7 @@ pattie-maes | Pattie Maes | 7 works
 paul-bach-y-rita | Paul Bach-y-Rita | 1 works
 paul-bucci | Paul Bucci | 1 works
 paul-dourish | Paul Dourish | 1 works
-paul-strohmeier | Paul Strohmeier | 1 works
+paul-strohmeier | Paul Strohmeier | 2 works
 paul-tennent | Paul Tennent | 9 works
 paulina-kieliba | Paulina Kieliba | 1 works
 pauline-oliveros | Pauline Oliveros | 1 works
@@ -518,6 +531,7 @@ robin-bekrater-bodmann | Robin Bekrater-Bodmann | 1 works
 robin-heron | Robin Héron | 1 works
 rohit-khot | Rohit Ashok Khot | 5 works
 romain-nith | Romain Nith | 5 works
+romman-jahandideh | Romman Jahandideh | 1 works
 ron-kurtz | Ron Kurtz | 1 works
 roope-raisamo | Roope Raisamo | 1 works
 rosalind-picard | Rosalind Picard | 1 works
@@ -529,6 +543,7 @@ s-n-goenka | S. N. Goenka | 1 works
 sachiyo-ito-jaeger | Sachiyo Ito-Jaeger | 1 works
 saliha-akbas | Saliha Akbas | 2 works
 samira-mattissen | Samira Mattissen | 1 works
+samory-houzangbe | Samory Houzangbe | 1 works
 samuel-bianchini | Samuel Bianchini | 1 works
 sang-won-leigh | Sang-won Leigh | 3 works
 sanne-beijer | Sanne Beijer | 1 works
@@ -561,7 +576,7 @@ shin-hanagata | Shin Hanagata | 1 works
 shizuto-masunaga | Shizuto Masunaga | 1 works
 shu-lea-cheang | Shu Lea Cheang | 1 works
 shuai-zou | Shuai Zou | 1 works
-shunichi-kasahara | Shunichi Kasahara | 6 works
+shunichi-kasahara | Shunichi Kasahara | 7 works
 shuto-takashita | Shuto Takashita | 1 works
 simo-jarvela | Simo Järvelä | 1 works
 siyi-liu | Siyi Liu | 2 works
@@ -583,6 +598,7 @@ sylvia-janicki | Sylvia Janicki | 1 works
 synchron | Synchron | 1 works
 tabitha-peck | Tabitha C. Peck | 1 works
 taiga-suzuki | Taiga Suzuki | 1 works
+taisuke-murakami | Taisuke Murakami | 1 works
 takanori-shibata | Takanori Shibata | 1 works
 tamar-dublin | Tamar Dublin | 1 works
 tamar-makin | Tamar Makin | 4 works
@@ -601,6 +617,7 @@ thomas-jacob-lawrence | Thomas Jacob Lawrence | 1 works
 thomas-oxley | Thomas J. Oxley | 1 works
 thomas-thwaites | Thomas Thwaites | 1 works
 thorhildur-asgeirsdottir | Thórhildur Ásgeirsdóttir | 1 works
+tian-zhao | Tian Zhao | 1 works
 tina-stromsted | Tina Stromsted | 1 works
 tom-calvert | Tom Calvert | 1 works
 tomoya-sasaki | Tomoya Sasaki | 3 works
@@ -640,7 +657,7 @@ xiangshi-ren | Xiangshi Ren | 1 works
 xiaoyan-wei | Xiaoyan Wei | 1 works
 xiaoying-bie | Xiaoying Bie | 1 works
 ximing-shen | Ximing Shen | 1 works
-xinglin-sun | Xinglin Sun | 1 works
+xinglin-sun | Xinglin Sun | 2 works
 xinyi-huang | Xinyi Huang | 1 works
 xueting-luo | Xueting Luo | 1 works
 yalin-wang | Yalin Wang | 2 works
@@ -659,8 +676,11 @@ yoko-ono | Yoko Ono | 1 works
 yolande-strengers | Yolande Strengers | 1 works
 yuasa-yasuo | Yuasa Yasuo | 2 works
 yudai-tanaka | Yudai Tanaka | 8 works
+yuheng-tao | Yuheng Tao | 1 works
 yujie-tao | Yujie Tao | 2 works
 yun-ho | Yun Ho | 1 works
+yunsun-shim | Yunsun Shim | 1 works
+yusuke-kawashima | Yusuke Kawashima | 1 works
 yuting-xue | Yuting Xue | 1 works
 yves-candau | Yves Candau | 2 works
 zeami-motokiyo | Zeami Motokiyo | 1 works

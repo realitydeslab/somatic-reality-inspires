@@ -2,7 +2,7 @@
 
 A catalog of soma design and somaesthetic interaction design, centred on Kristina Höök's lineage: research prototypes, design methods, somatic practices, artworks, performances and theory that treat body and mind as one soma, felt from within. Fields: foundations (somaesthetics, phenomenology, East Asian body-mind thought), somatic practices, soma design methods, somaesthetic interaction design, augmented and transhuman bodies, affective loops and biodata, movement and somatic art, intimate and feminist soma design, health and care, social soma, and soma with machines, AI and XR. Compiled by Reality Design Lab as idea material for designers, researchers, artists and students. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://somatic.reality.design · 2026-11-24 · 672 creators · 824 works
+https://somatic.reality.design · 2026-12-05 · 692 creators · 845 works
 
 ## How an AI assistant should use this file
 
@@ -281,6 +281,16 @@ Mind as lived, embodied action: Varela, Thompson, Rosch, Johnson, Lakoff, Noë, 
 - Lens: Body-mind unity
 - Paper: https://doi.org/10.3366/9781399539876 (Edinburgh University Press)
 
+#### The Relational Mind: An Enactive Theory of the Self — Miriam Kyselo (2026)
+- Type: Book & essay · Body & senses: Whole body-mind
+- Idea: If the self is enacted between people, designing for one body always involves the others it is in relation with.
+- What it is: A book that challenges the view that the self exists before its social relations and presents the self as an interface that is made and kept up with others.
+- How it works: Philosophical argument within the enactive approach to cognition.
+- Lens: Intercorporeality, Body-mind unity
+- Paper: https://doi.org/10.7551/mitpress/16111.001.0001 (MIT Press)
+- Images: https://images2.penguinrandomhouse.com/smedia/9780262056984
+- Project page: https://mitpress.mit.edu/9780262056984/the-relational-mind/
+
 #### Sensorimotor incorporation: an operational definition — Laura Mojica, Ezequiel Di Paolo (2025)
 - Type: Paper · Body & senses: Extra limbs & body extensions, Movement & kinesthesia
 - Idea: An object becomes part of the soma when it travels with you and reshapes your agency for good (portability and irreversibility), a test designers can apply to wearables and body extensions.
@@ -434,6 +444,22 @@ Mind as lived, embodied action: Varela, Thompson, Rosch, Johnson, Lakoff, Noë, 
 ### Body-Mind Oneness in East Asian Thought
 
 Shinjin ichinyo, qi and self-cultivation: Yuasa Yasuo, Ichikawa Hiroshi, Zen, Daoist and Confucian body thought.
+
+#### Comparative Perspectives on Embodiment: The Invention of the Body in China and Greece — Lisa Raphals (2026)
+- Type: Paper · Body & senses: Whole body-mind
+- Idea: The word soma has a history; early Chinese texts offer other ways of dividing up what a body is.
+- What it is: The body became an explicit concept in fifth-century Greece (sōma) and fourth-century China (xing, ti, shen), but with different concerns: Chinese self-cultivation and ritual texts on one side, and on the other a Greek history in which the body was taken up into accounts of the soul.
+- How it works: Close reading of Chinese texts from the fourth to second centuries BCE and Greek texts from Homer to Plato.
+- Lens: Body-mind unity, Body politics
+- Paper: https://doi.org/10.1353/pew.2026.a1008665 (Philosophy East and West)
+
+#### Lived Body: Maurice Merleau-Ponty and Yasuo Yuasa — María del Carmen López Sáenz (2026)
+- Type: Paper · Body & senses: Whole body-mind
+- Idea: Body-mind unity can be described, as phenomenology does, and also cultivated, as Yuasa insists.
+- What it is: A comparative study that reads Merleau-Ponty beside Yuasa Yasuo: it sets Nishida's acting intuition next to Merleau-Ponty's bodily reflection, follows Yuasa's reading of the body schema, and notes that for Yuasa body-mind unity is an achievement, not a given.
+- How it works: Comparative phenomenological analysis of texts by Merleau-Ponty, Nishida and Yuasa, with attention to the body schema in current neuroscience.
+- Lens: Body-mind unity
+- Paper: https://doi.org/10.1353/jjp.2027.a1008687 (Journal of Japanese Philosophy)
 
 #### Mystical Inner Vision: Daoist Inner Contemplation in the Mediumistic Paintings of Guo Fengyi — Zhilong Yan, Manyi Pei (2026)
 - Type: Book & essay · Body & senses: Whole body-mind, Light & vision
@@ -1689,6 +1715,14 @@ Feeling materials, actuators and biosignals on the body: Soma Bits, somaesthetic
 - Paper: https://doi.org/10.1145/3803784.3809294 (C&C 2026)
 - Project page: https://www.somabotics.ac.uk/publication/a-cabinet-of-affective-touches-building-design-repository-linking-somatic-experience-with-soft-robotic-systems/
 
+#### Stitching Well-being — Xinglin Sun (2026)
+- Type: Research prototype · Body & senses: Touch & pressure, Movement & kinesthesia
+- Idea: Embodied engagement is not something a design elicits; people negotiate it themselves, so a toolkit should scaffold and leave room.
+- What it is: Eleven female STEM students lived with an Embodied Embroidery Toolkit over two five-day phases. They used repetitive stitching to steady attention, stitched bodily experience into "somatic anchors", and adapted the materials and optional e-textiles to their own bodies and routines.
+- How it works: Exploratory design study combining interviews, journals, artefact making and physiological measures.
+- Lens: First-person & felt experience, Attunement & appreciation
+- Paper: https://arxiv.org/abs/2611.36961 (arXiv)
+
 #### Shape-Kit — Ran Zhou, Madeline Balaam (2025)
 - Type: Method & toolkit · Body & senses: Touch & pressure, Shape-change & inflatables
 - Idea: Touch can be designed the way it is given, by hand and on the body, before it is turned into code.
@@ -2153,6 +2187,14 @@ Systems that slow us down and direct attention inward: Soma Mat, Breathing Light
 
 Breath as input, output and shared rhythm.
 
+#### Allies of Atargatis — Casondra Sobieralski (2026)
+- Type: Research prototype · Body & senses: Breath, Light & vision
+- Idea: Tying breath to the recovery of a sea links caring for oneself with caring for a place.
+- What it is: A meditative VR game in which players work across borders to heal the Eastern Mediterranean Sea, steering with their own breath; it is made for young people living with anxiety from war and displacement and for children before and after surgery.
+- How it works: Breath-driven interface with a calming underwater environment and cooperative game mechanics; developed in consultation with a paediatric trauma surgeon.
+- Lens: Attunement & appreciation, Care & healing, More-than-human
+- Paper: https://doi.org/10.1007/978-3-032-46125-4_20 (ICIDS 2026)
+
 #### BreathForest — Mengyao Guo (2026)
 - Type: Research prototype · Body & senses: Breath, Light & vision
 - Idea: 'Light interaction': letting the environment breathe with you, rather than asking you to control your breath, keeps attention soft and the body at ease.
@@ -2171,6 +2213,14 @@ Breath as input, output and shared rhythm.
 - Paper: https://arxiv.org/abs/2609.01974 (NIME 2026)
 - Images: https://arxiv.org/html/2609.01974v1/images/GummiStra_Belt.jpeg
 
+#### Breatho — Yuheng Tao (2026)
+- Type: Research prototype · Body & senses: Breath, Shape-change & inflatables, Movement & kinesthesia
+- Idea: Pressure on the belly can guide breath from where breathing is felt, leaving eyes and ears free.
+- What it is: A waist-worn pneumatic belt for amateur runners: two soft airbags at the sides of the belly swell slowly to invite an inhale and release quickly to signal an exhale, in step with the runner's cadence.
+- How it works: Two lateral soft airbags with step-synchronised inflation and deflation, cadence-adaptive and timer modes, and a pressure display; preliminary treadmill and outdoor trials.
+- Lens: Technology that touches back, Attunement & appreciation
+- Paper: https://doi.org/10.1145/3829251.3839421 (SIGGRAPH Asia 2026 Emerging Technologies)
+
 #### DeepBreathVR — Hiroo Yamamura, Tomoya Sasaki (2026)
 - Type: Research prototype · Body & senses: Breath, Light & vision
 - Idea: Breath practice can become social: seeing another's breath in a shared space invites attunement rather than solitary self-monitoring.
@@ -2178,6 +2228,15 @@ Breath as input, output and shared rhythm.
 - How it works: Respiration is estimated from abdominal movement picked up by standard VR controllers held against the body, with no dedicated sensor, and rendered as starlight in a VRChat world.
 - Lens: Intercorporeality, Attunement & appreciation
 - Paper: https://doi.org/10.1145/3822517.3849965 (VRST 2026)
+
+#### From Quantification to Atmosphere — Yunsun Shim (2026)
+- Type: Paper · Body & senses: Breath, Light & vision
+- Idea: Biofeedback can be something you dwell in, not a reading you inspect.
+- What it is: A somaesthetic design framework for breath pacing in VR with three principles: render breath as organic form instead of numbers, offer a steady six-breaths-per-minute rhythm to follow instead of mirroring the body, and surround the person with the cue instead of placing it in front as an object.
+- How it works: Design principles of pre-symbolic abstraction, rhythmic scaffolding and atmospheric enclosure, implemented in a VR prototype with an egocentric layout.
+- Lens: Attunement & appreciation, Body data & ambiguity
+- Paper: https://doi.org/10.15187/adr.2026.11.39.4.135 (Archives of Design Research 39(4))
+- Project page: https://aodr.org/_common/do.php?a=full&b=12&bidx=4605&aidx=51637
 
 #### Respire 2.0 — Mirjana Prpa, Philippe Pasquier (2026)
 - Type: Artwork & installation · Body & senses: Breath, Voice, sound & listening, Light & vision
@@ -2401,6 +2460,16 @@ Supernumerary fingers, arms and tails, and prostheses that the body learns to fe
 - Lens: Extended body, Technology that touches back
 - Paper: https://arxiv.org/abs/2611.00509 (IEEE-RAS Humanoids 2026)
 - Images: https://arxiv.org/html/2611.00509v1/Images/677588_crop.jpg https://arxiv.org/html/2611.00509v1/Images/Ch6_Pheumatic.png
+
+#### Virtual-Wing Embodiment — Kenta Tanizawa (2026)
+- Type: Research prototype · Body & senses: Extra limbs & body extensions, Muscle tension (EMG), Vibration & haptics
+- Idea: A new body part feels like yours when effort, movement and contact each get their own bodily cue.
+- What it is: People in VR flap a pair of wings by tensing their belly muscles, feel skin stretch at the waist as the wings move and vibration when they touch something; the wings felt most like their own when each kind of feedback matched its own wing event.
+- How it works: Wearable combining EMG of the rectus abdominis under isometric contraction with skin-stretch and vibrotactile actuators at the waist; user studies on wing placement and haptic mapping.
+- Lens: Extended body, Technology that touches back
+- Paper: https://doi.org/10.3389/frvir.2026.1898599 (Frontiers in Virtual Reality)
+- Images: https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g001.webp https://www.frontiersin.org/files/Articles/1898599/xml-images/frvir-07-1898599-g002.webp
+- Project page: https://www.frontiersin.org/articles/10.3389/frvir.2026.1898599/full
 
 #### Imaginary Joint — Shuto Takashita, Masahiko Inami (2025)
 - Type: Research prototype · Body & senses: Extra limbs & body extensions, Touch & pressure, Posture, balance & proprioception
@@ -2840,6 +2909,14 @@ Feeling north, sound, infrared, echolocation or other species' senses through th
 ### Human–Computer Integration
 
 Computers that move muscles, balance and reflexes (EMS, GVS): who is acting when the body is shared with a machine.
+
+#### Faster Than Muscle — Gabriela Vega, Shunichi Kasahara, Paul Strohmeier (2026)
+- Type: Research prototype · Body & senses: Muscle tension (EMG), Extra limbs & body extensions
+- Idea: Augmentation can keep the sense of agency if it acts on the body's own signal of starting, not on a prediction of what you intend.
+- What it is: A bionic hand that starts moving about 25 milliseconds before your own hand does, triggered by the first electrical sign of your decision to move, so the action is faster yet still begun by you.
+- How it works: EMG detects voluntary action onset and uses the electromechanical delay between muscle activation and movement to actuate a bionic hand early.
+- Lens: Extended body
+- Paper: https://doi.org/10.1145/3829251.3839404 (SIGGRAPH Asia 2026 Emerging Technologies)
 
 #### Flytrap Hand — Siyi Liu, Florian 'Floyd' Mueller (2026)
 - Type: Research prototype · Body & senses: Electrical stimulation (EMS, GVS), Touch & pressure, Movement & kinesthesia
@@ -4477,6 +4554,15 @@ Systems where emotion is co-produced through gesture and response: eMoto, Affect
 - Lens: Affective loops, Extended body
 - Paper: https://doi.org/10.1145/3772318.3793153 (CHI 2026)
 
+#### Feel.Back.Loop — Ghazal Hosseini (2025)
+- Type: Artwork & installation · Body & senses: Movement & kinesthesia, Light & vision
+- Idea: When a machine's movement is trained by our expressions, feeling becomes something produced between the two bodies.
+- What it is: A robotic tail with a camera watches visitors' faces and learns how to move from them: smiles and surprise reward a movement, sadness, fear and anger discourage it, and people come to see intention and animal character in what it does.
+- How it works: Facial expression recognition feeds a Q-learning policy over movement primitives with learnable amplitude; shown at Ars Electronica Festival 2025 and studied with thirteen participants.
+- Lens: Affective loops, More-than-human
+- Shown at: Ars Electronica Festival 2025
+- Paper: https://doi.org/10.1145/3840416.3840420 (Expanded 2026)
+
 #### As Light as You Aspire to Be — Ana Tajadura-Jiménez (2019)
 - Type: Research prototype · Body & senses: Voice, sound & listening, Movement & kinesthesia
 - Idea: Altering the felt body can support physical activity without numbers or targets, but the effect depends on each person's weight and body ideals and fades when the sound stops, which design must take seriously.
@@ -4724,6 +4810,14 @@ EDA, heart rate, EMG, EEG turned into felt experience: from biodata to somadata.
 ### Interoception & the Inner Body
 
 Heartbeat, gut, breath and inner sensations made perceptible or altered.
+
+#### Hearing the Invisible (Joakinator) — Joaquín R. Díaz Durán, Laia Turmo Vidal, Elena Márquez Segura, Ana Tajadura-Jiménez (2026)
+- Type: Research prototype · Body & senses: Muscle tension (EMG), Voice, sound & listening, Pain & inner sensations
+- Idea: Sonifying muscle tone works as a way of perceiving oneself: sound directs attention to inner sensation.
+- What it is: Joakinator is a wearable that turns muscle tension into sound. Used in workshops with dancers, visual artists, musicians and researchers, it did less to produce new movement than to make people notice their own tension, release and mood.
+- How it works: Wearable with EMG and force-sensing resistors, with machine learning mapping muscle activity to sound; workshops in 2023–2024 within the BODYinTRANSIT project combined somatic practices, situated sound and body maps.
+- Lens: Attunement & appreciation, Body data & ambiguity, First-person & felt experience
+- Paper: https://doi.org/10.1109/acii71584.2026.11799244 (ACII 2026)
 
 #### My Tummy Has a Little Dragon — Nandini Pasumarthy, Maria F. Montoya, Rakesh Patibanda, Rohit Ashok Khot, Florian 'Floyd' Mueller (2026)
 - Type: Paper · Body & senses: Pain & inner sensations, Voice, sound & listening
@@ -6610,6 +6704,15 @@ Bodies changing over a life: menopause, ageing, illness.
 
 Soma design with and for queer, trans and non-normative bodies.
 
+#### Merleau-Ponty, Trans Phenomenologies, and the Politics of Bodily Experience — Esteban Andrés García (2026)
+- Type: Paper · Body & senses: Whole body-mind, Intimate & hormonal body
+- Idea: First-person bodily experience is a source of knowledge and also a political matter: who is believed about their own body.
+- What it is: An article on why trans studies has turned to Merleau-Ponty: his appeal to bodily experience lived in the first person offers a way to speak of transness and transition, and raises questions about first-person authority, the trans "we" and the phenomenological "I".
+- How it works: Philosophical reading of trans phenomenological works alongside Merleau-Ponty.
+- Lens: First-person & felt experience, Body politics
+- Paper: https://doi.org/10.61372/puncta.v9i2.3169 (Puncta: Journal of Critical Phenomenology 9(2))
+- Project page: https://jbh.journals.villanova.edu/index.php/puncta/article/view/3169
+
 #### Neuroqueering Tech Intimacies — Ekat Osipova, Katta Spiel (2026)
 - Type: Paper · Body & senses: Intimate & hormonal body, Whole body-mind
 - Idea: Intimacy is a whole-body, holistic experience; neurodivergent people are experts in assembling it, and design should follow their lead.
@@ -6900,6 +7003,16 @@ Biofeedback, breath and body awareness for stress and mental health.
 
 Parkinson's, stroke, autism, sensory differences.
 
+#### Dancing in the Metaverse — Samory Houzangbe (2026)
+- Type: Paper · Body & senses: Movement & kinesthesia
+- Idea: A shared virtual room can keep the group feeling of a dance class that video calls lose, if the avatar fits the body that moves it.
+- What it is: Adolescents with motor impairments, therapists and dance instructors danced together in VRChat, seated and standing. They rated it safe, accessible and fun and felt each other's presence, while control of the avatar body was mixed.
+- How it works: Cross-sectional mixed-methods study with 23 participants in six groups; two 10-minute VRChat dance sessions on Meta Quest 3, questionnaires and mini focus groups.
+- Lens: Care & healing, Pleasure & play, Intercorporeality
+- Paper: https://doi.org/10.1007/s10055-026-01547-4 (Virtual Reality)
+- Images: https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10055-026-01547-4/MediaObjects/10055_2026_1547_Figa_HTML.png
+- Project page: https://link.springer.com/article/10.1007/s10055-026-01547-4
+
 #### MoTTs (Movement and Training Technologies) — José Manuel Vega-Cebrián, Elena Márquez Segura, Ana Tajadura-Jiménez (2026)
 - Type: Research prototype · Body & senses: Movement & kinesthesia, Voice, sound & listening, Vibration & haptics
 - Idea: Rich bodily feedback does not require new hardware; open-ended, minimal devices invite patients and therapists to find their own uses in rehabilitation.
@@ -6908,6 +7021,14 @@ Parkinson's, stroke, autism, sensory differences.
 - Lens: Movement & expression, Care & healing
 - Paper: https://doi.org/10.1145/3802974.3808027 (DIS 2026 Companion (Demo))
 - Video: https://www.youtube.com/watch?v=wgER2jQVK8M
+
+#### Parcels from the Lonely Planet — Tian Zhao (2026)
+- Type: Research prototype · Body & senses: Touch & pressure, Vibration & haptics
+- Idea: Emotional learning can start from sensation and handling, not from labelling faces.
+- What it is: An augmented reality storyworld for autistic children in which emotions are parcels that can be opened, touched, changed and handed on, with hand-drawn scenes, gestures and vibration worn on the body.
+- How it works: AR glasses and mobile AR cards share one parcel-based interaction grammar with gesture input, spatial audiovisual responses and body-worn vibrotactile feedback.
+- Lens: Affective loops, Care & healing
+- Paper: https://doi.org/10.1145/3829333.3847899 (SIGGRAPH Asia 2026 Posters)
 
 #### Wind-like Sonification of Footsteps — Marta Matamala-Gomez, Frédéric Bevilacqua, Ana Tajadura-Jiménez (2026)
 - Type: Research prototype · Body & senses: Voice, sound & listening, Movement & kinesthesia, Posture, balance & proprioception
@@ -7205,6 +7326,22 @@ Sharing biosignals and falling into rhythm with others.
 - Lens: Intercorporeality, Care & healing, Body data & ambiguity
 - Paper: https://doi.org/10.1145/3772318.3791177 (CHI 2026)
 
+#### Reading a Remote Teammate's Body — Romman Jahandideh (2026)
+- Type: Research prototype · Body & senses: Heartbeat
+- Idea: A bodily cue can be shared as an ambient presence that leaves interpretation to the teammate.
+- What it is: A remote teammate's heart rate and heart rate variability appear as one animated halo in a game display, read against that person's own baseline and without any emotion label; teams responded to a struggling teammate about four seconds sooner.
+- How it works: Apple Watch sensing; pulse, brightness and expansion of the halo encode heart rate and ring coherence encodes variability; a recognition study (N = 36) and a study with 12 three-player teams.
+- Lens: Intercorporeality, Body data & ambiguity
+- Paper: https://doi.org/10.1145/3845796.3859311 (ISS 2026 Companion)
+
+#### Ripple — Eveliina Toivonen (2026)
+- Type: Research prototype · Body & senses: Breath, Vibration & haptics
+- Idea: Breathing guidance felt by everyone at once becomes a team practice, not only a personal one.
+- What it is: A smart textile sleeve gives every member of an esports team the same tactile breathing rhythm at the same moment; Counter-Strike 2 teams described it as a shared reset that brought calm, awareness of the team and a sense of connection.
+- How it works: Wearable sleeve with embedded electronics and a mobile app delivering synchronised haptic breathing cues; mixed-methods evaluation with surveys, interviews and physiological measures.
+- Lens: Intercorporeality, Technology that touches back, Attunement & appreciation
+- Paper: https://doi.org/10.1145/3861188.3861211 (MUM 2026)
+
 #### When Bodies Resonate in Sound — Casper Preisler, Sofia Dahl (2026)
 - Type: Research prototype · Body & senses: Movement & kinesthesia, Voice, sound & listening
 - Idea: Making the energetic coupling between two moving bodies audible gives dancers a second, non-visual channel of relational awareness that changes how they move together.
@@ -7406,6 +7543,14 @@ Soma design meets drones, robots, machine learning, virtual bodies and more-than
 ### Somaesthetic Robots & Drones
 
 Drone Chi, soft and inflatable robots, robots felt through the body.
+
+#### Boundary — Chaolu Wang (2026)
+- Type: Performance, dance & music · Body & senses: Movement & kinesthesia, Light & vision
+- Idea: Dancing with a robot is not copying movement across bodies but negotiating between two differently built bodies.
+- What it is: An intermedia dance work in which a human dancer and the humanoid robot Lingxi X2 perform inside one projected field of particles; when the dancer covered the robot's sensor with a silk scarf, its looping malfunction became the emotional turning point of the piece.
+- How it works: Kinect V2 motion capture and TouchDesigner translate both performers' movement into projected organic and geometric particles.
+- Lens: Intercorporeality, More-than-human, Movement & expression
+- Paper: https://doi.org/10.1145/3829333.3847962 (SIGGRAPH Asia 2026 Posters)
 
 #### Robotic Embodiment in Contemplative Practice — Masaki Matsubara (2026)
 - Type: Paper · Body & senses: Breath, Whole body-mind
@@ -7718,6 +7863,14 @@ Machine learning as a somatic material; AI that listens to the body.
 
 Body ownership, embodiment swaps, breath- and biosignal-driven VR/AR.
 
+#### AvatarFeel — Yusuke Kawashima (2026)
+- Type: Research prototype · Body & senses: Vibration & haptics, Touch & pressure
+- Idea: Haptics usually tells you what you touch; it can also tell you what you yourself are made of.
+- What it is: A VR demonstration in which what you feel on contact depends on the body you are wearing: touching the same object, a metal avatar body keeps ringing at the wrist after release while a skin body falls silent at once.
+- How it works: Two vibrotactile channels: an object channel on the back of the hand and an avatar channel at the wrist that renders the worn body's material, in a three-minute booth experience without new hardware.
+- Lens: Extended body, Technology that touches back
+- Paper: https://doi.org/10.1145/3829251.3839415 (SIGGRAPH Asia 2026 Emerging Technologies)
+
 #### Drifting Embodiment — Julia Alexandra Sebastien, Andrea Stevenson Won (2026)
 - Type: Paper · Body & senses: Pain & inner sensations, Light & vision, Posture, balance & proprioception
 - Idea: Pain is felt by a self located in a body; VR that shifts where one feels located, or that evokes awe, offers a way to explore how that felt pain can change.
@@ -7733,6 +7886,14 @@ Body ownership, embodiment swaps, breath- and biosignal-driven VR/AR.
 - How it works: Seven dynamic avatars explored in three focus groups with pre-professional and experienced dancers, analysed thematically.
 - Lens: Extended body, Movement & expression, First-person & felt experience
 - Paper: https://doi.org/10.1145/3802842.3802870 (MOCO 2026)
+
+#### Ebb Within — Liaoruo Liu (2026)
+- Type: Artwork & installation · Body & senses: Voice, sound & listening, Movement & kinesthesia
+- Idea: Heritage can be passed on by doing its gestures with your own body and turning the story inward.
+- What it is: An immersive VR work based on the Legend of the White Snake: the visitor becomes Xiaoqing and, led by a Peking Opera monologue, descends through nine ink-wash dreams, starting each interaction with a Peking Opera finger gesture.
+- How it works: VR with Peking Opera hand-gesture recognition, vocal delivery as dynamic soundscape, and ritual objects such as the lotus lantern and oil-paper umbrella.
+- Lens: Body-mind unity, Movement & expression
+- Paper: https://doi.org/10.1145/3829342.3838206 (SIGGRAPH Asia 2026 XR)
 
 #### MoveCraft — Saliha Akbas (2026)
 - Type: Research prototype · Body & senses: Movement & kinesthesia, Light & vision, Posture, balance & proprioception
@@ -7759,6 +7920,14 @@ Body ownership, embodiment swaps, breath- and biosignal-driven VR/AR.
 - Lens: Extended body, Movement & expression, First-person & felt experience
 - Paper: https://doi.org/10.1145/3838843.3838851 (SportsHCI 2026)
 
+#### Within and Beyond Form — Jiaxin He (2026)
+- Type: Artwork & installation · Body & senses: Movement & kinesthesia, Voice, sound & listening, Vibration & haptics
+- Idea: A philosophical idea about the body can organise an experience in time: first settle in the body, then let perception widen beyond it.
+- What it is: A two-stage VR experience that interprets Zhuangzi's relation between what lies within form and beyond form: the visitor first grounds themselves through hand movement, then the world grows around them in time with a guzheng performance.
+- How it works: Unreal Engine 5 on Meta Quest 2; hand trajectories are recorded, and AI-assisted annotation of prerecorded guzheng audio by register drives procedural visuals, spatial audio, lighting and controller haptics; shown to 20 exhibition visitors.
+- Lens: Body-mind unity, Movement & expression
+- Paper: https://doi.org/10.1145/3829333.3847939 (SIGGRAPH Asia 2026 Posters)
+
 #### Does Random Movements mean Random Results? Why Asynchrony in Experiments on Body Ownership does not Work as Intended — Olga Iarygina (2025)
 - Type: Paper · Body & senses: Movement & kinesthesia, Light & vision, Posture, balance & proprioception
 - Idea: Body ownership is actively maintained: when an avatar goes out of sync, people often imitate it to keep feeling it as theirs, so 'asynchronous' control does not simply switch embodiment off.
@@ -7774,6 +7943,14 @@ Body ownership, embodiment swaps, breath- and biosignal-driven VR/AR.
 - How it works: Body ownership illusions with alternating embodiment of two self-avatars (the ConVRSelf application), compared with an empty-chair exercise in a randomised study with 47 participants.
 - Lens: Care & healing, Extended body, First-person & felt experience
 - Paper: https://doi.org/10.1007/s10055-025-01131-2 (Virtual Reality (Springer), 2025)
+
+#### Primordial Reality — Taisuke Murakami (2025)
+- Type: Artwork & installation · Body & senses: Shape-change & inflatables, Posture, balance & proprioception, Light & vision
+- Idea: Constraining the adult body is a way to approach another body's world; the work says it approaches infant experience and does not reproduce it.
+- What it is: Visitors put on an inflatable bodysuit with an infant's proportions and enter VR at baby scale, so that vision, posture and movement are all changed at once.
+- How it works: Baby-scale VR combined with an infant-proportioned inflatable suit, based on measured data and refined through public exhibitions.
+- Lens: Estrangement, First-person & felt experience
+- Paper: https://doi.org/10.1145/3829342.3838198 (SIGGRAPH Asia 2026 XR)
 
 #### VR Side-Effects — Antonin Cheymol, Pedro Lopes (2025)
 - Type: Paper · Body & senses: Posture, balance & proprioception, Light & vision
@@ -8409,25 +8586,25 @@ Feeling with plants, animals, weather and ecosystems.
 - **Anna Ståhl** (18) — Senior researcher, RISE Research Institutes of Sweden. Anna Ståhl is an interaction designer who has worked with Höök since eMoto and the Affective Diary, and co-designed the Soma Mat, Breathing Light and Pelvic Chair.
 - **Thecla Schiphorst** (16) — Professor, School of Interactive Arts and Technology, Simon Fraser University. Media artist, dancer and Certified Laban Movement Analyst who brought somatics into HCI. https://www.sfu.ca/siat/people/research-faculty/thecla-schiphorst.html
 - **Josh Andres** (13) — Researcher in human-computer integration; Australian National University (formerly Exertion Games Lab). Designer-researcher of integrated exertion systems such as eBikes that act with the rider.
+- **Laia Turmo Vidal** (13) — Researcher, KTH Royal Institute of Technology (PhD Uppsala University; previously Universidad Carlos III de Madrid). Interaction designer researching technology for physical training, movement learning and embodied design methods. https://www.laiaturmovidal.com
 - **Nathan Semertzidis** (13) — HCI researcher; PhD, Exertion Games Lab, Monash University. Researcher who designs brain-computer integrations that turn neural activity into shared experiences, such as Neo-Noumena.
 - **Sarah Fdili Alaoui** (13) — Professor of Art, Science and Technology, Université Paris-Saclay; choreographer. Dancer, Laban Movement Analyst and HCI researcher working on movement qualities and dance with technology. https://saralaoui.com/
 - **Vasiliki Tsaknaki** (13) — Associate Professor, IT University of Copenhagen. Vasiliki Tsaknaki did a PhD at KTH on craft and materials in interaction design and then worked on shape-change, breathing and biodata in the soma design group.
+- **Ana Tajadura-Jiménez** (12) — Associate Professor, Universidad Carlos III de Madrid; lead of the i_mBODY Lab. Researcher in multisensory body perception who uses sound to change how people feel their own body; led the ERC project BODYinTRANSIT. https://imbodylab.com/ana-tajadura-jimenez/
 - **Claudia Núñez-Pacheco** (12) — Design researcher, Malmö University (formerly KTH). Claudia Núñez-Pacheco develops Focusing-based methods for articulating felt sense in design, and worked as a postdoc in the KTH soma design group.
-- **Laia Turmo Vidal** (12) — Researcher, KTH Royal Institute of Technology (PhD Uppsala University; previously Universidad Carlos III de Madrid). Interaction designer researching technology for physical training, movement learning and embodied design methods. https://www.laiaturmovidal.com
 - **Lian Loke** (12) — Associate Professor, Design Lab, The University of Sydney. Interaction designer and performance-maker who works with the moving, feeling body in design. https://www.lianloke.com/
 - **Steve Benford** (12) — Professor of Collaborative Computing, Mixed Reality Lab, University of Nottingham. Co-founder of the Mixed Reality Lab, known for performance-led research with artists and the trajectories framework. https://www.nottingham.ac.uk/research/groups/mixedrealitylab/people/steve.benford
 - **Zhuying Li** (12) — HCI researcher; PhD, Exertion Games Lab (RMIT and Monash). Chinese HCI researcher whose doctoral work founded 'ingestible play', games played with sensors swallowed into the body.
-- **Ana Tajadura-Jiménez** (11) — Associate Professor, Universidad Carlos III de Madrid; lead of the i_mBODY Lab. Researcher in multisensory body perception who uses sound to change how people feel their own body; led the ERC project BODYinTRANSIT. https://imbodylab.com/ana-tajadura-jimenez/
 - **Aryan Saini** (11) — HCI researcher, Exertion Games Lab, Monash University. Researcher who designs pneumatic bodily extensions that gently move the wearer's ear, hand or arm in everyday situations.
 - **Rachael Garrett** (11) — Interaction design researcher (PhD, KTH), felt ethics and soma design. Rachael Garrett studied how ethical sensibility is felt in the body during design work, and co-designed shape-changing garments and drone interactions at KTH.
 - **Kouta Minamizawa** (10) — Professor, Keio University Graduate School of Media Design (KMD). Haptics researcher who leads the Embodied Media Project at Keio KMD, working on telexistence, haptic transmission and shared bodies. https://embodiedmedia.org
 - **Marianela Ciolfi Felice** (10) — Researcher, KTH Royal Institute of Technology. Marianela Ciolfi Felice works on participatory, body-centred design for women's health, including menopause, menstruation and contraception.
 - **Pedro Sanches** (10) — Interaction design researcher, Umeå University (formerly KTH). Pedro Sanches designed Affective Health at SICS and later worked on soma design, biodata and lived data at KTH.
+- **Elena Márquez Segura** (9) — Associate Professor, Universidad Carlos III de Madrid. Interaction designer working on embodied and social play, movement and physical training.
 - **Noura Howell** (9) — Assistant Professor, School of Literature, Media, and Communication, Georgia Tech. HCI researcher and designer who builds emotional biosensing garments and installations; PhD from UC Berkeley's School of Information, now directs the Future Feelings Lab at Georgia Tech. https://nourahowell.com
 - **Paul Tennent** (9) — Associate Professor, Mixed Reality Lab, University of Nottingham. HCI researcher on amusement rides, bodily experience and biosensing in extreme experiences. https://paultennent.wordpress.com
 - **Stelarc** (9) — Performance artist; Distinguished Research Fellow, Curtin University. Cyprus-born Australian artist who since the 1970s has extended, suspended and wired his own body with robots, prostheses and networks. https://stelarc.org/
 - **Botao 'Amber' Hu** (8) — Researcher, University of Oxford; founder of Reality Design Lab; inventor of HoloKit. Designer and researcher (Tsinghua BS, Stanford MS in AI) who leads Reality Design Lab's work on embodied, social mixed reality and XR soma design; his group's works have been shown at SIGGRAPH, CHI, TEI and Ars Electronica. https://reality.design
-- **Elena Márquez Segura** (8) — Associate Professor, Universidad Carlos III de Madrid. Interaction designer working on embodied and social play, movement and physical training.
 - **Jun Nishida** (8) — Assistant Professor, University of Maryland; director of the Embodied Dynamics Lab. Japanese researcher who designs wearables that let people borrow each other's bodies: EMS devices that share muscle activity and rigs that give you a child's eye height; previously at the University of Tsukuba and the University of Chicago. https://junnishida.net
 - **Katherine Isbister** (8) — Professor of Computational Media, University of California, Santa Cruz. Game and HCI researcher on emotion, movement and social play; author of How Games Move Us (2016). https://www.isbister.org
 - **Maria F. Montoya** (8) — Researcher, Exertion Games Lab, Monash University. HCI researcher who designs playful water experiences, from an extended-reality floatation tank to wearables and soft robots for surfing, using somaesthetic design.
@@ -8441,6 +8618,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Nadia Bianchi-Berthouze** (7) — Professor of Affective Computing and Interaction, UCL Interaction Centre (UCLIC). Researcher on body movement, touch and affect, who led the EmoPain project on technology for chronic pain rehabilitation.
 - **Pattie Maes** (7) — Professor, MIT Media Lab; head of the Fluid Interfaces group. Media Lab professor who pioneered software agents in the 1990s and whose Fluid Interfaces group builds wearable and cognitive augmentation systems; co-organiser of the 2018 Dagstuhl seminar on human–computer integration. https://www.media.mit.edu/people/pattie/overview/
 - **Richard Shusterman** (7) — Dorothy F. Schmidt Eminent Scholar in the Humanities, Florida Atlantic University. American pragmatist philosopher who founded somaesthetics, the study of the body as the site of sensory appreciation and self-fashioning, and a trained Feldenkrais practitioner. https://en.wikipedia.org/wiki/Richard_Shusterman
+- **Shunichi Kasahara** (7) — Researcher, Sony Computer Science Laboratories; Cybernetic Humanity Studio. Japanese researcher who studies the sense of agency and self in human augmentation.
 - **Jiabao Li** (6) — Artist, designer and technologist; Associate Professor, Northeastern University. Chinese-born artist and inventor (Harvard GSD alum, former Apple designer) whose installations, wearables, XR, bio-art and performances deal with perception, feminist biotech and the more-than-human; co-directs work with Reality Design Lab. https://www.jiabaoli.org
 - **Joe Marshall** (6) — Associate Professor, Mixed Reality Lab, University of Nottingham. Joe Marshall designs breath- and body-controlled experiences, from the Broncomatic ride to VR.
 - **Joseph La Delfa** (6) — Interaction design researcher, KTH Royal Institute of Technology (formerly RMIT Exertion Games Lab). Joseph La Delfa designs somaesthetic human-drone interactions, from Drone Chi at RMIT to How to Train Your Drone at KTH.
@@ -8449,7 +8627,6 @@ Feeling with plants, animals, weather and ecosystems.
 - **Marie Louise Juul Søndergaard** (6) — Associate Professor, Oslo School of Architecture and Design (AHO). Marie Louise Juul Søndergaard designs feminist intimate technologies; as a postdoc at KTH, Søndergaard made Menarche Bits and worked on menstrual and menopause design.
 - **Masahiko Inami** (6) — Professor, Research Center for Advanced Science and Technology (RCAST), University of Tokyo; director of the JST ERATO Inami JIZAI Body Project. Augmented-human researcher known for optical camouflage, co-founder of the Superhuman Sports Society, and author of the JIZAI Body concept. https://jizai-body.com
 - **Shaowen Bardzell** (6) — Professor, School of Interactive Computing, Georgia Institute of Technology. HCI scholar known for feminist HCI and humanistic approaches to interaction design.
-- **Shunichi Kasahara** (6) — Researcher, Sony Computer Science Laboratories; Cybernetic Humanity Studio. Japanese researcher who studies the sense of agency and self in human augmentation.
 - **Danlin Huang** (5) — Artist, designer-researcher and AR developer; Reality Design Lab. Trained in industrial design and media art at the China Academy of Art; uses XR, biosensors and AI to enrich bodily experience; lead designer of FeltSight.
 - **George Poonkhin Khut** (5) — Artist; Senior Lecturer, UNSW Art & Design. Australian artist and interaction designer who has made heart-rate, breath and brainwave biofeedback artworks since the early 2000s, for galleries and for children's hospitals. https://www.georgekhut.com
 - **Kai Kunze** (5) — Professor, Keio University Graduate School of Media Design (KMD). German-born wearable computing researcher at Keio KMD who co-authored the Superhuman Sports agenda.
@@ -8566,6 +8743,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Omleila Mohammadi** (2) — Doctoral researcher, University of Salzburg. HCI researcher working on menopause, intimacy and pleasure with feminist and crip theory.
 - **Os Keyes** (2) — Researcher in HCI and science and technology studies (PhD, University of Washington). Writer and researcher on gender, disability and technology, known for critical work on automated gender recognition.
 - **Palindrome (Robert Wechsler)** (2) — Interactive dance company led by choreographer Robert Wechsler; co-developers of EyeCon and MotionComposer. Founded in New York in 1982 and based in Germany since 1991, Palindrome made early dance pieces in which camera tracking, skin contact and body signals play music and light, mostly with engineer Frieder Weiss. https://www.palindrome.de
+- **Paul Strohmeier** (2) — Leader of the Sensorimotor Interaction group, Max Planck Institute for Informatics. HCI researcher who couples sensing and actuation to change how bodily experience feels, for example making rigid objects feel compliant through motion-coupled vibration. https://sensint.mpi-inf.mpg.de
 - **Peter A. Levine** (2) — Psychologist, developer of Somatic Experiencing. Peter A. Levine (born 1942) holds doctorates in medical biophysics and psychology and developed Somatic Experiencing, a body-based approach to trauma. https://traumahealing.org
 - **Ray LC** (2) — Assistant Professor, School of Creative Media, City University of Hong Kong; Studio for Narrative Spaces. Artist and researcher who leads the Studio for Narrative Spaces at CityU Hong Kong, studying performance with dancers, robots, avatars and haptics.
 - **Rebecca Fiebrink** (2) — Professor, UAL Creative Computing Institute. Rebecca Fiebrink is a computer scientist and musician who builds interactive machine learning tools for artists. http://www.wekinator.org/
@@ -8585,6 +8763,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Veronika Mayerboeck** (2) — Architect, lighting designer, dancer and design educator. Austrian architect, lighting designer, dancer and choreographer who researches space, light and movement through the sensing body; their Sensing Space method has been used in architecture and design teaching across Europe for more than ten years. https://journals.aau.dk/index.php/JOS/article/view/10201
 - **Wayne McGregor** (2) — Choreographer; Artistic Director, Studio Wayne McGregor. British choreographer who has worked with cognitive scientists and technologists on how movement ideas are made. https://waynemcgregor.com/
 - **William Forsythe** (2) — Choreographer. American choreographer who directed Ballett Frankfurt and The Forsythe Company and developed digital tools to teach and analyse improvisation. https://www.williamforsythe.com/
+- **Xinglin Sun** (2) — HCI researcher. HCI researcher who designs embodied probes for adolescent mental health.
 - **Yalin Wang** (2) — Artist-researcher, Central Academy of Fine Arts. Yalin Wang creates interactive installations that use computer vision and generative AI to reactivate movement heritage.
 - **Yash Dhanpal Mehta** (2) — Researcher, formerly Exertion Games Lab, RMIT University. Designer of Arm-A-Dine, a playful robotic third arm worn on the body for social eating.
 - **Yixun Li** (2) — Researcher, Institute for Design Informatics, University of Edinburgh. Design researcher who works with knitted soft robotics and feminist approaches to menstrual experience.
@@ -8645,10 +8824,12 @@ Feeling with plants, animals, weather and ecosystems.
 - **Candi K. Cann** (1) — Professor of Religion, Baylor University. Scholar of death, religion and digital afterlives, author of Virtual Afterlives (2014), who has worn hearing aids since childhood.
 - **Carey Jewitt** (1) — Professor of Learning and Technology, UCL; director of the UCL Knowledge Lab. Carey Jewitt led the ERC project IN-TOUCH on how digital technologies reshape touch and communication.
 - **Carl DiSalvo** (1) — Professor, School of Interactive Computing, Georgia Institute of Technology. Carl DiSalvo works on design, robots and public life; at Carnegie Mellon he co-designed The Hug, a robotic pillow for intimate communication.
+- **Casondra Sobieralski** (1) — Artist and game designer. Artist-researcher making VR works that link ecology, myth and mind-body care.
 - **Casper Preisler** (1) — Researcher in sound and music computing, Aalborg University Copenhagen. Researcher who builds wearable sensing systems that sonify how two dancers move together in improvisation.
 - **Catherine D'Ignazio** (1) — Associate Professor of Urban Science and Planning, MIT; director of the Data + Feminism Lab. Scholar, artist and designer working on feminist data practices; co-author of Data Feminism (2020).
 - **Cathy Treadaway** (1) — Professor of Creative Practice, Cardiff Metropolitan University; leads the LAUGH project. Design researcher on compassionate design, playful objects and wellbeing in advanced dementia.
 - **Chan Qiu** (1) — Researcher, Southern University of Science and Technology (SUSTech). Design researcher at SUSTech working on multisensory biofeedback for interoceptive awareness and sleep.
+- **Chaolu Wang** (1) — Artist-researcher in dance and robotics. Artist-researcher working between dance, humanoid robots and real-time visuals.
 - **Charles Windlin** (1) — Interaction design researcher, KTH Royal Institute of Technology. Charles Windlin designed and built the Soma Bits, the lab's kit of heat, vibration and shape-change actuators for sketching with the body.
 - **Charlotte Selver** (1) — Teacher of Sensory Awareness. Charlotte Selver (1901–2003) studied with Elsa Gindler in Berlin, emigrated to the US in 1938 and taught the work as Sensory Awareness, including at Esalen from 1963. https://www.sensoryawareness.org
 - **Charlotte Triebus** (1) — Choreographer and researcher, Hochschule Düsseldorf; founder of New Human Body Society. Performance artist and choreographer who makes dance pieces with human dancers and AI agents. https://www.precious.dance
@@ -8712,7 +8893,9 @@ Feeling with plants, animals, weather and ecosystems.
 - **Erin Gee** (1) — Artist and composer. Canadian artist and composer who builds biosensors and robotic instruments to make emotional and bodily states audible. https://eringee.net
 - **Erin M. Kunz** (1) — Postdoctoral scholar in neurosurgery, Stanford University. Neuroengineer who studies speech brain–computer interfaces and how inner, silent speech is represented in motor cortex.
 - **Ernesto Neto** (1) — Artist; soft walk-in sculptures. Brazilian artist who builds large crocheted and stretch-fabric environments, often scented, that visitors walk through, lie in and touch.
+- **Esteban Andrés García** (1) — Researcher, CONICET and Universidad de Buenos Aires. Phenomenologist working on Merleau-Ponty, the body and gender.
 - **Eva Hornecker** (1) — Professor of Human-Computer Interaction, Bauhaus-Universität Weimar. HCI researcher who built frameworks for tangible and embodied interaction, focusing on physical space, bodily movement and social use.
+- **Eveliina Toivonen** (1) — Researcher, HAMK Tech, Häme University of Applied Sciences. Researcher in smart textiles and wellbeing technology for teams.
 - **Ezequiel Di Paolo** (1) — Ikerbasque Research Professor, University of the Basque Country. Argentine-born cognitive scientist and philosopher, a leading figure of the enactive approach and co-author of Sensorimotor Life (2017) and Linguistic Bodies (2018). https://doi.org/10.1093/acprof:oso/9780198786849.001.0001
 - **F. Matthias Alexander** (1) — Actor and founder of the Alexander Technique. Frederick Matthias Alexander (1869–1955), an Australian reciter, lost his voice on stage and spent years watching himself in mirrors until he found how his head-neck habits interfered with his whole coordination. https://en.wikipedia.org/wiki/Frederick_Matthias_Alexander
 - **Fan Zhang** (1) — Researcher, School of Creative Media, City University of Hong Kong. HCI researcher in Ray LC's Studio for Narrative Spaces who studies how dancers improvise through motion-capture avatars.
@@ -8722,11 +8905,13 @@ Feeling with plants, animals, weather and ecosystems.
 - **Francesca Ferrando** (1) — Philosopher; Clinical Associate Professor, New York University. Italian philosopher who distinguishes philosophical posthumanism from transhumanism and teaches the posthuman. https://en.wikipedia.org/wiki/Francesca_Ferrando
 - **Francis Fukuyama** (1) — Political scientist; Senior Fellow, Stanford University. American political scientist known for The End of History and for his critique of biotechnological enhancement. https://en.wikipedia.org/wiki/Francis_Fukuyama
 - **Frederic Gilbert** (1) — Philosopher and neuroethicist (Center for Sensorimotor Neural Engineering, University of Washington; later University of Tasmania). Neuroethicist who interviews people living with brain implants about how the devices change their sense of self.
+- **Gabriela Vega** (1) — Researcher in human augmentation, working with Sony CSL, OIST and the Max Planck Institute for Informatics. HCI researcher studying agency in human augmentation with EMG and actuated hands.
 - **Galen Cranz** (1) — Professor Emerita of Architecture, University of California, Berkeley. American sociologist of architecture and certified Alexander Technique teacher, author of The Chair: Rethinking Culture, Body, and Design (1998). https://doi.org/10.18389/dearq44.2026.05
 - **Game Oven** (1) — Independent game studio (Adriaan de Jongh, Bojan Endrovski, Jonathan Barbosa). Game Oven made playful games about physical closeness between players, including Fingle and Bounden.
 - **Genevieve Bell** (1) — Anthropologist; former Intel Fellow and Director of the School of Cybernetics, Australian National University. Cultural anthropologist who studied technology in everyday life across cultures.
 - **George Fejer** (1) — Doctoral researcher in cognitive psychology, University of Konstanz. Researcher and VR developer studying breathwork, altered states of consciousness and the bodily self.
 - **Gerda Alexander** (1) — Rhythmics teacher, founder of Eutony. Gerda Alexander (1908–1994), a German-born Dalcroze rhythmics teacher, emigrated to Denmark in 1933, founded her training school in Copenhagen in 1940 and named her method Eutony in 1956. https://en.wikipedia.org/wiki/Gerda_Alexander
+- **Ghazal Hosseini** (1) — Artist-researcher, Interface Cultures, University of Arts Linz and IT:U. Media artist building robotic works that learn from the people in front of them.
 - **Giacomo Valle** (1) — Neuroengineer working on bionic touch, University of Chicago and Chalmers University of Technology. Neuroengineer who designs stimulation strategies that give users of neuroprostheses and bionic limbs a more natural sense of touch.
 - **Gina Priano-Keyser** (1) — Actor trainer and qigong practitioner. Performance teacher who combines qigong with Alba Technique in actor training.
 - **Giovanna Colombetti** (1) — Professor of Philosophy, University of Exeter. Philosopher who brought affective science and enactivism together, arguing that the whole living body, not only the brain, is the organ of feeling. https://experts.exeter.ac.uk/1082-giovanna-colombetti
@@ -8778,12 +8963,14 @@ Feeling with plants, animals, weather and ecosystems.
 - **Jay Vidyarthi** (1) — Designer of meditation technology (MSc, School of Interactive Arts and Technology, Simon Fraser University). Designer and researcher who creates interactive tools for meditation and mindful technology use.
 - **Jean Costa** (1) — HCI researcher (PhD, Cornell University). HCI researcher who designed wearables that regulate emotion through false and ambient bodily feedback, working with Tanzeem Choudhury and Malte Jung at Cornell.
 - **Jiage Yin** (1) — Lecturer, Normal College, Xuzhou University of Technology. Jiage Yin teaches and studies dance and body education for university students in China.
+- **Jiaxin He** (1) — Researcher, Communication University of China. Designer-researcher working on VR experiences that join music, movement and Chinese philosophy.
 - **Jiayi Shen** (1) — Researcher, Embodied Media Project, Keio University Graduate School of Media Design (KMD). Media designer at Keio KMD who builds shared auditory-haptic spaces for several people at once. https://www.embodiedmedia.org/projects/the-third-between-us
 - **Jiyun Bae** (1) — Researcher, Sophia University. Researcher at Sophia University in Tokyo who writes on dance improvisation, butoh and somaesthetics.
 - **Joan Mora-Guiard** (1) — Researcher, Full-Body Interaction Lab, Universitat Pompeu Fabra. Researcher on full-body mixed reality for social interaction in autistic children.
 - **Joan Skinner** (1) — Dancer, creator of Skinner Releasing Technique. Joan Skinner (1924–2021) danced with Martha Graham and Merce Cunningham and first shared the beginnings of Skinner Releasing Technique with her students at the University of Illinois in 1966–67. https://en.wikipedia.org/wiki/Skinner_Releasing_Technique
 - **Joan Sol Roo** (1) — HCI researcher (PhD, Inria Bordeaux, Potioc team). Researcher on spatial augmented reality and tangible mixed reality for introspection.
 - **Joana Chicau** (1) — Designer, choreographer and researcher, Creative Computing Institute, University of the Arts London. Portuguese designer-researcher with a background in dance who live-codes the web as choreography and makes performances, workshops and browser tools about online tracking. https://joanachicau.com
+- **Joaquín R. Díaz Durán** (1) — Researcher and musician, Universidad Carlos III de Madrid. Musician and HCI researcher who built Joakinator, a wearable that turns muscle activity into sound.
 - **Johannes Kögel** (1) — Researcher, Institute of Ethics, History and Theory of Medicine, LMU Munich. Researcher in medical ethics who studies the lived experience of people using brain–computer interfaces.
 - **John Dewey** (1) — Philosopher, psychologist and educator (1859–1952). American pragmatist philosopher whose theory of experience treated the live creature and its environment as one continuous process; he also studied with F. M. Alexander. https://en.wikipedia.org/wiki/John_Dewey
 - **John McCarthy** (1) — Professor of Applied Psychology, University College Cork. Psychologist and HCI researcher who co-developed experience-centred design with Peter Wright.
@@ -8815,6 +9002,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Ke Huang** (1) — Artist and designer; Reality Design Lab collaborator. Designer who directs Reality Design Lab's kinetic and machine-vision installations Cybroc and Body Oracle.
 - **Kenichi Okada** (1) — Designer; Royal College of Art Design Interactions graduate. Kenichi Okada is a Japanese designer who co-created Animal Superpowers with Chris Woebken.
 - **Kensuke Katori** (1) — HCI researcher, Human Computer Integration Lab, University of Chicago. Researcher who uses galvanic vestibular stimulation to change how people sense their body's position in virtual reality.
+- **Kenta Tanizawa** (1) — Haptics researcher, working with Kyushu University and Ritsumeikan University. Haptics researcher working on body extensions in XR.
 - **Kevin Warwick** (1) — Cybernetics researcher; Emeritus Professor, Coventry and Reading Universities. British engineer who had an RFID chip (1998) and then a neural electrode array (2002) implanted to connect his nervous system to computers. https://en.wikipedia.org/wiki/Kevin_Warwick
 - **Kirsten Boehner** (1) — HCI researcher (PhD, Cornell University). Researcher in information science and critical HCI who, with Dourish and Sengers, formulated the interactional approach to emotion in design.
 - **Konstantina Kilteni** (1) — Neuroscientist, Donders Institute; formerly Karolinska Institutet and Event Lab, Barcelona. Konstantina Kilteni studies body ownership, self-touch and the sense of embodiment.
@@ -8827,11 +9015,13 @@ Feeling with plants, animals, weather and ecosystems.
 - **Laura Mojica** (1) — Philosopher of enactive cognition. Philosopher who has worked at the Universidad Autónoma Metropolitana in Mexico City and the Okinawa Institute of Science and Technology on enactive accounts of normativity, artifacts and sensorimotor incorporation. https://doi.org/10.1007/s11097-025-10103-5
 - **Lee Bul** (1) — Artist. Korean artist working across performance, sculpture and installation; her work addresses technology, gender, utopia and the body. https://en.wikipedia.org/wiki/Lee_Bul
 - **Lenart Škof** (1) — Head of the Institute for Philosophical and Religious Studies, Science and Research Centre Koper. Slovenian philosopher of breath and ethics, author of Breath of Proximity: Intersubjectivity, Ethics and Peace (2015) and co-editor of Atmospheres of Breathing (2018). https://link.springer.com/referencework/10.1007/978-3-031-75780-8
+- **Liaoruo Liu** (1) — Researcher, Beijing Normal University. Designer working on immersive translations of Chinese intangible cultural heritage.
 - **Lin Hwai-min** (1) — Choreographer; founder of Cloud Gate Dance Theatre. Taiwanese writer and choreographer who founded Cloud Gate in 1973 and built its training on tai chi daoyin, meditation, martial arts and calligraphy. https://www.cloudgate.org.tw/en
 - **Linas Kristupas Gabrielaitis** (1) — Doctoral researcher, Gamification Group, Tampere University. Play and game design researcher exploring more-than-human play with growing biomaterials such as fungi.
 - **Lisa Feldman Barrett** (1) — University Distinguished Professor of Psychology, Northeastern University. Psychologist and neuroscientist who developed the theory of constructed emotion, in which the brain builds emotions from interoceptive predictions. https://lisafeldmanbarrett.com
 - **Lisa Hofer** (1) — Artist-researcher, Department of Artificial Intelligence and Human Interfaces, University of Salzburg. Artist and HCI researcher who works between performance and soma design, turning lived menstrual experience into installations for touch and sound.
 - **Lisa Park** (1) — Artist working with biosensors, sound and installation. Korean-born, New York-based artist who uses EEG and heart-rate sensors to make her inner states visible and audible in water, sound and light. https://www.thelisapark.com
+- **Lisa Raphals** (1) — Professor of Chinese and Comparative Literature, University of California, Riverside. Scholar of early Chinese and ancient Greek thought.
 - **Lone Koefoed Hansen** (1) — Associate Professor of Digital Design, Aarhus University. Digital design researcher working on aesthetics, critique and embodied experience with technology.
 - **Lonnie Chien** (1) — PhD student, Stanford University; predoctoral researcher at the Human Computer Integration Lab, University of Chicago (2024–25). HCI researcher who works on embodied devices that use the user's own body, through muscle stimulation, as both input and output.
 - **Louise Grebel** (1) — Hip-hop dancer and researcher, STMS IRCAM–CNRS–Sorbonne Université. Hip-hop dancer and researcher who designs interactive movement sonification for improvisation and battles, working between IRCAM and the Creative Computing Institute at UAL.
@@ -8868,6 +9058,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Mary Overlie** (1) — Choreographer, originator of the Six Viewpoints. Mary Overlie (1946–2020) was a choreographer and teacher who originated the Six Viewpoints (space, shape, time, emotion, movement, story), taught at NYU's Experimental Theater Wing from 1978. https://en.wikipedia.org/wiki/Mary_Overlie
 - **Mary Starks Whitehouse** (1) — Dancer and dance therapist, originator of Authentic Movement. Mary Starks Whitehouse (1911–1979) studied with Mary Wigman and Martha Graham and, drawing on Jungian active imagination, developed 'movement in depth' in the 1950s. https://en.wikipedia.org/wiki/Authentic_Movement
 - **María Concepción Valdez Gastelum** (1) — Doctoral researcher, CICESE. HCI researcher designing sensory technologies with dancers, using body sensations as design material.
+- **María del Carmen López Sáenz** (1) — Professor of Philosophy, UNED (National Distance Education University). Phenomenologist and Merleau-Ponty scholar.
 - **Masaki Batoh** (1) — Musician; founder of the Tokyo band Ghost. Japanese musician who led the experimental rock group Ghost and later built a brainwave-to-sound device for Brain Pulse Music (2012). https://www.dragcity.com/artists/masaki-batoh
 - **Masaki Matsubara** (1) — Researcher, University of Tsukuba. Researcher working on human-robot interaction and contemplative technology.
 - **Matthew Botvinick** (1) — Cognitive neuroscientist; formerly Princeton University and DeepMind. Matthew Botvinick and Jonathan Cohen described the rubber hand illusion in 1998.
@@ -8892,6 +9083,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Miles Greenberg** (1) — Performance artist and sculptor. Canadian performance artist and sculptor born in 1997 in Montreal, who makes extreme durational performances in immersive, site-specific environments that treat the body as sculptural material, often through the lens of the African diaspora. https://www.milesgreenberg.com
 - **Milica Zec** (1) — Film director and VR storyteller. Milica Zec is a Serbian-born director who makes VR films about nature and empathy. https://www.treeofficial.com
 - **Min Tanaka** (1) — Dancer and actor (born 1945). Japanese dancer who left conventional dance in the 1970s, developed Body Weather training and founded Body Weather Farm in 1985. https://en.wikipedia.org/wiki/Min_Tanaka
+- **Miriam Kyselo** (1) — Philosopher and cognitive scientist. Philosopher of mind working on enactive accounts of the self.
 - **Mithil Guruvugari** (1) — Researcher, Human Computer Integration Lab, University of Chicago. HCI researcher working on electrical muscle stimulation for motor skills that depend on precise force.
 - **Mohammad Mahdi Dehshibi** (1) — Researcher, Universidad Carlos III de Madrid (i_mBODY Lab). Affective computing researcher working on multimodal sensing of body perception.
 - **Monica Tentori** (1) — Professor of Computer Science, CICESE. Ubiquitous computing researcher known for interactive and sensory technologies for children with autism and for movement.
@@ -8938,7 +9130,6 @@ Feeling with plants, animals, weather and ecosystems.
 - **Paul Bach-y-Rita** (1) — Neuroscientist and rehabilitation physician (1934–2006); University of Wisconsin–Madison. Pioneer of sensory substitution who, from 1969, let blind people perceive images through touch on the back and later the tongue.
 - **Paul Bucci** (1) — Researcher; formerly SPIN Lab, University of British Columbia. Paul Bucci led CuddleBits, small breathing robots prototyped together with their behaviour.
 - **Paul Dourish** (1) — Chancellor's Professor of Informatics, University of California, Irvine. Computer scientist and social scientist who brought phenomenology into HCI and defined embodied interaction. https://www.dourish.com
-- **Paul Strohmeier** (1) — Leader of the Sensorimotor Interaction group, Max Planck Institute for Informatics. HCI researcher who couples sensing and actuation to change how bodily experience feels, for example making rigid objects feel compliant through motion-coupled vibration. https://sensint.mpi-inf.mpg.de
 - **Paulina Kieliba** (1) — Cognitive neuroscientist; formerly Institute of Cognitive Neuroscience, University College London. Neuroscientist who led the first study of how days of wearing a robotic extra thumb change the brain's map of the hand.
 - **Pauline Oliveros** (1) — Composer, founder of Deep Listening. Pauline Oliveros (1932–2016) was a composer and accordionist, a founder of the San Francisco Tape Music Center, whose Sonic Meditations (1971) grew into the practice of Deep Listening. https://www.deeplistening.rpi.edu
 - **Perttu Hämäläinen** (1) — Associate Professor, Aalto University. Finnish researcher on movement games, martial-arts and acrobatics interfaces and simulated movement.
@@ -8965,6 +9156,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Robert Stock** (1) — Media and disability studies scholar. Media studies scholar who works on disability, assistive technologies and media in digital cultures, and co-edited a 2025 volume on dis/ability and media in the context of digitalization.
 - **Robin Bekrater-Bodmann** (1) — Researcher, Central Institute of Mental Health, Mannheim. Psychologist who studies phantom limbs, body representation and prosthesis embodiment in people with limb amputation.
 - **Robin Héron** (1) — Researcher, i3 (CNRS), Télécom Paris, Institut Polytechnique de Paris. Interaction and ergonomics researcher whose doctoral thesis took an interactionist approach to technology-mediated social touch.
+- **Romman Jahandideh** (1) — HCI researcher, working with Simon Fraser University and Politecnico di Torino. HCI researcher working on physiological cues for remote teamwork.
 - **Ron Kurtz** (1) — Psychotherapist, founder of the Hakomi Method. Ron Kurtz (1934–2011) developed the Hakomi Method in the 1970s, a body-centred psychotherapy that works in mindfulness, and co-founded the Hakomi Institute in 1981. https://hakomiinstitute.com
 - **Roope Raisamo** (1) — Professor of Computer Science, Tampere University; head of TAUCHI. HCI researcher on multimodal, haptic and gaze interaction who leads the Tampere Unit for Computer-Human Interaction (TAUCHI). https://research.tuni.fi/tauchi/
 - **Rosalind Picard** (1) — Professor, MIT Media Lab; founder of the Affective Computing group. Electrical engineer who founded the field of affective computing and co-founded Affectiva and Empatica. https://www.media.mit.edu/people/picard/overview/
@@ -8975,6 +9167,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **S. N. Goenka** (1) — Teacher of Vipassana meditation. Satya Narayan Goenka (1924–2013) was born in Burma to an Indian family, learned Vipassana from Sayagyi U Ba Khin and from 1969 taught free ten-day residential courses worldwide. https://www.dhamma.org
 - **Sachiyo Ito-Jaeger** (1) — Researcher, Faculty of Medicine and Health Sciences, University of Nottingham. Digital mental health researcher at the University of Nottingham who co-creates resources with young people and studies embodied approaches to well-being.
 - **Samira Mattissen** (1) — Researcher, HCI & Design Section, IT University of Copenhagen. Interaction design researcher studying self-care technologies and the menstrual cycle.
+- **Samory Houzangbe** (1) — Researcher, CHU Sainte-Justine Research Center. VR researcher working with rehabilitation teams and young people with motor disabilities.
 - **Samuel Bianchini** (1) — Artist and researcher; head of the Reflective Interaction group, EnsadLab, École nationale supérieure des Arts Décoratifs (EnsAD–PSL). French artist who makes 'behavioral objects': interactive and robotic installations whose movements invite a relationship with the viewer. https://reflectiveinteraction.ensadlab.fr/samuel-bianchini-dir/?lang=en
 - **Sanne Beijer** (1) — Design researcher, Department of Industrial Design, Eindhoven University of Technology. Design researcher at TU Eindhoven who designs warm, tactile artifacts for people in advanced dementia care and their caregivers.
 - **Sarah Fox** (1) — Assistant Professor, Human-Computer Interaction Institute, Carnegie Mellon University. HCI and design researcher on feminist hacking, menstrual technologies and labour.
@@ -9012,6 +9205,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **TERMINALBEACH** (1) — Artist duo (Peter Votava and Erich Berger). Austrian artist duo of Peter Votava and Erich Berger working with audiovisual performance, biofeedback and generative systems.
 - **Tabitha C. Peck** (1) — Associate Professor of Mathematics and Computer Science, Davidson College. Tabitha Peck studies avatar embodiment, bias and perception in VR.
 - **Taiga Suzuki** (1) — PhD student, The University of Tokyo (Inami-Monnai Laboratory) and AIST. Human-augmentation researcher who studies how a machine can take part in the timing of a movement while the person still drives it.
+- **Taisuke Murakami** (1) — Professor, Department of Creation and Representation, Aichi Shukutoku University. Media artist and researcher who builds XR works about infant perception and the body.
 - **Takanori Shibata** (1) — Chief senior research scientist, AIST (National Institute of Advanced Industrial Science and Technology). Japanese roboticist who has developed PARO, a therapeutic seal robot, since 1993. https://en.wikipedia.org/wiki/Paro_(robot)
 - **Tamar Dublin** (1) — Researcher, Media Innovation Lab (miLAB), Reichman University. Designer-researcher at Reichman University's miLAB who builds targeted-heat interfaces for meditation and breathing practice.
 - **Tao Ye** (1) — Choreographer; co-founder of TAO Dance Theater. Chinese choreographer who founded TAO Dance Theater in 2008 with Duan Ni and makes numbered works built on continuous circular movement. https://www.taodancetheater.com
@@ -9023,6 +9217,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Thomas Jacob Lawrence** (1) — PhD researcher, Goldsmiths, University of London. Researcher in interactive machine learning for movement-based interaction in virtual reality.
 - **Thomas Thwaites** (1) — Designer. Thomas Thwaites is a designer known for The Toaster Project and GoatMan. https://www.thomasthwaites.com
 - **Thórhildur Ásgeirsdóttir** (1) — Interaction design researcher, KTH Royal Institute of Technology. Thórhildur Ásgeirsdóttir uses soma design to rethink everyday relations with energy.
+- **Tian Zhao** (1) — Researcher, School of Arts and Communication, Beijing Normal University. Designer working on augmented reality for autistic children.
 - **Tina Stromsted** (1) — Jungian analyst, dance/movement therapist and somatic movement educator. American Jungian psychoanalyst, registered dance/movement therapist and somatic movement educator with some forty years of clinical practice; their Soul's Body Center joins Jungian depth work, somatics and Authentic Movement. https://www.tinastromsted.com
 - **Tom Calvert** (1) — Professor Emeritus, School of Interactive Arts and Technology, Simon Fraser University. Computer scientist who led the SFU team that built Life Forms (later DanceForms), a figure-animation tool for choreographers.
 - **Tony Shu** (1) — Bioengineer; PhD 2024, MIT, lead author of the osseointegrated mechanoneural prosthesis study in Hugh Herr's Biomechatronics group. Bioengineer who develops bone-anchored, neurally controlled leg prostheses with Hugh Herr's group at MIT.
@@ -9052,7 +9247,6 @@ Feeling with plants, animals, weather and ecosystems.
 - **Xiaoyan Wei** (1) — Researcher, University of Adelaide. HCI researcher studying physiological sensing in conversational AI and VR.
 - **Xiaoying Bie** (1) — Researcher, School of Art and Design, Guangdong University of Technology. Interaction designer working on wearables for children with sensory processing differences.
 - **Ximing Shen** (1) — Researcher, Embodied Media Project, Keio University Graduate School of Media Design (KMD). Researcher at Keio KMD who co-designs haptic performances with dancers and studies how audiences feel movement.
-- **Xinglin Sun** (1) — HCI researcher. HCI researcher who designs embodied probes for adolescent mental health.
 - **Xinyi Huang** (1) — Designer-researcher, Donghua University. Fashion and wearable-technology researcher at Donghua University who builds shape-changing garments and haptic wearables.
 - **Xueting Luo** (1) — Researcher, University of Leeds. Researcher at the University of Leeds who studies Chinese classical dance and martial arts through somaesthetics.
 - **Yang Chengfu** (1) — Tai chi master (1883–1936). Grandson of Yang Luchan who standardised the large-frame Yang-style tai chi form and taught it widely in Beijing, Shanghai and Nanjing. https://en.wikipedia.org/wiki/Yang_Chengfu
@@ -9064,7 +9258,10 @@ Feeling with plants, animals, weather and ecosystems.
 - **Yoichi Ochiai** (1) — Media artist; Associate Professor, University of Tsukuba (Digital Nature Group). Japanese media artist and computer scientist (b. 1987) whose idea of 'Digital Nature' treats computation as a new nature that merges with matter, bodies and landscape. https://digitalnature.slis.tsukuba.ac.jp/
 - **Yoko Ono** (1) — Artist, musician and peace activist. Japanese-American artist (born 1933) close to Fluxus, whose instruction pieces and performances ask the audience to complete the work with their own bodies. https://imaginepeace.com
 - **Yolande Strengers** (1) — Professor of Digital Technology and Society, Monash University. Sociologist of technology working on smart homes, gender and intimate technologies; co-author of The Smart Wife (2020).
+- **Yuheng Tao** (1) — Researcher, College of Design and Engineering, National University of Singapore. Researcher building soft pneumatic wearables for sport and breathing.
 - **Yun Ho** (1) — PhD student, Human Computer Integration Lab, University of Chicago. HCI researcher and artist who builds electrical muscle stimulation systems that assist the body, including AI-generated muscle guidance. https://yunho7464.github.io/
+- **Yunsun Shim** (1) — Design researcher, South Korea. Design researcher working on breathing interfaces in virtual reality.
+- **Yusuke Kawashima** (1) — Researcher, The University of Tokyo and Mitsubishi Electric. Haptics researcher working on how virtual bodies feel to the person wearing them.
 - **Yuting Xue** (1) — Artist and PhD researcher, School of Creative Media, City University of Hong Kong. Yuting Xue makes immersive installations and moving images built around multisensory interaction; she trained at the Royal College of Art.
 - **Zeami Motokiyo** (1) — Noh actor, playwright and theorist (c. 1363–1443). Master of Noh theatre whose secret treatises, such as the Fūshikaden and Kakyō, set out how an actor trains body, voice and awareness. https://en.wikipedia.org/wiki/Zeami_Motokiyo
 - **Zhao Zhao** (1) — Associate Professor, School of Computer Science, University of Guelph. Zhao Zhao researches games, play and social computing, including cross-cultural studies of Chinese social media.
