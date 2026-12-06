@@ -2,7 +2,7 @@
 
 以 Kristina Höök 一脉为中心的身体设计（soma design）与身体美学交互设计目录：把身与心当作同一个从内部被感受的身体的研究原型、设计方法、身体修习、艺术作品、表演与理论。领域包括：奠基（身体美学、现象学、东亚身心思想）、身体修习、身体设计方法、身体美学交互设计、增强与超人类的身体、情感回路与生物数据、运动与身体艺术、亲密与女性主义身体设计、健康与照护、社会身体，以及身体与机器、AI 与扩展现实。由 Reality Design Lab 整理，作为设计师、研究者、艺术家和学生的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://somatic.reality.design · 2026-12-05 · 692 位创作者 · 845 件作品
+https://somatic.reality.design · 2026-12-06 · 695 位创作者 · 848 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -146,6 +146,15 @@ Shusterman 提出的身体美学：身体是感官鉴赏与自我修养的所在
 ### 活的身体的现象学
 
 活的身体、肉身、体会、缺席的身体：Husserl、Merleau-Ponty、Sheets-Johnstone、Gendlin、Leder。
+
+#### 梅洛-庞蒂论焦虑与身体：对一则失声临床个案的反思（Anxiety and the Body in Merleau-Ponty: Reflection on a Clinical Case of Aphonia） — Gonçalo Abreu e Santos (2026)
+- 类型: 论文 · 身体与感官: 整体身心, 嗓音、声音与聆听
+- 核心想法: 像失声这样的症状，可以读作身心对世界与他人采取的一种姿态，而不是心理原因引起的身体结果。
+- 作品内容: 文章从梅洛-庞蒂对一位失声女子的解读出发，把症状看作她存在方式的表达，并据此描述焦虑：在焦虑中，被活出的身体那匿名而模糊的一面浮现出来。
+- 实现方式: 对《知觉现象学》中失声个案做现象学解读，并延伸到焦虑及其临床治疗。
+- 视角: 身心一体, 第一人称与亲身感受
+- 论文: https://doi.org/10.29173/pandpr29606 (Phenomenology & Practice, Dec 2026)
+- 项目主页: https://doi.org/10.29173/pandpr29606
 
 #### 具身：被身体化的心灵（Embodiment – Die verkörperte Psyche） — Thomas Fuchs (2026)
 - 类型: 书与文章 · 身体与感官: 整体身心
@@ -5909,6 +5918,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 
 身体性表演、歌唱的身体、与机器同台的歌剧。
 
+#### Körper 与 Leib 的两可：当代舞蹈的一种美学原则（Ambivalence of Koerper and Leib as an Aesthetic Principle of Contemporary Dance） — Arina L. Oksanicheva (2026)
+- 类型: 论文 · 身体与感官: 动作与动觉, 整体身心
+- 核心想法: 编舞可以让身体在物体与亲历主体之间来回翻转，舞者与观众感受到的正是这种翻转。
+- 作品内容: 文章讨论当代舞蹈如何运用身体的双重性：作为物体的身体（Körper）与作为人本身的活的身体（Leib），以 Steve Paxton 的接触即兴、Trisha Brown 的《Accumulation》、Pina Bausch 的《穆勒咖啡馆》和 Xavier Le Roy 的《Product of Circumstances》为例。
+- 实现方式: 对四部舞作做现象学分析，把表演者的运动意向、可见的形态与观众的知觉联系起来。
+- 视角: 动作与表达, 身心一体
+- 论文: https://doi.org/10.7256/2454-0625.2026.11.82430 (Culture and Art (Культура и искусство), Nov 2026)
+- 项目主页: https://doi.org/10.7256/2454-0625.2026.11.82430
+
 #### 蝙蝠之舞（Bat Dances） — Kareth Schaffer, Jonas Hauer (2026)
 - 类型: 表演、舞蹈与音乐 · 身体与感官: 新感官与替代感官, 嗓音、声音与聆听, 动作与动觉
 - 核心想法: 追问另一物种如何感知空间，并让作品可以用耳朵“读”，舞蹈就从眼睛转向听觉和对空间的身体感受。
@@ -6561,6 +6579,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 - 实现方式: 以“通过设计做研究”的方式，在数字避孕的情境下制作让人同处一室访问私密生育数据的实体器物，并在实验室研究中与参与者一起探索（KTH、RISE 与斯德哥尔摩大学）。
 - 视角: 身体间性, 身体数据与模糊性, 身体政治
 - 论文: https://doi.org/10.1145/3800645.3812866 (DIS 2026)
+
+#### 身体的革命：非裔拉丁双人舞中的性别、性与去殖民具身（Somatic Revolutions: Gender, Sexuality, and Decolonial Embodiment in Afro-Latin Partner Dance） — Amy Diane Morrow (2026)
+- 类型: 论文 · 身体与感官: 动作与动觉, 触摸与压力, 私密与激素的身体
+- 核心想法: 祖辈的知识存在于舞伴一起移动的方式里，所以跳舞可以是一种从身体内部认识、并重新协商性别与同意的方式。
+- 作品内容: 一篇自我民族志文章，把非裔拉丁双人舞读作承载离散记忆、性别、性、创伤、同意与情欲生命力的活档案，以 Katherine Dunham 的具身人类学为根基，并结合作者自己的舞蹈、教学和一次大学驻留。
+- 实现方式: 以身体自我民族志为主、结合表演民族志，在社交舞、身体教学法与媒体之间展开。
+- 视角: 身体政治, 身体间性, 第一人称与亲身感受
+- 论文: https://doi.org/10.1080/15240657.2026.2750632 (Studies in Gender and Sexuality, 2026)
+- 项目主页: https://doi.org/10.1080/15240657.2026.2750632
 
 #### 用身体想象：女性主义防身中女性具身赋权的思辨设计（Imagining with the Body: Speculative Designs for Women's Embodied Empowerment in Feminist Self-Defense） — Bojana Nikolovska (2025)
 - 类型: 论文 · 身体与感官: 动作与动觉, 整体身心
@@ -8792,6 +8819,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Amey Holden** (1) — 人机交互研究者（纽卡斯尔大学 Open Lab 博士）. 研究中风后上肢康复可穿戴技术的学者。
 - **Amirhosein Asghari Tavana** (1) — 坦佩雷大学游戏化研究组博士研究者. 研究触觉体验，以及如何评估用户对触觉的切身反应。
 - **Amon Rapp** (1) — 都灵大学计算机科学系副教授. 人机交互研究者，研究可穿戴设备、个人信息学与游戏，常借助现象学与后现象学理论。
+- **Amy Diane Morrow** (1) — 舞者兼学者. 舞者与学者，研究非裔拉丁双人舞、身体教学法与身体记忆。
 - **Amy Huggard** (1) — 设计师；Exertion Games Lab 校友（皇家墨尔本理工大学）. 游戏设计师，主导了《Musical Embrace》，一款由陌生人拥抱枕头状控制器来玩的游戏。
 - **Ana Paiva** (1) — 里斯本大学高等理工学院教授（GAIPS，INESC-ID）. Ana Paiva 在里斯本领导情感智能体与社交机器人研究。在欧盟 SAFIRA 项目中，Paiva 的团队与 Höök 的 SICS 团队一起做出了 SenToy。
 - **Andrés Lucero** (1) — 阿尔托大学交互设计教授. 交互设计研究者，研究参与式、游戏化与第一人称的设计方法。
@@ -8805,6 +8833,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Antti Oulasvirta** (1) — 阿尔托大学计算机科学教授. 人机交互研究者，早期研究移动与情境设计，后来研究交互的计算模型。
 - **Anu Valtonen** (1) — 拉普兰大学教授. 芬兰文化研究学者，采用女性主义新物质主义与多物种研究方法，长期在北方地区对睡眠进行（自我）民族志研究。 https://punctumbooks.com/titles/thinking-with-the-sleeping-body/
 - **Arife Dila Demir** (1) — 爱沙尼亚艺术学院设计师、研究者. Arife Dila Demir 是一位设计师，在身体设计中研究不适、疼痛与被感受的伦理；其曾与 KTH 研究者合写一篇关于身体伦理工作坊的 NordiCHI 2024 论文。
+- **Arina L. Oksanicheva** (1) — 美学与舞蹈研究者. 研究当代舞蹈的现象学与美学。
 - **Art Orienté Objet** (1) — Marion Laval-Jeantet 与 Benoît Mangin 组成的艺术家二人组. Art Orienté Objet 是法国艺术二人组，自 1991 年起在艺术、动物行为学与生物学的边缘工作。
 - **Arvid Guterstam** (1) — 神经科学家与医生；曾任职于卡罗林斯卡学院“脑、身体与自我实验室”. Henrik Ehrsson 实验室的研究者，创造了“拥有第三只手臂”等身体归属错觉。
 - **Astrid Twenebowa Larssen** (1) — 交互设计研究者，曾任职于悉尼科技大学. 交互设计研究者，研究基于动作的交互在动作者自身视角中的感受。
@@ -8916,6 +8945,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Gina Priano-Keyser** (1) — 演员训练者、气功修习者. 表演教师，把气功与 Alba 技术结合到演员训练中。
 - **Giovanna Colombetti** (1) — 埃克塞特大学哲学教授. 哲学家，把情感科学与生成论结合起来，主张整个活的身体而不只是大脑，才是感受的器官。 https://experts.exeter.ac.uk/1082-giovanna-colombetti
 - **Giulio Jacucci** (1) — 赫尔辛基大学计算机科学教授. 人机交互研究者，研究生理计算、隐式交互与信息检索；曾牵头欧盟 Symbiotic 研究网络，并主编 Symbiotic Interaction 会议论文集。 https://www.helsinki.fi/en/about-us/people/people-finder/giulio-jacucci-9076
+- **Gonçalo Abreu e Santos** (1) — 现象学与精神病理学研究者. 研究梅洛-庞蒂的身体现象学及其对临床精神医学的意义。
 - **Gopinaath Kannabiran** (1) — 哥本哈根信息技术大学交互设计研究者. 把酷儿、生态女性主义与性的视角带入人机交互与计算艺术。
 - **Grisha Coleman** (1) — 编舞家与媒体艺术家，美国东北大学. 编舞家、作曲者与媒体艺术家，作品包括 echo::system 与 Rehearsal for Everyday Life，把动作、声音与环境联系在一起。
 - **Grégoire Courtine** (1) — 洛桑联邦理工学院神经科学教授；.NeuroRestore 联合主任. 神经科学家，与神经外科医生 Jocelyne Bloch 合作，开发脊髓电刺激与脑-脊髓接口，帮助瘫痪者恢复行走。

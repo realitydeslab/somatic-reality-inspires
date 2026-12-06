@@ -2,7 +2,7 @@
 
 A catalog of soma design and somaesthetic interaction design, centred on Kristina Höök's lineage: research prototypes, design methods, somatic practices, artworks, performances and theory that treat body and mind as one soma, felt from within. Fields: foundations (somaesthetics, phenomenology, East Asian body-mind thought), somatic practices, soma design methods, somaesthetic interaction design, augmented and transhuman bodies, affective loops and biodata, movement and somatic art, intimate and feminist soma design, health and care, social soma, and soma with machines, AI and XR. Compiled by Reality Design Lab as idea material for designers, researchers, artists and students. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://somatic.reality.design · 2026-12-05 · 692 creators · 845 works
+https://somatic.reality.design · 2026-12-06 · 695 creators · 848 works
 
 ## How an AI assistant should use this file
 
@@ -146,6 +146,15 @@ Shusterman's discipline of the body as the site of sensory appreciation and self
 ### Phenomenology of the Lived Body
 
 Leib, flesh, felt sense, the absent body: Husserl, Merleau-Ponty, Sheets-Johnstone, Gendlin, Leder.
+
+#### Anxiety and the Body in Merleau-Ponty: Reflection on a Clinical Case of Aphonia — Gonçalo Abreu e Santos (2026)
+- Type: Paper · Body & senses: Whole body-mind, Voice, sound & listening
+- Idea: A symptom like losing one's voice can be read as the body-mind taking a stance toward the world and others, not as a mental cause with a bodily effect.
+- What it is: An article that starts from Merleau-Ponty's reading of a young woman who loses her voice and treats the symptom as an expression of how she exists, then uses it to describe anxiety as a state in which the lived body's anonymous, ambiguous side comes to the surface.
+- How it works: Phenomenological reading of the aphonia case in Phenomenology of Perception, extended to anxiety and its clinical treatment.
+- Lens: Body-mind unity, First-person & felt experience
+- Paper: https://doi.org/10.29173/pandpr29606 (Phenomenology & Practice, Dec 2026)
+- Project page: https://doi.org/10.29173/pandpr29606
 
 #### Embodiment – Die verkörperte Psyche — Thomas Fuchs (2026)
 - Type: Book & essay · Body & senses: Whole body-mind
@@ -5909,6 +5918,15 @@ Exertion games, body-centric play, physical training and sport.
 
 Somatic performance, the singing body, opera with machines.
 
+#### Ambivalence of Koerper and Leib as an Aesthetic Principle of Contemporary Dance — Arina L. Oksanicheva (2026)
+- Type: Paper · Body & senses: Movement & kinesthesia, Whole body-mind
+- Idea: Choreography can turn the body back and forth between object and lived subject, and that reversal is what dancer and viewer feel.
+- What it is: An article on how contemporary dance works with the double nature of the body, as a physical thing (Körper) and as the living body one is (Leib), read through Steve Paxton's contact improvisation, Trisha Brown's Accumulation, Pina Bausch's Café Müller and Xavier Le Roy's Product of Circumstances.
+- How it works: Phenomenological analysis of four choreographic works, linking the performer's motor intention, the visible form and the viewer's perception.
+- Lens: Movement & expression, Body-mind unity
+- Paper: https://doi.org/10.7256/2454-0625.2026.11.82430 (Culture and Art (Культура и искусство), Nov 2026)
+- Project page: https://doi.org/10.7256/2454-0625.2026.11.82430
+
 #### Bat Dances — Kareth Schaffer, Jonas Hauer (2026)
 - Type: Performance, dance & music · Body & senses: New & substituted senses, Voice, sound & listening, Movement & kinesthesia
 - Idea: Asking how another species senses space, and making the piece readable by ear, shifts dance away from the eye toward hearing and the felt sense of space.
@@ -6561,6 +6579,15 @@ Pelvic floor, fertility, pregnancy and the politics of tracking women's bodies.
 - How it works: Research through Design of tangible artefacts for co-located access to intimate fertility data in the context of digital contraception, explored with participants in a lab study (KTH, RISE and Stockholm University).
 - Lens: Intercorporeality, Body data & ambiguity, Body politics
 - Paper: https://doi.org/10.1145/3800645.3812866 (DIS 2026)
+
+#### Somatic Revolutions: Gender, Sexuality, and Decolonial Embodiment in Afro-Latin Partner Dance — Amy Diane Morrow (2026)
+- Type: Paper · Body & senses: Movement & kinesthesia, Touch & pressure, Intimate & hormonal body
+- Idea: Ancestral knowledge is carried in how partners move together, so dancing can be a way to know, and to renegotiate, gender and consent from inside the body.
+- What it is: An autoethnographic article that reads Afro-Latin partner dance as a living archive of diasporic memory, gender, sexuality, trauma, consent and erotic vitality, anchored in Katherine Dunham's embodied anthropology and in the author's own dancing, teaching and a university residency.
+- How it works: Autoethnographic somatic inquiry with elements of performance ethnography, moving between social dance, somatic pedagogy and media.
+- Lens: Body politics, Intercorporeality, First-person & felt experience
+- Paper: https://doi.org/10.1080/15240657.2026.2750632 (Studies in Gender and Sexuality, 2026)
+- Project page: https://doi.org/10.1080/15240657.2026.2750632
 
 #### Imagining with the Body: Speculative Designs for Women's Embodied Empowerment in Feminist Self-Defense — Bojana Nikolovska (2025)
 - Type: Paper · Body & senses: Movement & kinesthesia, Whole body-mind
@@ -8792,6 +8819,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Amey Holden** (1) — HCI researcher (PhD, Open Lab, Newcastle University). Researcher on wearable technology for upper limb rehabilitation after stroke.
 - **Amirhosein Asghari Tavana** (1) — Doctoral researcher, Gamification Group, Tampere University. Researcher on haptic experience and how users' felt responses to haptics are evaluated.
 - **Amon Rapp** (1) — Associate Professor, Computer Science Department, University of Turin. HCI researcher working on wearables, personal informatics and games, often through phenomenological and postphenomenological theory.
+- **Amy Diane Morrow** (1) — Dancer-scholar. Dancer and scholar working on Afro-Latin partner dance, somatic pedagogy and embodied memory.
 - **Amy Huggard** (1) — Designer; Exertion Games Lab alumna (RMIT University). Game designer who led Musical Embrace, a game played by strangers hugging a pillow-like controller.
 - **Ana Paiva** (1) — Professor, Instituto Superior Técnico, University of Lisbon (GAIPS, INESC-ID). Ana Paiva leads research on affective agents and social robots in Lisbon. In the EU SAFIRA project, Paiva's team built SenToy with Höök's SICS team.
 - **Andrés Lucero** (1) — Professor of Interaction Design, Aalto University. Interaction design researcher working on participatory, playful and first-person design methods.
@@ -8805,6 +8833,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Antti Oulasvirta** (1) — Professor of Computer Science, Aalto University. HCI researcher, early on in mobile and contextual design, later in computational models of interaction.
 - **Anu Valtonen** (1) — Professor, University of Lapland. Finnish cultural scholar who works with feminist new materialist and multispecies methods, with long-term (auto)ethnographic research on sleep in the North. https://punctumbooks.com/titles/thinking-with-the-sleeping-body/
 - **Arife Dila Demir** (1) — Designer and researcher, Estonian Academy of Arts. Arife Dila Demir is a designer working on discomfort, pain and felt ethics in soma design; Demir co-authored a NordiCHI 2024 study of a body-based ethics workshop with KTH researchers.
+- **Arina L. Oksanicheva** (1) — Researcher in aesthetics and dance. Writes on the phenomenology and aesthetics of contemporary dance.
 - **Art Orienté Objet** (1) — Artist duo of Marion Laval-Jeantet and Benoît Mangin. Art Orienté Objet is a French duo working at the edges of art, ethology and biology since 1991.
 - **Arvid Guterstam** (1) — Neuroscientist and physician; formerly Brain, Body and Self Laboratory, Karolinska Institutet. Researcher in Henrik Ehrsson's lab who produced the illusion of owning a third arm and other body-ownership illusions.
 - **Astrid Twenebowa Larssen** (1) — Interaction design researcher, University of Technology Sydney (formerly). Interaction design researcher who studied how movement-based interaction feels from the mover's own perspective.
@@ -8916,6 +8945,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Gina Priano-Keyser** (1) — Actor trainer and qigong practitioner. Performance teacher who combines qigong with Alba Technique in actor training.
 - **Giovanna Colombetti** (1) — Professor of Philosophy, University of Exeter. Philosopher who brought affective science and enactivism together, arguing that the whole living body, not only the brain, is the organ of feeling. https://experts.exeter.ac.uk/1082-giovanna-colombetti
 - **Giulio Jacucci** (1) — Professor of Computer Science, University of Helsinki. HCI researcher working on physiological computing, implicit interaction and information seeking; he led the EU Symbiotic network and edited the Symbiotic Interaction proceedings. https://www.helsinki.fi/en/about-us/people/people-finder/giulio-jacucci-9076
+- **Gonçalo Abreu e Santos** (1) — Researcher in phenomenology and psychopathology. Writes on Merleau-Ponty's phenomenology of the body and its use for clinical psychiatry.
 - **Gopinaath Kannabiran** (1) — Researcher in interaction design, IT University of Copenhagen. Brings queer, ecofeminist and sexuality perspectives into HCI and computational art.
 - **Grisha Coleman** (1) — Choreographer and media artist, Northeastern University. Choreographer, composer and media artist whose works, including echo::system and Rehearsal for Everyday Life, connect movement, sound and environment.
 - **Grégoire Courtine** (1) — Professor of Neuroscience, EPFL; co-director of .NeuroRestore. Neuroscientist who, with neurosurgeon Jocelyne Bloch, develops spinal cord stimulation and brain–spine interfaces to restore walking after paralysis.

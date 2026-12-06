@@ -1,12 +1,25 @@
 [
  {
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "title": "6 December 2026: anxiety, Körper and Leib, partner dance",
+  "title_zh": "2026 年 12 月 6 日：焦虑、Körper 与 Leib、双人舞",
+  "summary": "Three new papers: a Merleau-Pontian reading of anxiety through a clinical case of lost voice (Phenomenology & Practice), the Körper/Leib double body in contemporary dance from Paxton to Xavier Le Roy, and Amy Diane Morrow's somatic autoethnography of Afro-Latin partner dance, gender and consent.",
+  "summary_zh": "三篇新论文：借一则失声临床个案，以梅洛-庞蒂的方式解读焦虑（Phenomenology & Practice）；从 Paxton 到 Xavier Le Roy，当代舞蹈中 Körper 与 Leib 的双重身体；以及 Amy Diane Morrow 对非裔拉丁双人舞、性别与同意的身体自我民族志。",
+  "batches": [
+   "latest-2026-12b"
+  ]
+ },
+ {
   "id": "2026-12-05",
   "date": "2026-12-05",
   "title": "Early December 2026: SIGGRAPH Asia, wings, shared breath, Yuasa",
   "title_zh": "2026 年 12 月初：SIGGRAPH Asia、翅膀、共同的呼吸与汤浅泰雄",
   "summary": "Works that appeared since late November: from SIGGRAPH Asia 2026, a VR reading of Zhuangzi set to guzheng, an inflatable suit for reliving a baby's body, avatar bodies whose material you can feel and a human–robot dance duet; Joakinator turning muscle tension into sound (ACII 2026), virtual wings moved by the belly, a sleeve that lets an esports team breathe together, and new philosophy on Merleau-Ponty with Yuasa Yasuo, the body in early China and Greece, trans phenomenology and Miriam Kyselo's The Relational Mind.",
   "summary_zh": "11 月下旬以来出现的作品：来自 SIGGRAPH Asia 2026 的随古筝展开的庄子 VR、让人重历婴儿身体的充气服、能感到材质的虚拟化身身体，以及一段人与机器人的双人舞；把肌肉张力变成声音的 Joakinator（ACII 2026）、用腹部扇动的虚拟翅膀、让电竞队伍一起呼吸的袖套；还有新的哲学著述：梅洛-庞蒂与汤浅泰雄、早期中国与希腊的身体观、跨性别现象学，以及 Miriam Kyselo 的《The Relational Mind》。",
-  "batches": ["latest-2026-12"]
+  "batches": [
+   "latest-2026-12"
+  ]
  },
  {
   "id": "2026-11-23",
@@ -15,7 +28,9 @@
   "title_zh": "2026 年 11 月：AI 里的心跳、VR 里的呼吸、AR 里的太极",
   "summary": "Works from UIST 2026 adjunct, VRST, SIGGRAPH Asia and NordiCHI 2026 follow-ups: synthetic heartbeats that shape trust in AI agents, a payphone that replays earlier callers' pulse and breath, shared breathing in VRChat, an AR performance with a tai chi master, a Daoist ritual walk as a prompt, and new books on the phenomenology of emotion regulation and enactivism. Earlier works also got new talk videos and images.",
   "summary_zh": "来自 UIST 2026 补充论文集、VRST、SIGGRAPH Asia 以及 NordiCHI 2026 的后续作品：影响人们是否信任 AI 代理的合成心跳、回放此前来电者脉搏与呼吸的公用电话、在 VRChat 中共享的呼吸、与太极师父合作的 AR 表演、以道教步罡为提示的生成装置，以及关于情绪调节现象学与生成主义的新书。上一轮的作品也补上了演讲视频和图片。",
-  "batches": ["latest-2026q4b"],
+  "batches": [
+   "latest-2026q4b"
+  ],
   "media": [
    "aryan-saini--pneunocchio",
    "jules-van-gurp--play-beyond-vision",
@@ -38,7 +53,11 @@
   "title_zh": "2026 年秋：NordiCHI、CHI PLAY、Ars Electronica 大奖",
   "summary": "Research published August–November 2026: menstrual and menopausal soma design from NordiCHI 2026, ballet sonification in TOCHI, playful bodies from CHI PLAY and UIST, Dunhuang feitian set moving by posture at ACM MM, Prix Ars Electronica 2026 works such as CHIMERIA, Tarek Atoui's Hold at Tate Modern, and autumn books on somatic practice, butoh and embodiment.",
   "summary_zh": "2026 年 8 月至 11 月发表的研究：NordiCHI 2026 上关于月经与更年期的身体设计、TOCHI 上的芭蕾声音化、CHI PLAY 与 UIST 上的玩乐身体、ACM MM 上随身姿舞动的敦煌飞天、CHIMERIA 等 2026 Ars Electronica 获奖作品、Tarek Atoui 在泰特现代美术馆的 Hold，以及关于身体实践、舞踏与具身性的秋季新书。",
-  "batches": ["latest-2026q4-hci", "latest-2026q4-art", "latest-2026q4-lineage"]
+  "batches": [
+   "latest-2026q4-hci",
+   "latest-2026q4-art",
+   "latest-2026q4-lineage"
+  ]
  },
  {
   "id": "2026-10-18",
@@ -47,7 +66,15 @@
   "title_zh": "2025–26 最新研究",
   "summary": "Soma design from CHI, DIS, TEI, UIST and MOCO 2025–26, Augmented Humans 2026, the Venice Biennale 2026 and new brain–computer interface studies in Nature and Science.",
   "summary_zh": "来自 CHI、DIS、TEI、UIST 与 MOCO 2025–26、Augmented Humans 2026、2026 威尼斯双年展的身体设计作品，以及《自然》《科学》上新的脑机接口研究。",
-  "batches": ["latest-affect-care", "latest-augmented", "latest-east-asia", "latest-foundations-art", "latest-kth-methods", "latest-machines-ai", "latest-movement-social"]
+  "batches": [
+   "latest-affect-care",
+   "latest-augmented",
+   "latest-east-asia",
+   "latest-foundations-art",
+   "latest-kth-methods",
+   "latest-machines-ai",
+   "latest-movement-social"
+  ]
  },
  {
   "id": "2026-09-29-bci",
@@ -56,7 +83,12 @@
   "title_zh": "脑机接口、Florian Mueller 与 Pedro Lopes",
   "summary": "Brain–computer interfaces read from the felt body, the human–computer integration literature, and the work of Florian 'Floyd' Mueller's Exertion Games Lab and Pedro Lopes's lab.",
   "summary_zh": "从被感受的身体出发理解脑机接口、人机融合（human–computer integration）文献，以及 Florian 'Floyd' Mueller 的 Exertion Games Lab 和 Pedro Lopes 实验室的作品。",
-  "batches": ["add-florian-mueller", "add-hcint-literature", "add-pedro-lopes", "augment-bci"]
+  "batches": [
+   "add-florian-mueller",
+   "add-hcint-literature",
+   "add-pedro-lopes",
+   "augment-bci"
+  ]
  },
  {
   "id": "2026-09-29-augmented",
@@ -65,7 +97,10 @@
   "title_zh": "新领域：增强与超人类身体",
   "summary": "Extra limbs, new senses, human–computer integration, cyborg art and transhuman thought, read from the felt body.",
   "summary_zh": "从被感受的身体出发看额外肢体、新感官、人机融合、赛博格艺术与超人类思想。",
-  "batches": ["augment-hci", "augment-art-theory"]
+  "batches": [
+   "augment-hci",
+   "augment-art-theory"
+  ]
  },
  {
   "id": "2026-09-29-launch",
@@ -74,6 +109,18 @@
   "title_zh": "上线",
   "summary": "The gallery opens: Kristina Höök's soma design lineage, first-person methods, somatic practices, East Asian body-mind thought, and the artworks and theory around them.",
   "summary_zh": "图库上线：Kristina Höök 的身体设计谱系、第一人称方法、身体实践、东亚身心思想，以及与之相关的艺术作品和理论。",
-  "batches": ["affect-biodata", "east-asia", "east-asia-2", "foundations", "hook-lab", "intimate-care", "methods", "movement-art", "movement-art-2", "practices", "social-machines"]
+  "batches": [
+   "affect-biodata",
+   "east-asia",
+   "east-asia-2",
+   "foundations",
+   "hook-lab",
+   "intimate-care",
+   "methods",
+   "movement-art",
+   "movement-art-2",
+   "practices",
+   "social-machines"
+  ]
  }
 ]

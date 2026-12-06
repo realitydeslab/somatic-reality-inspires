@@ -22,6 +22,7 @@ amar-dadamo | Amar D'Adamo | 2 works
 amey-holden | Amey Holden | 1 works
 amirhosein-asghari-tavana | Amirhosein Asghari Tavana | 1 works
 amon-rapp | Amon Rapp | 1 works
+amy-diane-morrow | Amy Diane Morrow | 1 works
 amy-huggard | Amy Huggard | 1 works
 ana-paiva | Ana Paiva | 1 works
 ana-tajadura-jimenez | Ana Tajadura-Jiménez | 12 works
@@ -44,6 +45,7 @@ antti-oulasvirta | Antti Oulasvirta | 1 works
 anu-valtonen | Anu Valtonen | 1 works
 anupriya-tuli | Anupriya Tuli | 4 works
 arife-dila-demir | Arife Dila Demir | 1 works
+arina-oksanicheva | Arina L. Oksanicheva | 1 works
 armagan-karahanoglu | Armağan Karahanoğlu | 2 works
 art-oriente-objet | Art Orienté Objet | 1 works
 arvid-guterstam | Arvid Guterstam | 1 works
@@ -191,6 +193,7 @@ gijs-huisman | Gijs Huisman | 2 works
 gina-priano-keyser | Gina Priano-Keyser | 1 works
 giovanna-colombetti | Giovanna Colombetti | 1 works
 giulio-jacucci | Giulio Jacucci | 1 works
+goncalo-abreu-e-santos | Gonçalo Abreu e Santos | 1 works
 gopinaath-kannabiran | Gopinaath Kannabiran | 1 works
 gregoire-courtine | Grégoire Courtine | 1 works
 grisha-coleman | Grisha Coleman | 1 works

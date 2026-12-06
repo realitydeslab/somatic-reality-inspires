@@ -1344,14 +1344,6 @@
   "batch": "latest-2026-12"
  },
  {
-  "name": "Amy Diane Morrow — Somatic Revolutions: Gender, Sexuality, and Decolonial Embodiment in Afro-Latin Partner Dance (Studies in Gender and Sexuality, Oct 2026)",
-  "why": "Autoethnographic somatic inquiry via Katherine Dunham; published in October, indexed in December.",
-  "link": "https://doi.org/10.1080/15240657.2026.2750632",
-  "found_via": "latest-2026-12",
-  "status": "open",
-  "batch": "latest-2026-12"
- },
- {
   "name": "Chen, Park, Ren, Balaam, Andrikopoulos — Press-Based Haptic Interaction via Structural Design of Pneumatic Soft Actuators (IROS 2026)",
   "why": "KTH (Balaam) work on press-based social touch; engineering framing, check for a felt-experience companion paper.",
   "link": "https://doi.org/10.1109/iros61738.2026.11776817",
@@ -1430,6 +1422,30 @@
   "found_via": "latest-2026-12",
   "status": "open",
   "batch": "latest-2026-12"
+ },
+ {
+  "name": "Arina Oksanicheva — check for Russian-language follow-ups on dance phenomenology",
+  "why": "Single article found; no other works verified.",
+  "link": "https://doi.org/10.7256/2454-0625.2026.11.82430",
+  "found_via": "latest-2026-12b",
+  "status": "open",
+  "batch": "latest-2026-12b"
+ },
+ {
+  "name": "Larocca — The Choreographing Possibility (Phenomenology & Practice, Dec 2026)",
+  "why": "Phenomenology of practice in a leadership class: bodily orientation, coordination and shared attention; education rather than soma design.",
+  "link": "https://doi.org/10.29173/pandpr29589",
+  "found_via": "latest-2026-12b",
+  "status": "open",
+  "batch": "latest-2026-12b"
+ },
+ {
+  "name": "Alshehri & Newbury — Tongue-to-forearm haptic feedback for adult L2 pronunciation (Frontiers in Computer Science, Dec 2026)",
+  "why": "Haptic feedback that encodes articulation (knowledge of performance) for speech learning; perspective piece, felt angle weak.",
+  "link": "https://doi.org/10.3389/fcomp.2026.2032108",
+  "found_via": "latest-2026-12b",
+  "status": "open",
+  "batch": "latest-2026-12b"
  },
  {
   "name": "Nina Davies — Image Syncers (2025; Prix Ars Electronica 2026 Interactive Art + Honorary Mention)",
