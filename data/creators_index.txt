@@ -42,6 +42,7 @@ antonin-cheymol | Antonin Cheymol | 1 works
 antonio-camurri | Antonio Camurri | 2 works
 antonio-damasio | Antonio Damasio | 2 works
 antti-oulasvirta | Antti Oulasvirta | 1 works
+antti-taipale | Antti Taipale | 1 works
 anu-valtonen | Anu Valtonen | 1 works
 anupriya-tuli | Anupriya Tuli | 4 works
 arife-dila-demir | Arife Dila Demir | 1 works
@@ -103,6 +104,7 @@ chunky-move | Chunky Move (Gideon Obarzanek with Frieder Weiss) | 1 works
 cindy-hsin-liu-kao | Cindy Hsin-Liu Kao | 1 works
 claire-petitmengin | Claire Petitmengin | 1 works
 clara-moge | Clara Moge | 1 works
+clare-croft | Clare Croft | 1 works
 clarice-hilton | Clarice Hilton | 1 works
 claudia-nunez-pacheco | Claudia Núñez-Pacheco | 12 works
 corina-sas | Corina Sas | 1 works
@@ -234,6 +236,7 @@ irene-kaklopoulou | Irene Kaklopoulou | 1 works
 iris-marion-young | Iris Marion Young | 1 works
 irmgard-bartenieff | Irmgard Bartenieff | 2 works
 j-c-r-licklider | J. C. R. Licklider | 1 works
+j-smeltzer | J. Smeltzer | 1 works
 jack-reynolds | Jack Reynolds | 1 works
 jacob-buur | Jacob Buur | 1 works
 jacqueline-borgstedt | Jacqueline Borgstedt | 1 works
@@ -474,6 +477,7 @@ omleila-mohammadi | Omleila Mohammadi | 2 works
 openbci | OpenBCI | 1 works
 orlan | ORLAN | 1 works
 orlando-zane-hunter-valentine | Orlando Zane Hunter-Valentine | 1 works
+orli-dahan | Orli Dahan | 1 works
 os-keyes | Os Keyes | 2 works
 oscar-tomico | Oscar Tomico | 1 works
 owen-harris | Owen Harris | 1 works
@@ -661,6 +665,7 @@ xiaoyan-wei | Xiaoyan Wei | 1 works
 xiaoying-bie | Xiaoying Bie | 1 works
 ximing-shen | Ximing Shen | 1 works
 xinglin-sun | Xinglin Sun | 2 works
+xinyi-angela-zhao | Xinyi Angela Zhao | 1 works
 xinyi-huang | Xinyi Huang | 1 works
 xueting-luo | Xueting Luo | 1 works
 yalin-wang | Yalin Wang | 2 works

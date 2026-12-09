@@ -16909,5 +16909,50 @@
   "year": 2026,
   "venue": "Studies in Gender and Sexuality",
   "url": "https://doi.org/10.1080/15240657.2026.2750632"
+ },
+ "doi:10.65872/teats.177810": {
+  "doi": "10.65872/teats.177810",
+  "ok": true,
+  "type": "doi",
+  "title": "Kinestopatia: Rethinking embodied interaction in theatre rehearsal",
+  "year": 2026,
+  "venue": "Näyttämö ja tutkimus",
+  "url": "https://doi.org/10.65872/teats.177810"
+ },
+ "doi:10.1353/pew.2026.a1010349": {
+  "doi": "10.1353/pew.2026.a1010349",
+  "ok": true,
+  "type": "doi",
+  "title": "Aidagara and the Embodied-Spatial Experience of Loneliness",
+  "year": 2026,
+  "venue": "Philosophy East and West",
+  "url": "https://doi.org/10.1353/pew.2026.a1010349"
+ },
+ "doi:10.1016/j.socscimed.2026.120138": {
+  "doi": "10.1016/j.socscimed.2026.120138",
+  "ok": true,
+  "type": "doi",
+  "title": "Between flesh and institution: A topology of embodied subjectivity in childbirth",
+  "year": 2027,
+  "venue": "Social Science &amp; Medicine",
+  "url": "https://doi.org/10.1016/j.socscimed.2026.120138"
+ },
+ "doi:10.1093/9780197827628.001.0001": {
+  "doi": "10.1093/9780197827628.001.0001",
+  "ok": true,
+  "type": "doi",
+  "title": "Queer Dance",
+  "year": 2027,
+  "venue": "",
+  "url": "https://doi.org/10.1093/9780197827628.001.0001"
+ },
+ "doi:10.1044/2026_jslhr-26-00272": {
+  "doi": "10.1044/2026_jslhr-26-00272",
+  "ok": true,
+  "type": "doi",
+  "title": "An Exploratory Study of Interoceptive Sensibility in Voice Therapy",
+  "year": 2026,
+  "venue": "Journal of Speech, Language, and Hearing Research",
+  "url": "https://doi.org/10.1044/2026_jslhr-26-00272"
  }
 }

@@ -2,7 +2,7 @@
 
 A catalog of soma design and somaesthetic interaction design, centred on Kristina Höök's lineage: research prototypes, design methods, somatic practices, artworks, performances and theory that treat body and mind as one soma, felt from within. Fields: foundations (somaesthetics, phenomenology, East Asian body-mind thought), somatic practices, soma design methods, somaesthetic interaction design, augmented and transhuman bodies, affective loops and biodata, movement and somatic art, intimate and feminist soma design, health and care, social soma, and soma with machines, AI and XR. Compiled by Reality Design Lab as idea material for designers, researchers, artists and students. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-https://somatic.reality.design · 2026-12-06 · 695 creators · 848 works
+https://somatic.reality.design · 2026-12-09 · 700 creators · 853 works
 
 ## How an AI assistant should use this file
 
@@ -453,6 +453,15 @@ Mind as lived, embodied action: Varela, Thompson, Rosch, Johnson, Lakoff, Noë, 
 ### Body-Mind Oneness in East Asian Thought
 
 Shinjin ichinyo, qi and self-cultivation: Yuasa Yasuo, Ichikawa Hiroshi, Zen, Daoist and Confucian body thought.
+
+#### Aidagara and the Embodied-Spatial Experience of Loneliness — Xinyi Angela Zhao (2026)
+- Type: Paper · Body & senses: Whole body-mind
+- Idea: Loneliness can be felt as a disruption of the space between bodies, because the self is partly made of that in-between.
+- What it is: A phenomenological account of loneliness as felt empty space between one's bodily self and others, built from first-person, literary and cinematic descriptions and grounded in Watsuji Tetsurō's aidagara, the lived in-betweenness of bodies.
+- How it works: Phenomenological analysis of first-person, literary and film descriptions, read through Watsuji's ethics of betweenness and compared with Western intersubjective phenomenology.
+- Lens: Intercorporeality, First-person & felt experience
+- Paper: https://doi.org/10.1353/pew.2026.a1010349 (Philosophy East and West, Dec 2026)
+- Project page: https://doi.org/10.1353/pew.2026.a1010349
 
 #### Comparative Perspectives on Embodiment: The Invention of the Body in China and Greece — Lisa Raphals (2026)
 - Type: Paper · Body & senses: Whole body-mind
@@ -4820,6 +4829,15 @@ EDA, heart rate, EMG, EEG turned into felt experience: from biodata to somadata.
 
 Heartbeat, gut, breath and inner sensations made perceptible or altered.
 
+#### An Exploratory Study of Interoceptive Sensibility in Voice Therapy — J. Smeltzer (2026)
+- Type: Paper · Body & senses: Voice, sound & listening, Pain & inner sensations
+- Idea: Changing the voice depends partly on how a person listens to and trusts the inside of their body.
+- What it is: A study of 76 people with voice disorders that links how they attend to bodily sensations (MAIA-2) to their voice: those who stay with sensations rather than tune them out responded better to vocal cues, and those who trust their bodily sensations were more likely to come back for therapy.
+- How it works: MAIA-2 questionnaire, auditory-perceptual voice evaluation and stimulability ratings, and chart data on attendance and home practice, analysed with regression models.
+- Lens: Care & healing, Attunement & appreciation
+- Paper: https://doi.org/10.1044/2026_jslhr-26-00272 (Journal of Speech, Language, and Hearing Research, Dec 2026)
+- Project page: https://doi.org/10.1044/2026_jslhr-26-00272
+
 #### Hearing the Invisible (Joakinator) — Joaquín R. Díaz Durán, Laia Turmo Vidal, Elena Márquez Segura, Ana Tajadura-Jiménez (2026)
 - Type: Research prototype · Body & senses: Muscle tension (EMG), Voice, sound & listening, Pain & inner sensations
 - Idea: Sonifying muscle tone works as a way of perceiving oneself: sound directs attention to inner sensation.
@@ -5958,6 +5976,15 @@ Somatic performance, the singing body, opera with machines.
 - Images: https://www.belgianpavilion.be/media-cms/miet-warlop-2C-plaster-hands.jpg
 - Project page: https://www.belgianpavilion.be
 
+#### Kinestopatia: Rethinking embodied interaction in theatre rehearsal — Antti Taipale (2026)
+- Type: Paper · Body & senses: Movement & kinesthesia, Whole body-mind
+- Idea: Shared embodied understanding is not a state a group reaches but something it keeps renegotiating body to body.
+- What it is: An ethnographic study of the rehearsals of A Doll's House at Rauma Theatre that introduces kinestopatia: the way an acting ensemble builds shared bodily understanding through coordinated perception and movement, layered memory and anticipation, and affective attunement to one another.
+- How it works: Ethnographic observation of a full rehearsal process and six phenomenographically analysed interviews, read through phenomenology of embodiment, affect theory and embodied cognition.
+- Lens: Intercorporeality, Attunement & appreciation
+- Paper: https://doi.org/10.65872/teats.177810 (Näyttämö ja tutkimus, Dec 2026)
+- Project page: https://journal.fi/teats/article/view/177810
+
 #### Rest! — Avital Meshi (2026)
 - Type: Performance, dance & music · Body & senses: Whole body-mind, Breath, Posture, balance & proprioception
 - Idea: Rest is an inner state that cannot be verified from outside; when a machine tries to read and manage it from posture alone, the gap between felt experience and algorithmic interpretation becomes visible.
@@ -6671,6 +6698,15 @@ Pelvic floor, fertility, pregnancy and the politics of tracking women's bodies.
 
 Bodies changing over a life: menopause, ageing, illness.
 
+#### Between flesh and institution: A topology of embodied subjectivity in childbirth — Orli Dahan (2026)
+- Type: Paper · Body & senses: Intimate & hormonal body, Pain & inner sensations, Voice, sound & listening
+- Idea: In birth the same bodily openness can be felt as violation or as release; what decides it is whether the woman is still recognised as an embodied knower.
+- What it is: A study of birth narratives from 20 women in Israel that maps how bodily exposure, fluids, nakedness and vocalising, and bodily strength were felt as humiliation, release or pride depending on whether caregivers recognised the birthing woman as someone who knows through her body.
+- How it works: Open, relational birth-narrative interviews 1–12 months postpartum, analysed with reflexive thematic analysis into three themes rather than stages.
+- Lens: Body politics, First-person & felt experience
+- Paper: https://doi.org/10.1016/j.socscimed.2026.120138 (Social Science & Medicine, Dec 2026)
+- Project page: https://doi.org/10.1016/j.socscimed.2026.120138
+
 #### Feminist Fabulations for Reworlding Menopause Care — Omleila Mohammadi, Bernhard Maurer, Verena Fuchsberger (2026)
 - Type: Paper · Body & senses: Intimate & hormonal body, Whole body-mind
 - Idea: Fabulation can open design to the plural, lived menopausal body that femtech's tracking paradigm leaves out.
@@ -6809,6 +6845,15 @@ Soma design with and for queer, trans and non-normative bodies.
 - Lens: Body politics, First-person & felt experience, Care & healing
 - Paper: https://doi.org/10.1145/3434167 (CSCW 2021 (PACM HCI))
 - Video: https://www.youtube.com/watch?v=9I6x4mlwChQ
+
+#### Queer Dance: Meanings and Makings — Clare Croft (2017)
+- Type: Book & essay · Body & senses: Movement & kinesthesia, Whole body-mind
+- Idea: Dancing is a public, physical way of being queer, and how a body moves can itself argue for a different social world.
+- What it is: An edited collection, now in a revised and expanded edition (Oxford University Press, December 2026), with chapters by dancers and scholars on how dancing bodies make queer lives visible and possible, from lesbian history and trans nonbinary bodies to Māori contemporary dance and Gu Jiani's choreography.
+- How it works: Edited volume of essays, interviews and artist writings that accompanies a website and live performance series.
+- Lens: Body politics, Movement & expression
+- Paper: https://doi.org/10.1093/9780197827628.001.0001 (Oxford University Press, revised and expanded edition, Dec 2026)
+- Project page: https://academic.oup.com/book/63800
 
 ## Health, Care & Wellbeing
 
@@ -8831,6 +8876,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Anran Feng** (1) — Design researcher, Patti & Rusty Rueff School of Design, Art, and Performance, Purdue University. Anran Feng researches olfactory design and how smell can be linked to gesture and bodily action in design teaching.
 - **Antonin Cheymol** (1) — VR researcher, Inria / Univ Rennes (IRISA), visiting the Human Computer Integration Lab, University of Chicago. Researcher who studies how virtual reality reshapes body perception, including what lingers after the headset comes off.
 - **Antti Oulasvirta** (1) — Professor of Computer Science, Aalto University. HCI researcher, early on in mobile and contextual design, later in computational models of interaction.
+- **Antti Taipale** (1) — Theatre researcher. Studies embodied interaction and ensemble work in theatre rehearsal.
 - **Anu Valtonen** (1) — Professor, University of Lapland. Finnish cultural scholar who works with feminist new materialist and multispecies methods, with long-term (auto)ethnographic research on sleep in the North. https://punctumbooks.com/titles/thinking-with-the-sleeping-body/
 - **Arife Dila Demir** (1) — Designer and researcher, Estonian Academy of Arts. Arife Dila Demir is a designer working on discomfort, pain and felt ethics in soma design; Demir co-authored a NordiCHI 2024 study of a body-based ethics workshop with KTH researchers.
 - **Arina L. Oksanicheva** (1) — Researcher in aesthetics and dance. Writes on the phenomenology and aesthetics of contemporary dance.
@@ -8875,6 +8921,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Cindy Hsin-Liu Kao** (1) — Faculty member in Human Centered Design, Cornell University; director of the Hybrid Body Lab. Taiwanese-American designer-researcher who made DuoSkin (on-skin interfaces from gold leaf) at the MIT Media Lab and leads the Hybrid Body Lab. https://www.hybridbody.human.cornell.edu
 - **Claire Petitmengin** (1) — Professor Emerita, Institut Mines-Télécom; member of the Archives Husserl, Paris. Philosopher and researcher who developed the micro-phenomenological interview from Varela's neurophenomenology and Vermersch's explicitation interview. https://www.microphenomenology.com
 - **Clara Moge** (1) — HCI researcher; formerly UCL Interaction Centre. Clara Moge studies how physiological data can be shared between people to support social and emotional connection.
+- **Clare Croft** (1) — Associate Professor of Dance, University of Michigan. Dance historian, dramaturg and curator working on queer and feminist dance.
 - **Clarice Hilton** (1) — Artist-researcher, Slade School of Fine Art, University College London. Clarice Hilton is an artist and researcher working with motion capture, dance and disabled artists on how movement technologies frame bodies.
 - **Corina Sas** (1) — Professor of Human-Computer Interaction and Digital Health, Lancaster University. HCI researcher on mindfulness, emotion regulation, memory and technologies for mental health.
 - **Cristina Albu** (1) — Associate Professor of Art History, University of Missouri-Kansas City. Art historian of art, technology and the cognitive sciences, author of Mirror Affect: Seeing Self, Observing Others in Contemporary Art (University of Minnesota Press, 2016). https://www.routledge.com/authors/i16998-cristina-albu
@@ -8980,6 +9027,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Irene Kaklopoulou** (1) — PhD researcher, Department of Informatics, Umeå University. Interaction design researcher exploring how self-tracking, biosensing and LLM-based tools can articulate bodily experience.
 - **Iris Marion Young** (1) — Political philosopher, University of Chicago (1949–2006). Feminist philosopher whose phenomenology of feminine bodily comportment showed how social norms shape how bodies move and feel their own capacities. https://en.wikipedia.org/wiki/Iris_Marion_Young
 - **J. C. R. Licklider** (1) — Psychologist and computer scientist (1915–1990). Psychoacoustician at MIT and BBN who, as head of ARPA's Information Processing Techniques Office, funded interactive computing and the networks that led to the internet. https://en.wikipedia.org/wiki/J._C._R._Licklider
+- **J. Smeltzer** (1) — Voice researcher, speech-language pathology. Studies voice disorders and voice therapy.
 - **Jack Reynolds** (1) — Professor of Philosophy, Deakin University. Philosopher working on phenomenology, Merleau-Ponty and embodied cognition.
 - **Jacob Buur** (1) — Professor of User-Centred Design, University of Southern Denmark. Design researcher who works on participatory innovation and on design as a bodily, material practice.
 - **Jacqueline Borgstedt** (1) — Researcher in affective touch and social robots, ETH Zurich; PhD, University of Glasgow. Researcher studying how robot touch can calm and comfort, notably with the furry seal robot PARO.
@@ -9151,6 +9199,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Oliver L. Haimson** (1) — Assistant Professor, School of Information, University of Michigan. Social computing researcher on trans people's experiences with technology; author of Trans Technologies (MIT Press, 2025).
 - **OpenBCI** (1) — Open-source biosensing hardware company. Company started by Joel Murphy and Conor Russomanno after a 2013 Kickstarter campaign; it makes low-cost open EEG/EMG/ECG boards and the Galea headset. https://openbci.com
 - **Orlando Zane Hunter-Valentine** (1) — Choreographer; Adjunct Professor of Dance, Ohio University. American choreographer who, asked to teach a 16-week Alexander Technique course at The Ohio State University, began developing AfrOist Body Governance with yaTande Whitney V. Hunter as an alternative rooted in African diasporic knowledge. https://journals.aau.dk/index.php/JOS/article/view/11114
+- **Orli Dahan** (1) — Researcher in the sociology of childbirth. Studies childbirth, maternity care and birthing women's experience.
 - **Oscar Tomico** (1) — Associate Professor, Eindhoven University of Technology; Elisava Barcelona. Design researcher on soft wearables, first-person and embodied design research.
 - **Owen Harris** (1) — VR designer and artist; co-creator of DEEP. Owen Harris makes meditative VR; he built DEEP with Niki Smit after using breathing to manage his own anxiety. https://www.exploredeep.com
 - **Paola Esposito** (1) — Departmental Lecturer in Visual, Material and Museum Anthropology, University of Oxford. Anthropologist and butoh practitioner who studies butoh as an artistic somatic practice for self-knowledge, creativity and healing. https://www.routledge.com/Bodily-Imagination-in-Butoh-Dance-Towards-an-Anthropology-with-Art-for-Creativity-and-Healing/Esposito/p/book/9781032284781
@@ -9277,6 +9326,7 @@ Feeling with plants, animals, weather and ecosystems.
 - **Xiaoyan Wei** (1) — Researcher, University of Adelaide. HCI researcher studying physiological sensing in conversational AI and VR.
 - **Xiaoying Bie** (1) — Researcher, School of Art and Design, Guangdong University of Technology. Interaction designer working on wearables for children with sensory processing differences.
 - **Ximing Shen** (1) — Researcher, Embodied Media Project, Keio University Graduate School of Media Design (KMD). Researcher at Keio KMD who co-designs haptic performances with dancers and studies how audiences feel movement.
+- **Xinyi Angela Zhao** (1) — Philosopher (phenomenology and Japanese philosophy). Works on phenomenology of emotion and embodiment in dialogue with Japanese philosophy.
 - **Xinyi Huang** (1) — Designer-researcher, Donghua University. Fashion and wearable-technology researcher at Donghua University who builds shape-changing garments and haptic wearables.
 - **Xueting Luo** (1) — Researcher, University of Leeds. Researcher at the University of Leeds who studies Chinese classical dance and martial arts through somaesthetics.
 - **Yang Chengfu** (1) — Tai chi master (1883–1936). Grandson of Yang Luchan who standardised the large-frame Yang-style tai chi form and taught it widely in Beijing, Shanghai and Nanjing. https://en.wikipedia.org/wiki/Yang_Chengfu

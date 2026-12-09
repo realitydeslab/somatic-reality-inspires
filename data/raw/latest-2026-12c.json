@@ -1,0 +1,153 @@
+{
+  "batch": "latest-2026-12c",
+  "creators": [
+    {
+      "id": "antti-taipale", "name": "Antti Taipale", "name_zh": "", "kind": "person",
+      "role": "Theatre researcher", "role_zh": "戏剧研究者",
+      "based": "Finland", "based_zh": "芬兰",
+      "bio": "Studies embodied interaction and ensemble work in theatre rehearsal.",
+      "bio_zh": "研究戏剧排练中的具身互动与剧组合作。",
+      "why": "Proposes kinestopatia, a concept for how an acting ensemble comes to share bodily understanding during rehearsal.",
+      "why_zh": "提出 kinestopatia 这一概念，用来描述演员剧组如何在排练中逐渐形成共享的身体理解。",
+      "disciplines": ["art", "philosophy"], "links": {}, "connected_to": [], "discovered_via": "seed"
+    },
+    {
+      "id": "xinyi-angela-zhao", "name": "Xinyi Angela Zhao", "name_zh": "", "kind": "person",
+      "role": "Philosopher (phenomenology and Japanese philosophy)", "role_zh": "哲学研究者（现象学与日本哲学）",
+      "based": "", "based_zh": "",
+      "bio": "Works on phenomenology of emotion and embodiment in dialogue with Japanese philosophy.",
+      "bio_zh": "研究情绪与具身的现象学，并与日本哲学对话。",
+      "why": "Uses Watsuji Tetsurō's aidagara to describe loneliness as a felt empty space between bodies.",
+      "why_zh": "借和辻哲郎的“间柄”，把孤独描述为身体之间被感到的一段空。",
+      "disciplines": ["philosophy"], "links": {}, "connected_to": [], "discovered_via": "seed"
+    },
+    {
+      "id": "orli-dahan", "name": "Orli Dahan", "name_zh": "", "kind": "person",
+      "role": "Researcher in the sociology of childbirth", "role_zh": "分娩社会学研究者",
+      "based": "Israel", "based_zh": "以色列",
+      "bio": "Studies childbirth, maternity care and birthing women's experience.",
+      "bio_zh": "研究分娩、产科照护与产妇的经验。",
+      "why": "Shows birthing women as embodied knowers whose flesh, fluids and voice are shaped by how institutions recognise them.",
+      "why_zh": "把产妇看作以身体认知的人，她们的血肉、体液与声音如何被感受，取决于机构是否承认她们。",
+      "disciplines": ["health"], "links": {}, "connected_to": [], "discovered_via": "seed"
+    },
+    {
+      "id": "clare-croft", "name": "Clare Croft", "name_zh": "", "kind": "person",
+      "role": "Associate Professor of Dance, University of Michigan", "role_zh": "密歇根大学舞蹈系副教授",
+      "based": "Ann Arbor, US", "based_zh": "安娜堡，美国",
+      "bio": "Dance historian, dramaturg and curator working on queer and feminist dance.",
+      "bio_zh": "舞蹈史学者、戏剧构作与策展人，研究酷儿与女性主义舞蹈。",
+      "why": "Her Queer Dance project treats dancing bodies as a site where queer lives are made and argued for in public.",
+      "why_zh": "她的 Queer Dance 项目把跳舞的身体看作酷儿生活在公共空间中被创造、被争取的地方。",
+      "disciplines": ["dance"], "links": {}, "connected_to": [], "discovered_via": "seed"
+    },
+    {
+      "id": "j-smeltzer", "name": "J. Smeltzer", "name_zh": "", "kind": "person",
+      "role": "Voice researcher, speech-language pathology", "role_zh": "嗓音研究者（言语语言病理学）",
+      "based": "", "based_zh": "",
+      "bio": "Studies voice disorders and voice therapy.",
+      "bio_zh": "研究嗓音障碍与嗓音治疗。",
+      "why": "Brings interoception into voice therapy, asking how attending to and trusting bodily sensations shapes vocal change.",
+      "why_zh": "把内感受带入嗓音治疗，探讨关注并信任身体感觉如何影响嗓音的改变。",
+      "disciplines": ["health"], "links": {}, "connected_to": [], "discovered_via": "seed"
+    }
+  ],
+  "works": [
+    {
+      "id": "antti-taipale--kinestopatia",
+      "creator_ids": ["antti-taipale"],
+      "title": "Kinestopatia: Rethinking embodied interaction in theatre rehearsal",
+      "year": 2026, "field": "movement", "sub": "performance", "also": ["social"],
+      "modalities": ["movement", "whole-soma"], "lenses": ["intercorporeality", "attunement"],
+      "kind": "paper",
+      "description": "An ethnographic study of the rehearsals of A Doll's House at Rauma Theatre that introduces kinestopatia: the way an acting ensemble builds shared bodily understanding through coordinated perception and movement, layered memory and anticipation, and affective attunement to one another.",
+      "description_zh": "对芬兰劳马剧院《玩偶之家》排练过程的民族志研究，提出 kinestopatia 一词：演员剧组通过协调的感知与动作、叠合的身体记忆与预期，以及彼此之间的情感调谐，逐步形成共享的身体理解。",
+      "idea_en": "Shared embodied understanding is not a state a group reaches but something it keeps renegotiating body to body.",
+      "idea_zh": "共享的身体理解不是一个群体到达的状态，而是在身体与身体之间不断重新协商的东西。",
+      "method": "Ethnographic observation of a full rehearsal process and six phenomenographically analysed interviews, read through phenomenology of embodiment, affect theory and embodied cognition.",
+      "method_zh": "对完整排练过程做民族志观察，并对六次访谈做现象图析，以具身现象学、情动理论与具身认知为框架解读。",
+      "keywords": ["kinestopatia", "theatre rehearsal", "ensemble", "attunement", "embodied cognition", "A Doll's House"],
+      "paper": {"url": "https://doi.org/10.65872/teats.177810", "doi": "10.65872/teats.177810", "arxiv": "", "venue": "Näyttämö ja tutkimus, Dec 2026", "title": "Kinestopatia: Rethinking embodied interaction in theatre rehearsal"},
+      "source_url": "https://journal.fi/teats/article/view/177810",
+      "code_url": "", "collections": [], "exhibited": []
+    },
+    {
+      "id": "xinyi-angela-zhao--aidagara-loneliness",
+      "creator_ids": ["xinyi-angela-zhao"],
+      "title": "Aidagara and the Embodied-Spatial Experience of Loneliness",
+      "year": 2026, "field": "foundations", "sub": "east-asian-thought", "also": ["social"],
+      "modalities": ["whole-soma"], "lenses": ["intercorporeality", "first-person"],
+      "kind": "paper",
+      "description": "A phenomenological account of loneliness as felt empty space between one's bodily self and others, built from first-person, literary and cinematic descriptions and grounded in Watsuji Tetsurō's aidagara, the lived in-betweenness of bodies.",
+      "description_zh": "一篇关于孤独的现象学论文：借第一人称、文学与电影中的描述，把孤独描写为自己的身体与他人之间被感到的一段空，并以和辻哲郎的“间柄”——身体之间被活出的“之间”——为依据。",
+      "idea_en": "Loneliness can be felt as a disruption of the space between bodies, because the self is partly made of that in-between.",
+      "idea_zh": "孤独可以被感受为身体之间那片空间的断裂，因为自我本身部分就由这个“之间”构成。",
+      "method": "Phenomenological analysis of first-person, literary and film descriptions, read through Watsuji's ethics of betweenness and compared with Western intersubjective phenomenology.",
+      "method_zh": "对第一人称、文学与电影描述做现象学分析，以和辻的“间柄”伦理学为线索，并与西方的交互主体现象学比较。",
+      "keywords": ["Watsuji Tetsurō", "aidagara", "間柄", "loneliness", "intercorporeality", "Japanese philosophy"],
+      "paper": {"url": "https://doi.org/10.1353/pew.2026.a1010349", "doi": "10.1353/pew.2026.a1010349", "arxiv": "", "venue": "Philosophy East and West, Dec 2026", "title": "Aidagara and the Embodied-Spatial Experience of Loneliness"},
+      "source_url": "https://doi.org/10.1353/pew.2026.a1010349",
+      "code_url": "", "collections": [], "exhibited": []
+    },
+    {
+      "id": "orli-dahan--flesh-and-institution-childbirth",
+      "creator_ids": ["orli-dahan"],
+      "title": "Between flesh and institution: A topology of embodied subjectivity in childbirth",
+      "year": 2026, "field": "intimate", "sub": "life-transitions", "also": ["care"],
+      "modalities": ["intimate-body", "pain-interoception", "voice-sound"], "lenses": ["body-politics", "first-person"],
+      "kind": "paper",
+      "description": "A study of birth narratives from 20 women in Israel that maps how bodily exposure, fluids, nakedness and vocalising, and bodily strength were felt as humiliation, release or pride depending on whether caregivers recognised the birthing woman as someone who knows through her body.",
+      "description_zh": "基于以色列 20 位女性的分娩叙事研究：身体的暴露、体液、赤裸与发声，以及身体的力量，被感受为屈辱、释放还是骄傲，取决于照护者是否承认产妇是一个以身体认知的人。",
+      "idea_en": "In birth the same bodily openness can be felt as violation or as release; what decides it is whether the woman is still recognised as an embodied knower.",
+      "idea_zh": "分娩中同样的身体敞开，可以被感受为侵犯，也可以是释放；决定它的，是女性是否仍被承认为以身体认知的人。",
+      "method": "Open, relational birth-narrative interviews 1–12 months postpartum, analysed with reflexive thematic analysis into three themes rather than stages.",
+      "method_zh": "在产后 1 到 12 个月进行开放式、关系性的分娩叙事访谈，用反身性主题分析归纳出三个主题，而非阶段。",
+      "keywords": ["childbirth", "embodied subjectivity", "maternity care", "bodily excess", "feminist phenomenology"],
+      "paper": {"url": "https://doi.org/10.1016/j.socscimed.2026.120138", "doi": "10.1016/j.socscimed.2026.120138", "arxiv": "", "venue": "Social Science & Medicine, Dec 2026", "title": "Between flesh and institution: A topology of embodied subjectivity in childbirth"},
+      "source_url": "https://doi.org/10.1016/j.socscimed.2026.120138",
+      "code_url": "", "collections": [], "exhibited": []
+    },
+    {
+      "id": "clare-croft--queer-dance",
+      "creator_ids": ["clare-croft"],
+      "title": "Queer Dance: Meanings and Makings",
+      "year": 2017, "field": "intimate", "sub": "queer-trans", "also": ["movement"],
+      "modalities": ["movement", "whole-soma"], "lenses": ["body-politics", "movement-expression"],
+      "kind": "publication",
+      "description": "An edited collection, now in a revised and expanded edition (Oxford University Press, December 2026), with chapters by dancers and scholars on how dancing bodies make queer lives visible and possible, from lesbian history and trans nonbinary bodies to Māori contemporary dance and Gu Jiani's choreography.",
+      "description_zh": "一部编著文集，2026 年 12 月由牛津大学出版社推出修订增补版。舞者与学者撰文讨论跳舞的身体如何让酷儿生活被看见、成为可能，内容从女同性恋历史、跨性别非二元的身体，到毛利当代舞和Gu Jiani的编舞。",
+      "idea_en": "Dancing is a public, physical way of being queer, and how a body moves can itself argue for a different social world.",
+      "idea_zh": "跳舞是一种公开的、身体性的酷儿存在方式，身体如何移动本身就可以为另一种社会世界发声。",
+      "method": "Edited volume of essays, interviews and artist writings that accompanies a website and live performance series.",
+      "method_zh": "收录论文、访谈与艺术家文字的编著，配合一个网站与现场演出系列。",
+      "keywords": ["queer dance", "LGBTQIA+", "choreography", "gender", "dance studies"],
+      "paper": {"url": "https://doi.org/10.1093/9780197827628.001.0001", "doi": "10.1093/9780197827628.001.0001", "arxiv": "", "venue": "Oxford University Press, revised and expanded edition, Dec 2026", "title": "Queer Dance: Meanings and Makings"},
+      "source_url": "https://academic.oup.com/book/63800",
+      "code_url": "", "collections": [], "exhibited": []
+    },
+    {
+      "id": "j-smeltzer--interoceptive-sensibility-voice-therapy",
+      "creator_ids": ["j-smeltzer"],
+      "title": "An Exploratory Study of Interoceptive Sensibility in Voice Therapy",
+      "year": 2026, "field": "affect", "sub": "interoception", "also": ["care"],
+      "modalities": ["voice-sound", "pain-interoception"], "lenses": ["care-healing", "attunement"],
+      "kind": "paper",
+      "description": "A study of 76 people with voice disorders that links how they attend to bodily sensations (MAIA-2) to their voice: those who stay with sensations rather than tune them out responded better to vocal cues, and those who trust their bodily sensations were more likely to come back for therapy.",
+      "description_zh": "对 76 位嗓音障碍患者的研究，把他们对身体感觉的关注方式（MAIA-2）与嗓音联系起来：倾向于留在身体感觉中而不是忽略它们的人，对发声提示反应更好；信任自身身体感觉的人，更可能回来继续治疗。",
+      "idea_en": "Changing the voice depends partly on how a person listens to and trusts the inside of their body.",
+      "idea_zh": "改变嗓音，部分取决于一个人如何倾听并信任自己身体的内部。",
+      "method": "MAIA-2 questionnaire, auditory-perceptual voice evaluation and stimulability ratings, and chart data on attendance and home practice, analysed with regression models.",
+      "method_zh": "结合 MAIA-2 问卷、听感知嗓音评估与可刺激性评分，以及就诊与居家练习记录，用回归模型分析。",
+      "keywords": ["interoception", "MAIA-2", "voice therapy", "voice disorders", "bodily awareness"],
+      "paper": {"url": "https://doi.org/10.1044/2026_jslhr-26-00272", "doi": "10.1044/2026_jslhr-26-00272", "arxiv": "", "venue": "Journal of Speech, Language, and Hearing Research, Dec 2026", "title": "An Exploratory Study of Interoceptive Sensibility in Voice Therapy"},
+      "source_url": "https://doi.org/10.1044/2026_jslhr-26-00272",
+      "code_url": "", "collections": [], "exhibited": []
+    }
+  ],
+  "leads": [
+    {"name": "Bella & Baggio — The pragmatist roots of the minimal self: Mead and James on interoception and enactive selfhood (Phenomenology and the Cognitive Sciences, Dec 2026)", "why": "Interoception and enactive selfhood; abstract elided by publisher, not read.", "link": "https://doi.org/10.1007/s11097-026-10238-z", "found_via": "seed", "status": "open"},
+    {"name": "Alice Vittoria — 'Open Your Body': The Walking–Foraging Continuum in Bayaka Sensory Ecology (Ethnoscripts, Dec 2026)", "why": "Walking as sensory pedagogy and an 'open' body among Bayaka foragers; anthropology, possible more-than-human / practices entry.", "link": "https://doi.org/10.15460/jngsvw77", "found_via": "seed", "status": "open"},
+    {"name": "Park et al. — Whirling Wishes: a paper-and-breath installation for hospital waiting spaces (SIGGRAPH Asia 2026 Posters)", "why": "Breath-driven installation for waiting patients; abstract and media not found yet.", "link": "https://doi.org/10.1145/3829333.3847895", "found_via": "seed", "status": "open"},
+    {"name": "Leena Yahya Sonbuol — Arts-Based Phenomenological Practice: The Water in Me Protocol (Visual Arts Research, 2026)", "why": "Breaching experiments on lived body, place and identity; possible method entry.", "link": "https://doi.org/10.5406/21518009.52.2.05", "found_via": "seed", "status": "open"}
+  ]
+}
