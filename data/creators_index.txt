@@ -4,8 +4,10 @@ ad-verheul | Ad Verheul | 1 works
 adrien-verhulst | Adrien Verhulst | 1 works
 aimee-mullins | Aimee Mullins | 1 works
 akifumi-takahashi | Akifumi Takahashi | 1 works
+alberica-bazzoni | Alberica Bazzoni | 1 works
 albrecht-schmidt | Albrecht Schmidt | 3 works
 alejandra-gomez-ortega | Alejandra Gómez Ortega | 2 works
+alessandra-florentina-randazzo | Alessandra Florentina Randazzo | 1 works
 alex-ahmed | Alex A. Ahmed | 1 works
 alexander-refsum-jensenius | Alexander Refsum Jensenius | 1 works
 alexander-toet | Alexander Toet | 1 works
@@ -27,6 +29,7 @@ amy-huggard | Amy Huggard | 1 works
 ana-paiva | Ana Paiva | 1 works
 ana-tajadura-jimenez | Ana Tajadura-Jiménez | 12 works
 andrea-stevenson-won | Andrea Stevenson Won | 2 works
+andreia-valente | Andreia Valente | 1 works
 andres-lucero | Andrés Lucero | 1 works
 andy-clark | Andy Clark | 2 works
 aneesha-singh | Aneesha Singh | 3 works
@@ -56,6 +59,7 @@ astrid-twenebowa-larssen | Astrid Twenebowa Larssen | 1 works
 atsuko-tanaka | Atsuko Tanaka | 1 works
 audrey-desjardins | Audrey Desjardins | 2 works
 avital-meshi | Avital Meshi | 2 works
+aysun-aydin | Aysun Aydın | 1 works
 baptiste-caramiaux | Baptiste Caramiaux | 2 works
 beanotherlab | BeAnotherLab | 1 works
 ben-shneiderman | Ben Shneiderman | 2 works
@@ -122,6 +126,7 @@ danielle-lottridge | Danielle Lottridge | 1 works
 danielle-wilde | Danielle Wilde | 3 works
 danlin-huang | Danlin Huang | 5 works
 daria-halprin | Daria Halprin | 1 works
+david-calvey | David Calvey | 1 works
 david-chalmers | David Chalmers | 1 works
 david-eagleman | David Eagleman | 1 works
 david-kirsh | David Kirsh | 1 works
@@ -129,6 +134,7 @@ david-rokeby | David Rokeby | 1 works
 david-rosenboom | David Rosenboom | 1 works
 deborah-hay | Deborah Hay | 1 works
 dennis-schleicher | Dennis Schleicher | 1 works
+dewi-candraningrum | Dewi Candraningrum | 1 works
 diane-gromala | Diane Gromala | 2 works
 dianya-mia-hua | Dianya Mia Hua | 1 works
 die-gute-fabrik | Die Gute Fabrik | 1 works
@@ -170,8 +176,10 @@ evan-thompson | Evan Thompson | 2 works
 eveliina-toivonen | Eveliina Toivonen | 1 works
 ezequiel-di-paolo | Ezequiel Di Paolo | 1 works
 f-matthias-alexander | F. Matthias Alexander | 1 works
+falk-heinrich | Falk Heinrich | 1 works
 fan-zhang | Fan Zhang | 1 works
 fannie-liu | Fannie Liu | 2 works
+federica-buongiorno | Federica Buongiorno | 1 works
 federico-espositi | Federico Espositi | 1 works
 florentina-holzinger | Florentina Holzinger | 1 works
 florian-mueller | Florian 'Floyd' Mueller | 66 works
@@ -199,13 +207,17 @@ goncalo-abreu-e-santos | Gonçalo Abreu e Santos | 1 works
 gopinaath-kannabiran | Gopinaath Kannabiran | 1 works
 gregoire-courtine | Grégoire Courtine | 1 works
 grisha-coleman | Grisha Coleman | 1 works
+guangrui-fan | Guangrui Fan | 1 works
 gudrun-margret-ivansdottir | Guðrún Margrét Ívansdóttir | 2 works
+haein-seo | Haein Seo | 1 works
 haiyan-zhang | Haiyan Zhang | 1 works
 han-shi | Han Shi | 1 works
 hannah-pelikan | Hannah Pelikan | 1 works
 hanne-de-jaegher | Hanne De Jaegher | 1 works
 hans-moravec | Hans Moravec | 1 works
+hee-ran-lee | Hee-Ran Lee | 1 works
 heidi-biggs | Heidi R. Biggs | 1 works
+helen-payne | Helen Payne | 1 works
 helena-qing-huang | Helena Qing Huang | 1 works
 helio-oiticica | Hélio Oiticica | 2 works
 henri-lorach | Henri Lorach | 1 works
@@ -216,6 +228,7 @@ hester-anderiesen-le-riche | Hester Anderiesen-Le Riche | 1 works
 hideyuki-ando | Hideyuki Ando | 1 works
 hiromi-nakamura | Hiromi Nakamura | 1 works
 hiroo-yamamura | Hiroo Yamamura | 1 works
+hitoshi-komatsu | Hitoshi Komatsu | 1 works
 holger-schnadelbach | Holger Schnädelbach | 1 works
 holland-haptics | Holland Haptics | 1 works
 homei-miyashita | Homei Miyashita | 1 works
@@ -229,6 +242,7 @@ hunter-schone | Hunter R. Schone | 1 works
 ichikawa-hiroshi | Ichikawa Hiroshi | 2 works
 ida-rolf | Ida Rolf | 1 works
 iddo-wald | Iddo Yehoshua Wald | 1 works
+iira-rautiainen | Iira Rautiainen | 1 works
 ilias-bergstrom | Ilias Bergström | 1 works
 ilse-middendorf | Ilse Middendorf | 1 works
 interaxon | InteraXon | 1 works
@@ -243,6 +257,7 @@ jacqueline-borgstedt | Jacqueline Borgstedt | 1 works
 jacques-vidal | Jacques J. Vidal | 1 works
 jakob-tholander | Jakob Tholander | 2 works
 jan-hulsegge | Jan Hulsegge | 1 works
+jan-sotkovsky | Jan Šotkovský | 1 works
 jane-aspell | Jane Aspell | 1 works
 jane-fulton-suri | Jane Fulton Suri | 1 works
 janet-adler | Janet Adler | 1 works
@@ -301,6 +316,7 @@ karen-anne-cochrane | Karen Anne Cochrane | 2 works
 kareth-schaffer | Kareth Schaffer | 1 works
 karin-bogdanova | Karin Bogdanova | 1 works
 kate-marsh | Kate Marsh | 1 works
+kate-truitt | Kate Truitt | 1 works
 katherine-isbister | Katherine Isbister | 8 works
 katherine-rees | Katherine Rees | 1 works
 kathryn-linn-geurts | Kathryn Linn Geurts | 1 works
@@ -320,6 +336,7 @@ kirsten-boehner | Kirsten Boehner | 1 works
 konstantina-kilteni | Konstantina Kilteni | 1 works
 kouta-minamizawa | Kouta Minamizawa | 10 works
 kristi-kuusk | Kristi Kuusk | 1 works
+kristian-moltke-martiny | Kristian Moltke Martiny | 1 works
 kristina-hook | Kristina Höök | 48 works
 kristina-mah | Kristina Mah | 3 works
 kristina-popova | Kristina Popova | 4 works
@@ -344,6 +361,7 @@ lisa-feldman-barrett | Lisa Feldman Barrett | 1 works
 lisa-hofer | Lisa Hofer | 1 works
 lisa-park | Lisa Park | 1 works
 lisa-raphals | Lisa Raphals | 1 works
+lise-ulrik-andreasen | Lise Ulrik Andreasen | 1 works
 lone-koefoed-hansen | Lone Koefoed Hansen | 1 works
 lonnie-chien | Lonnie Chien | 1 works
 louise-grebel | Louise Grebel | 1 works
@@ -352,7 +370,7 @@ lucy-mcrae | Lucy McRae | 2 works
 lulu-sweigard | Lulu Sweigard | 1 works
 lygia-clark | Lygia Clark | 5 works
 mabel-todd | Mabel Elsworth Todd | 1 works
-madeline-balaam | Madeline Balaam | 23 works
+madeline-balaam | Madeline Balaam | 24 works
 madhuka-thisuri-de-silva | Madhuka Thisuri De Silva | 1 works
 magdalena-gorska | Magdalena Górska | 1 works
 mai-kamihori | Mai Kamihori | 1 works
@@ -379,6 +397,7 @@ marianna-obrist | Marianna Obrist | 3 works
 marie-louise-juul-sondergaard | Marie Louise Juul Søndergaard | 6 works
 mariko-mori | Mariko Mori | 1 works
 marina-abramovic | Marina Abramović | 2 works
+marina-guzzo | Marina Guzzo | 1 works
 marion-buchenau | Marion Buchenau | 1 works
 marion-rosen | Marion Rosen | 1 works
 mark-coniglio | Mark Coniglio / Troika Ranch (with Dawn Stoppiello) | 1 works
@@ -392,6 +411,7 @@ marta-pyvovarenko | Marta Pyvovarenko | 1 works
 marte-roel-lesur | Marte Roel Lesur | 1 works
 martin-hachet | Martin Hachet | 1 works
 martin-jonsson | Martin Jonsson | 3 works
+martin-pleiss | Martin Pleiß | 1 works
 mary-overlie | Mary Overlie | 1 works
 mary-starks-whitehouse | Mary Starks Whitehouse | 1 works
 masahiko-inami | Masahiko Inami | 6 works
@@ -514,6 +534,7 @@ pichet-klunchun | Pichet Klunchun | 1 works
 ping-hsuan-han | Ping-Hsuan Han | 1 works
 po-yao-wang | Po-Yao (Cosmos) Wang | 1 works
 prithiv-premkumar | Prithiv Premkumar | 1 works
+qiaoqiao-ren | Qiaoqiao Ren | 1 works
 r-michael-winters | R. Michael Winters | 1 works
 rachael-garrett | Rachael Garrett | 11 works
 rachel-keys | Rachel Keys | 1 works
@@ -581,11 +602,13 @@ shigenori-nagatomo | Shigenori Nagatomo | 1 works
 shigeo-yoshida | Shigeo Yoshida | 2 works
 shin-hanagata | Shin Hanagata | 1 works
 shizuto-masunaga | Shizuto Masunaga | 1 works
+shogo-tanaka | Shogo Tanaka | 1 works
 shu-lea-cheang | Shu Lea Cheang | 1 works
 shuai-zou | Shuai Zou | 1 works
 shunichi-kasahara | Shunichi Kasahara | 7 works
 shuto-takashita | Shuto Takashita | 1 works
 simo-jarvela | Simo Järvelä | 1 works
+simon-hoffding | Simon Høffding | 1 works
 siyi-liu | Siyi Liu | 2 works
 sofia-dahl | Sofia Dahl | 1 works
 somniacs | Somniacs | 1 works
@@ -667,6 +690,7 @@ ximing-shen | Ximing Shen | 1 works
 xinglin-sun | Xinglin Sun | 2 works
 xinyi-angela-zhao | Xinyi Angela Zhao | 1 works
 xinyi-huang | Xinyi Huang | 1 works
+xinyi-li | Xinyi Li | 1 works
 xueting-luo | Xueting Luo | 1 works
 yalin-wang | Yalin Wang | 2 works
 yang-chengfu | Yang Chengfu | 1 works
@@ -682,6 +706,7 @@ yohta-kitagawa | Yohta Kitagawa | 1 works
 yoichi-ochiai | Yoichi Ochiai | 1 works
 yoko-ono | Yoko Ono | 1 works
 yolande-strengers | Yolande Strengers | 1 works
+yoon-kyung-shon | Yoon Kyung Shon | 1 works
 yuasa-yasuo | Yuasa Yasuo | 2 works
 yudai-tanaka | Yudai Tanaka | 8 works
 yuheng-tao | Yuheng Tao | 1 works
@@ -696,5 +721,6 @@ zhao-zhao | Zhao Zhao | 1 works
 zhilong-yan | Zhilong Yan | 1 works
 zhuangzi | Zhuangzi | 2 works
 zhuying-li | Zhuying Li | 12 works
+ziyu-chen | Ziyu Chen | 1 works
 ziyue-piao | Ziyue Piao | 2 works
 zoe-qi-jing-li | Zoe Qi-Jing Li | 1 works

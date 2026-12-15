@@ -1480,6 +1480,166 @@
   "batch": "latest-2026-12c"
  },
  {
+  "name": "Schiphorst & Loke — Experience as Skill: The Somatic Turn in Human-Computer Interaction (Springer, announced for 2026)",
+  "why": "Core lineage book; no Crossref record or publisher page could be verified yet. Add as soon as it is out.",
+  "link": "https://link.springer.com/978-3-030-06196-8",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Li, Kapur, Chatain — Expected Comfort in Embodied Learning: framework and SECEL scale (TEI 2027)",
+  "why": "Scale for the physical, emotional and social comfort learners expect before a bodily activity; add when the TEI 2027 proceedings are out.",
+  "link": "https://arxiv.org/abs/2612.07801",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Chao & El-Zanfaly — Spatial++: embodied interaction configurations for co-creating with real-time generative AI (TEI 2027)",
+  "why": "Clay, instruments and hand movement as inputs to generative AI; agency depends on legible mappings. Body mostly as input, borderline.",
+  "link": "https://arxiv.org/abs/2612.15248",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Gabrecht, Jetter, Matthies — FootHack: shoe prototype with pneumatic and vibrotactile feedback (IMWUT 10(4), Dec 2026)",
+  "why": "Alters gait and simulates terrain under the foot; engineering framing, little on felt experience.",
+  "link": "https://doi.org/10.1145/3857990",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Keelawat, He et al. — FlexGuard: design space for on-body feedback in strength training (IMWUT 10(4), Dec 2026)",
+  "why": "Co-design workshops where trainees built and tried low-fidelity on-body feedback; possible embodied-ideation method entry.",
+  "link": "https://doi.org/10.1145/3858001",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Meng et al. — When Ubiquitous Health Data Stops Helping: breakdowns of the data-interpretation-action loop at the end of life (IMWUT 10(4), Dec 2026)",
+  "why": "Terminal-stage patients ask for less data exposure and existential support; body data and care, not strongly somatic.",
+  "link": "https://doi.org/10.1145/3857984",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Ye, Ye, Abbott, Hoshino — Farewell: embodied VR interactions for grief-related reflection (Frontiers in Virtual Reality, Dec 2026)",
+  "why": "VR prototype where difficult thoughts become spheres to transform and release; formative study without bereaved participants. Figures available.",
+  "link": "https://doi.org/10.3389/frvir.2026.2029004",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Kees Blase — How HRV Biofeedback Can Show Results of Felt Sense and Emotional Desensitization (Biofeedback 54(3), 2026)",
+  "why": "Links Gendlin's felt sense to heart rate variability in 55 sessions; small practitioner study.",
+  "link": "https://doi.org/10.5298/1081-5937-54.03.54",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Horovitz & Dahan — Interoceptive pacing and the temporal organization of minimal selfhood (New Ideas in Psychology, 2027)",
+  "why": "Working proposal that bodily rhythms anchor the minimal self; theory, by an author already in the gallery (Orli Dahan).",
+  "link": "https://doi.org/10.1016/j.newideapsych.2026.101335",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Ward & Sacchet — An Enactive Account of Advanced Meditation (PsyArXiv, Dec 2026)",
+  "why": "Reads the jhana sequence and cessation through enactive sensorimotor teleology; preprint.",
+  "link": "https://doi.org/10.31234/7fzyx",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Mauro Carboni — Bio-Connectivity in Tai Chi: Attunements and Mirrorings (Athens Journal of Health and Medical Sciences, Dec 2026)",
+  "why": "Tai chi as mind–nervous system–muscle feedback loop, with parallels to the Eight Trigrams; argument is loose.",
+  "link": "https://doi.org/10.30958/ajhms.13-4-4",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Navarro et al. — Bartenieff Fundamentals in Dance, Music Therapy, and Occupational Therapy Education (The Arts in Psychotherapy, Dec 2026)",
+  "why": "Laban/Bartenieff practice in therapy education; abstract not available yet.",
+  "link": "https://doi.org/10.1016/j.aip.2026.102587",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Imani & Edalati — Dance as an Embodied Form of Resistance in Iran (Journal of Resistance Studies 12(2), 2026)",
+  "why": "Nine dance videos as everyday resistance; sociological more than somatic.",
+  "link": "https://doi.org/10.63961/2026.024",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Bavato, Fardo, Allen et al. — Large language models map bodily experience across psychoactive drugs (PsyArXiv, Dec 2026)",
+  "why": "Interoceptive content in 40,409 drug reports; cardiac sensations track difficult experiences. Computational, borderline.",
+  "link": "https://doi.org/10.31234/jhgse",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Nich Krause — a conversation with Charlotte Cooper on Fat Body Work: Somatics, Curiosity, Care, and Practice (Fat Studies, Dec 2026)",
+  "why": "Points to Cooper's book on fat bodies and somatics; book record not verified yet.",
+  "link": "https://doi.org/10.1080/21604851.2026.2775687",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "观照无形：感知、身体与观测 — Tsinghua University Art Museum with TAO Dance Theater 2 and the Tsinghua Neural Engineering Lab (Nov 2026)",
+  "why": "Public session where dancers led visitors through movement, breath, weight and touch, followed by an EEG talk; no image, video or paper found.",
+  "link": "https://www.tsinghua.edu.cn/info/1182/129536.htm",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Sundance Film Festival 2027 — New Frontier programme (announced 3 Dec 2026, festival 21–30 Jan 2027)",
+  "why": "Eleven projects including performances; the official page could not be read, so body-centred works are unchecked.",
+  "link": "https://sundance.org/blogs/2027-sundance-film-festival-announces-new-frontier-program",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Kerry Francksen — Embodied Dance Perspectives (Springer, due Jan 2027)",
+  "why": "Dancers' experience within digital performance; not published yet.",
+  "link": "https://link.springer.com/978-3-032-27727-5",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Benjamin Freeling — When emotions shape the perception of the virtual body (PhD thesis, Strasbourg, 2026)",
+  "why": "Three studies on how emotion modulates body ownership and agency in VR; thesis record only.",
+  "link": "https://doi.org/10.70675/319299c6zf85az4a20za112zc4f74b818fbc",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Alavi et al. — Soft actuator for pelvic floor muscle awareness (engrXiv, Dec 2026)",
+  "why": "Soft pneumatic actuator giving non-invasive feedback on pelvic floor contraction; engineering preprint, no user experience yet.",
+  "link": "https://doi.org/10.31224/9053",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12d"
+ },
+ {
   "name": "Nina Davies — Image Syncers (2025; Prix Ars Electronica 2026 Interactive Art + Honorary Mention)",
   "why": "Dancers reproduce AI-generated movement by hand; first shown 2025 (Future Gallery, Western Front 2026), so outside the date window. Strong dance-tech candidate.",
   "link": "https://archive.aec.at/prix/319490/",

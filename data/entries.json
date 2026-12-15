@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-15",
  "taxonomy": {
   "fields": [
    {
@@ -7849,7 +7849,7 @@
     "design"
    ],
    "discovered_via": "seed",
-   "work_count": 23
+   "work_count": 24
   },
   {
    "id": "rob-comber",
@@ -9410,6 +9410,542 @@
    "why_zh": "把内感受带入嗓音治疗，探讨关注并信任身体感觉如何影响嗓音的改变。",
    "disciplines": [
     "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "andreia-valente",
+   "links": {},
+   "connected_to": [],
+   "name": "Andreia Valente",
+   "kind": "person",
+   "role": "Researcher in human-computer interaction, ITI / LARSyS, Instituto Superior Técnico, University of Lisbon",
+   "role_zh": "里斯本大学高等理工学院 ITI / LARSyS 人机交互研究者",
+   "based": "Lisbon, PT",
+   "based_zh": "里斯本，葡萄牙",
+   "bio": "Studies wearable haptic biofeedback and its effects on perception and performance.",
+   "bio_zh": "研究可穿戴触觉生物反馈及其对感知与表现的影响。",
+   "why": "Shows that the tempo of a felt artificial heartbeat changes how long time seems to last.",
+   "why_zh": "她的研究表明，被感受到的人工心跳的快慢会改变人对时间长短的感觉。",
+   "disciplines": [
+    "hci"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yoon-kyung-shon",
+   "links": {},
+   "connected_to": [],
+   "name": "Yoon Kyung Shon",
+   "kind": "person",
+   "role": "Researcher in computer science, University of Maryland, College Park",
+   "role_zh": "马里兰大学帕克分校计算机科学研究者",
+   "based": "College Park, US",
+   "based_zh": "帕克分校，美国",
+   "bio": "Works on wearable electrical stimulation for stress, with Pablo E. Paredes.",
+   "bio_zh": "与 Pablo E. Paredes 合作，研究用于缓解压力的可穿戴电刺激。",
+   "why": "Asks how electrical stimulation on the neck and arm is actually felt, not only what it does to physiology.",
+   "why_zh": "她追问颈部与手臂上的电刺激实际被感受成什么，而不只是它对生理的作用。",
+   "disciplines": [
+    "hci",
+    "engineering"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "guangrui-fan",
+   "links": {},
+   "connected_to": [],
+   "name": "Guangrui Fan",
+   "kind": "person",
+   "role": "Researcher, Taiyuan University of Science and Technology",
+   "role_zh": "太原科技大学研究者",
+   "based": "Taiyuan, CN",
+   "based_zh": "太原，中国",
+   "bio": "Studies how people live with consumer wearables and their scores.",
+   "bio_zh": "研究人们如何与消费级可穿戴设备及其评分共处。",
+   "why": "Describes wellness scores as authorities that users negotiate against what their own body tells them.",
+   "why_zh": "把健康评分描述为一种权威，使用者会拿自己身体的感受与它协商。",
+   "disciplines": [
+    "hci"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "ziyu-chen",
+   "links": {},
+   "connected_to": [],
+   "name": "Ziyu Chen",
+   "kind": "person",
+   "role": "Researcher, School of Art and Design, Zhejiang Sci-Tech University",
+   "role_zh": "浙江理工大学艺术与设计学院研究者",
+   "based": "Hangzhou, CN",
+   "based_zh": "杭州，中国",
+   "bio": "Works on pneumatic wearables and embodied experience.",
+   "bio_zh": "研究气动可穿戴设备与具身经验。",
+   "why": "Maps two decades of inflatable wearables by what they do to the felt body.",
+   "why_zh": "按照对被感受的身体所起的作用，梳理了二十多年的充气可穿戴研究。",
+   "disciplines": [
+    "design",
+    "hci"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "hitoshi-komatsu",
+   "links": {},
+   "connected_to": [],
+   "name": "Hitoshi Komatsu",
+   "kind": "person",
+   "role": "Researcher, Graduate School of Advanced Science and Technology, Japan Advanced Institute of Science and Technology (JAIST)",
+   "role_zh": "日本北陆先端科学技术大学院大学（JAIST）先端科学技术研究科研究者",
+   "based": "Ishikawa, JP",
+   "based_zh": "石川，日本",
+   "bio": "Studies how bodily skill is learned and put into words, in Takuichi Nishimura's group at JAIST.",
+   "bio_zh": "在 JAIST 的 Takuichi Nishimura 团队研究身体技能如何被习得、如何被说出来。",
+   "why": "Proposes a way for learners, an instructor and an AI to reason together from pre-verbal bodily sensations.",
+   "why_zh": "提出一种方法，让学习者、教练与 AI 从尚未成言的身体感觉出发一起推理。",
+   "disciplines": [
+    "hci",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "qiaoqiao-ren",
+   "links": {},
+   "connected_to": [],
+   "name": "Qiaoqiao Ren",
+   "kind": "person",
+   "role": "Researcher, KTH Royal Institute of Technology and Ghent University – imec",
+   "role_zh": "瑞典皇家理工学院（KTH）与根特大学 – imec 研究者",
+   "based": "Stockholm, SE",
+   "based_zh": "斯德哥尔摩，瑞典",
+   "bio": "Works on affective touch between people and robots.",
+   "bio_zh": "研究人与机器人之间的情感性触摸。",
+   "why": "Shows with Madeline Balaam and Tony Belpaeme that the meaning of a haptic pattern depends on the situation it arrives in.",
+   "why_zh": "与 Madeline Balaam、Tony Belpaeme 一起表明：一种触觉模式的含义取决于它出现的情境。",
+   "disciplines": [
+    "hci",
+    "engineering"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "helen-payne",
+   "links": {},
+   "connected_to": [],
+   "name": "Helen Payne",
+   "kind": "person",
+   "role": "Professor of Psychotherapy, University of Hertfordshire",
+   "role_zh": "赫特福德大学心理治疗教授",
+   "based": "Hatfield, UK",
+   "based_zh": "哈特菲尔德，英国",
+   "bio": "A pioneer of dance movement psychotherapy in the UK and developer of The BodyMind Approach.",
+   "bio_zh": "英国舞动心理治疗的先行者，The BodyMind Approach 的创立者。",
+   "why": "Her BodyMind Approach turns movement-based, arts-based group work into a way of learning to read the body's own signals.",
+   "why_zh": "她的 The BodyMind Approach 把以动作与艺术为基础的团体工作，变成学习读懂自己身体信号的方法。",
+   "disciplines": [
+    "somatics",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "kate-truitt",
+   "links": {},
+   "connected_to": [],
+   "name": "Kate Truitt",
+   "kind": "person",
+   "role": "Clinical psychologist, Truitt Institute",
+   "role_zh": "临床心理学家，Truitt Institute",
+   "based": "Los Angeles, US",
+   "based_zh": "洛杉矶，美国",
+   "bio": "Works on touch-based and neuroscience-informed approaches to trauma therapy.",
+   "bio_zh": "研究以触摸为基础、结合神经科学的创伤治疗方法。",
+   "why": "Defines mindful touch for psychotherapy and proposes interoceptive safety as what it works on.",
+   "why_zh": "为心理治疗界定了“正念触摸”，并提出它作用的对象是“内感受安全”。",
+   "disciplines": [
+    "health",
+    "somatics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "david-calvey",
+   "links": {},
+   "connected_to": [],
+   "name": "David Calvey",
+   "kind": "person",
+   "role": "Sociologist, Manchester Metropolitan University",
+   "role_zh": "曼彻斯特城市大学社会学者",
+   "based": "Manchester, UK",
+   "based_zh": "曼彻斯特，英国",
+   "bio": "Ethnographer who studies embodied practice from inside it.",
+   "bio_zh": "民族志研究者，从实践内部研究具身的修习。",
+   "why": "Writes a long-term sensory autoethnography of learning martial arts, attentive to flow and negotiated touch.",
+   "why_zh": "写下一部关于习武的长期感官自我民族志，关注“流”与被协商的触碰。",
+   "disciplines": [
+    "somatics",
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "haein-seo",
+   "links": {},
+   "connected_to": [],
+   "name": "Haein Seo",
+   "kind": "person",
+   "role": "Dance researcher, Dankook University",
+   "role_zh": "檀国大学舞蹈研究者",
+   "based": "South Korea",
+   "based_zh": "韩国",
+   "bio": "Studies contemporary dance and somatics as leisure and wellbeing practices.",
+   "bio_zh": "研究作为休闲与安适实践的现代舞与身体修习。",
+   "why": "Shows office workers' burnout as an embodied condition that dance and somatic practice can address.",
+   "why_zh": "她的研究把上班族的倦怠呈现为一种具身的状态，而舞蹈与身体修习可以回应它。",
+   "disciplines": [
+    "dance",
+    "somatics"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "xinyi-li",
+   "links": {},
+   "connected_to": [],
+   "name": "Xinyi Li",
+   "kind": "person",
+   "role": "Researcher, Beijing Normal University",
+   "role_zh": "北京师范大学研究者",
+   "based": "Beijing, CN",
+   "based_zh": "北京，中国",
+   "bio": "Studies contemplative practices and their psychological effects, with Xianglong Zeng.",
+   "bio_zh": "与 Xianglong Zeng 合作，研究冥想修习及其心理效果。",
+   "why": "Brings Huangting Jing meditation, a Daoist practice of imagining the inner body, into controlled trials.",
+   "why_zh": "把《黄庭经》冥想这一想象身体内部的道家修习带入对照试验。",
+   "disciplines": [
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "shogo-tanaka",
+   "links": {},
+   "connected_to": [],
+   "name": "Shogo Tanaka",
+   "name_zh": "田中彰吾",
+   "kind": "person",
+   "role": "Professor, Tokai University",
+   "role_zh": "东海大学教授",
+   "based": "Japan",
+   "based_zh": "日本",
+   "bio": "Philosopher and psychologist working on embodiment, the self and social understanding through phenomenology and cognitive science.",
+   "bio_zh": "哲学家与心理学家，以现象学与认知科学研究具身、自我与对他人的理解。",
+   "why": "Connects body schema, intercorporeality and the Japanese notion of aida into one account of embodied knowledge.",
+   "why_zh": "把身体图式、身体间性与日语中的“间”（aida）连成一套关于具身知识的论述。",
+   "disciplines": [
+    "philosophy",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "aysun-aydin",
+   "links": {},
+   "connected_to": [],
+   "name": "Aysun Aydın",
+   "kind": "person",
+   "role": "Philosopher, Düzce University",
+   "role_zh": "迪兹杰大学哲学研究者",
+   "based": "Düzce, TR",
+   "based_zh": "迪兹杰，土耳其",
+   "bio": "Works on phenomenology, enactivism and the philosophy of Eugene Gendlin.",
+   "bio_zh": "研究现象学、生成论与 Eugene Gendlin 的哲学。",
+   "why": "Uses Gendlin's body-environment process to link Merleau-Ponty's lived body to the enactive mind.",
+   "why_zh": "借 Gendlin 的“身体—环境过程”，把梅洛-庞蒂的活的身体与生成的心智连接起来。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "martin-pleiss",
+   "links": {},
+   "connected_to": [],
+   "name": "Martin Pleiß",
+   "kind": "person",
+   "role": "Researcher; PhD at RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion, University of Oslo",
+   "role_zh": "研究者；奥斯陆大学 RITMO 节奏、时间与运动跨学科研究中心博士",
+   "based": "Lübeck, DE",
+   "based_zh": "吕贝克，德国",
+   "bio": "Works on the phenomenology of novelty, perception and action in virtual reality.",
+   "bio_zh": "研究虚拟现实中新异事物、感知与行动的现象学。",
+   "why": "Describes how the body makes an unfamiliar virtual world livable, one reach and gesture at a time.",
+   "why_zh": "描述身体如何一次伸手、一个手势地，让一个陌生的虚拟世界变得可以栖居。",
+   "disciplines": [
+    "philosophy",
+    "art"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "falk-heinrich",
+   "links": {},
+   "connected_to": [],
+   "name": "Falk Heinrich",
+   "kind": "person",
+   "role": "Professor, Aalborg University",
+   "role_zh": "奥尔堡大学教授",
+   "based": "Aalborg, DK",
+   "based_zh": "奥尔堡，丹麦",
+   "bio": "Works on aesthetics, performativity and somaesthetics, and is an editor of The Journal of Somaesthetics.",
+   "bio_zh": "研究美学、表演性与身体美学，是 The Journal of Somaesthetics 的编辑之一。",
+   "why": "Develops a somaesthetic theory of beauty as something enacted in practice, from tango to yoga.",
+   "why_zh": "发展出一种身体美学的美的理论：美是在实践中被做出来的，从探戈到瑜伽。",
+   "disciplines": [
+    "philosophy",
+    "art"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "alberica-bazzoni",
+   "links": {},
+   "connected_to": [],
+   "name": "Alberica Bazzoni",
+   "kind": "person",
+   "role": "Assistant Professor in Comparative Literature, University for Foreigners of Siena",
+   "role_zh": "锡耶纳外国人大学比较文学助理教授",
+   "based": "Siena, IT",
+   "based_zh": "锡耶纳，意大利",
+   "bio": "Literary scholar working on embodiment, gender and performativity.",
+   "bio_zh": "文学研究者，研究具身、性别与表演性。",
+   "why": "Co-edited Performing Embodiment, which uses choreography as a way to think the body beyond mind–body dualism.",
+   "why_zh": "合编《Performing Embodiment》，以“编舞”为线索在身心二元之外思考身体。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "federica-buongiorno",
+   "links": {},
+   "connected_to": [],
+   "name": "Federica Buongiorno",
+   "kind": "person",
+   "role": "Assistant Professor in Theoretical Philosophy and Phenomenology of Technology, University of Florence",
+   "role_zh": "佛罗伦萨大学理论哲学与技术现象学助理教授",
+   "based": "Florence, IT",
+   "based_zh": "佛罗伦萨，意大利",
+   "bio": "Philosopher working on phenomenology and technology.",
+   "bio_zh": "哲学研究者，研究现象学与技术。",
+   "why": "Co-edited Performing Embodiment, bringing phenomenology to language, dance, sport and disability.",
+   "why_zh": "合编《Performing Embodiment》，把现象学带到语言、舞蹈、运动与残障的讨论中。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "kristian-moltke-martiny",
+   "links": {},
+   "connected_to": [],
+   "name": "Kristian Moltke Martiny",
+   "kind": "person",
+   "role": "Researcher, Enactlab, Copenhagen",
+   "role_zh": "哥本哈根 Enactlab 研究者",
+   "based": "Copenhagen, DK",
+   "based_zh": "哥本哈根，丹麦",
+   "bio": "Works on phenomenology in qualitative and participatory research.",
+   "bio_zh": "研究质性研究与参与式研究中的现象学。",
+   "why": "Argues for judging phenomenological research by its use to participants and society as well as by its rigour.",
+   "why_zh": "主张评价现象学研究时，既看严谨，也看它对参与者与社会的用处。",
+   "disciplines": [
+    "philosophy",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "simon-hoffding",
+   "links": {},
+   "connected_to": [],
+   "name": "Simon Høffding",
+   "kind": "person",
+   "role": "Researcher in philosophy, Universidad Autónoma de Madrid, and RITMO, University of Oslo",
+   "role_zh": "马德里自治大学哲学研究者，兼奥斯陆大学 RITMO 研究者",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Phenomenologist working on musical absorption, skilled performance and interview methods.",
+   "bio_zh": "现象学研究者，研究音乐中的专注沉浸、技艺性表演与访谈方法。",
+   "why": "Helped develop the phenomenological interview as a way to study skilled bodily experience.",
+   "why_zh": "参与发展了现象学访谈，用来研究有技艺的身体经验。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "alessandra-florentina-randazzo",
+   "links": {},
+   "connected_to": [],
+   "name": "Alessandra Florentina Randazzo",
+   "kind": "person",
+   "role": "Researcher in philosophy, Université Côte d'Azur",
+   "role_zh": "蔚蓝海岸大学哲学研究者",
+   "based": "Nice, FR",
+   "based_zh": "尼斯，法国",
+   "bio": "Works on aesthetics, improvisation and dance.",
+   "bio_zh": "研究美学、即兴与舞蹈。",
+   "why": "Reads dance improvisation as a contemporary technology of the self.",
+   "why_zh": "把舞蹈即兴读作当代的一种“自我技术”。",
+   "disciplines": [
+    "philosophy",
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "marina-guzzo",
+   "links": {},
+   "connected_to": [],
+   "name": "Marina Guzzo",
+   "kind": "person",
+   "role": "Artist and Adjunct Professor, Federal University of São Paulo (Unifesp)",
+   "role_zh": "艺术家，圣保罗联邦大学（Unifesp）副教授",
+   "based": "Santos, BR",
+   "based_zh": "桑托斯，巴西",
+   "bio": "Artist-researcher working between dance, performance and ecology.",
+   "bio_zh": "艺术家与研究者，工作于舞蹈、表演与生态之间。",
+   "why": "Treats choreography and somatic practice as ways of sensing and acting in the ecological crisis, from the Global South.",
+   "why_zh": "从全球南方出发，把编舞与身体修习当作在生态危机中感受与行动的方式。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "iira-rautiainen",
+   "links": {},
+   "connected_to": [],
+   "name": "Iira Rautiainen",
+   "kind": "person",
+   "role": "Researcher, Faculty of Education and Psychology, University of Jyväskylä",
+   "role_zh": "于韦斯屈莱大学教育与心理学院研究者",
+   "based": "Jyväskylä, FI",
+   "based_zh": "于韦斯屈莱，芬兰",
+   "bio": "Studies embodied social interaction with video analysis.",
+   "bio_zh": "用视频分析研究具身的社会互动。",
+   "why": "Describes the small shared choreographies through which people show they are in the moment together.",
+   "why_zh": "描述人们借以表明“此刻在一起”的那些细小的共同编舞。",
+   "disciplines": [
+    "philosophy",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "dewi-candraningrum",
+   "links": {},
+   "connected_to": [],
+   "name": "Dewi Candraningrum",
+   "kind": "person",
+   "role": "Scholar of gender studies, Universitas Muhammadiyah Surakarta",
+   "role_zh": "梭罗穆罕默迪亚大学性别研究学者",
+   "based": "Surakarta, ID",
+   "based_zh": "梭罗，印度尼西亚",
+   "bio": "Works on gender, literature and environmental humanities in Indonesia.",
+   "bio_zh": "研究印度尼西亚的性别、文学与环境人文。",
+   "why": "Reads the cross-gender lengger dance of Banyumas through Javanese kebatinan as an embodied way of knowing.",
+   "why_zh": "借爪哇的 kebatinan（内在灵性），把班尤马斯的跨性别 lengger 舞读作一种具身的认识方式。",
+   "disciplines": [
+    "philosophy",
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "hee-ran-lee",
+   "links": {},
+   "connected_to": [],
+   "name": "Hee-Ran Lee",
+   "kind": "person",
+   "role": "Performance researcher",
+   "role_zh": "表演研究者",
+   "bio": "Writes on performance, labour and the body.",
+   "bio_zh": "研究表演、劳动与身体。",
+   "why": "Analyses Eisa Jocson's Corponomy as an archive of bodily techniques formed in entertainment labour.",
+   "why_zh": "把 Eisa Jocson 的《Corponomy》分析为在娱乐劳动中形成的身体技术的档案。",
+   "disciplines": [
+    "art"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jan-sotkovsky",
+   "links": {},
+   "connected_to": [],
+   "name": "Jan Šotkovský",
+   "kind": "person",
+   "role": "Dramaturg, playwright and theatre researcher",
+   "role_zh": "戏剧构作、剧作家与戏剧研究者",
+   "based": "Czech Republic",
+   "based_zh": "捷克",
+   "bio": "Writes for the stage and studies dramatic writing through artistic research.",
+   "bio_zh": "为舞台写作，并以艺术研究的方式研究剧本写作。",
+   "why": "Describes playwriting as bodily work in which lines are tested through inner bodily response.",
+   "why_zh": "把剧本写作描述为身体的工作：台词要经过内在身体反应的检验。",
+   "disciplines": [
+    "art"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "lise-ulrik-andreasen",
+   "links": {},
+   "connected_to": [],
+   "name": "Lise Ulrik Andreasen",
+   "kind": "person",
+   "role": "Researcher, Danish School of Education, Aarhus University",
+   "role_zh": "奥胡斯大学丹麦教育学院研究者",
+   "based": "Denmark",
+   "based_zh": "丹麦",
+   "bio": "Ethnographer of young people's bodies and schooling.",
+   "bio_zh": "研究青少年的身体与学校教育的民族志学者。",
+   "why": "Shows how school timetables and toilets shape what menstruating is like for pupils.",
+   "why_zh": "她的研究表明，学校的课表与厕所如何决定学生来月经时的处境。",
+   "disciplines": [
+    "health",
+    "philosophy"
    ],
    "discovered_via": "seed",
    "work_count": 1
@@ -17171,6 +17707,116 @@
    ]
   },
   {
+   "id": "hitoshi-komatsu--ai-assisted-collaborative-abduction",
+   "creator_ids": [
+    "hitoshi-komatsu"
+   ],
+   "title": "AI-Assisted Collaborative Abduction (AACA)",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "ai-ml",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "movement",
+    "posture-balance"
+   ],
+   "lenses": [
+    "first-person",
+    "body-mind-unity"
+   ],
+   "kind": "method",
+   "description": "A coaching method in which learners post the surprises and discomforts they felt after practice to a group chat, and learners, an instructor and an AI propose explanations together. Each learner keeps the explanation that makes the movement actually become easier in their own body. It was tried with one instructor and four learners of cycling pedalling.",
+   "description_zh": "一种教练方法：学习者把练习后感到的意外与别扭发到群聊里，由学习者、教练与 AI 一起提出解释；每个人留下那条让动作在自己身上真的变轻松的解释。研究在一位教练和四位学习自行车踩踏的学员中试行。",
+   "idea_en": "An AI can help turn pre-verbal bodily experience into words and hypotheses, but the test of an explanation stays in the learner's body.",
+   "idea_zh": "AI 可以帮人把尚未成言的身体经验变成语言与假设，但一条解释对不对，仍要由学习者的身体来检验。",
+   "method": "Asynchronous AI-assisted group chat without face-to-face sessions; exploratory case study with qualitative analysis of 144 messages posted on 11 days.",
+   "method_zh": "不见面的异步 AI 辅助群聊；探索性个案研究，对 11 天里发布的 144 条消息做质性分析。",
+   "keywords": [
+    "somatic knowledge",
+    "身体知",
+    "abduction",
+    "large language models",
+    "motor skill coaching",
+    "cycling",
+    "embodied coherence"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/1963329/xml-images/fdgth-08-1963329-g001.webp"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fdgth.2026.1963329",
+    "doi": "10.3389/fdgth.2026.1963329",
+    "arxiv": "",
+    "venue": "Frontiers in Digital Health 8, Dec 2026",
+    "title": "AI-assisted collaborative abduction for somatic knowledge learning: a case study of cycling pedaling practice"
+   },
+   "source_url": "https://doi.org/10.3389/fdgth.2026.1963329",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "AI 辅助的协同溯因（AACA）",
+   "disciplines": [
+    "hci",
+    "health"
+   ]
+  },
+  {
+   "id": "alessandra-florentina-randazzo--aesthetics-of-existence-improvisation",
+   "creator_ids": [
+    "alessandra-florentina-randazzo"
+   ],
+   "title": "Aesthetics of Existence and the Transformative Power of Improvisation",
+   "year": 2026,
+   "field": "practices",
+   "sub": "dance-improvisation",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "movement",
+    "posture-balance"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "attunement",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "A philosophical article, informed by fieldwork in dance studios, arguing that regular improvisation, dance improvisation above all, works as a present-day 'technology of the self' in Foucault's sense. It shows how improvising changes how people picture precarity, deal with the unforeseen using what is at hand, and build physical skill through bodily awareness and shifting points of support.",
+   "description_zh": "一篇以舞蹈教室田野为依据的哲学文章，认为经常性的即兴，尤其是舞蹈即兴，是福柯意义上的当代“自我技术”。文章说明即兴如何改变人们对不稳定处境的想象，如何让人用手边的东西应对意外，以及如何通过身体觉察与支撑点的变化来发展身体技能。",
+   "idea_en": "Improvisation practised regularly reshapes a life: it retrains representation, sensibility and technique at once.",
+   "idea_zh": "经常练习即兴会重塑一个人的生活：它同时重新训练想象、感受力与技术。",
+   "method": "Fieldwork in dance studio practice combined with Foucault's aesthetics of existence and Rancière's notion of aesthetics.",
+   "method_zh": "舞蹈教室实践的田野工作，结合福柯的生存美学与朗西埃的美学概念。",
+   "keywords": [
+    "improvisation",
+    "dance improvisation",
+    "technologies of the self",
+    "Michel Foucault",
+    "aesthetics of existence",
+    "somatic practices"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/philosophies11060239",
+    "doi": "10.3390/philosophies11060239",
+    "arxiv": "",
+    "venue": "Philosophies 11(6), Dec 2026",
+    "title": "Aesthetics of Existence and the Transformative Power of Improvisation"
+   },
+   "source_url": "https://doi.org/10.3390/philosophies11060239",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "生存美学与即兴的转化力量",
+   "disciplines": [
+    "dance",
+    "philosophy"
+   ]
+  },
+  {
    "id": "alice-haynes--felt-asymmetry",
    "creator_ids": [
     "alice-haynes",
@@ -17499,6 +18145,62 @@
    "disciplines": [
     "dance",
     "philosophy"
+   ]
+  },
+  {
+   "id": "haein-seo--modern-dance-office-workers",
+   "creator_ids": [
+    "haein-seo"
+   ],
+   "title": "An Analysis of the Process of Physical Sensory Awareness, Burnout Recovery, and the Formation of Embodied Wellness Among Office Workers Through Modern Dance Leisure Activities",
+   "year": 2026,
+   "field": "practices",
+   "sub": "dance-improvisation",
+   "also": [
+    "care"
+   ],
+   "modalities": [
+    "movement",
+    "pain-interoception",
+    "whole-soma"
+   ],
+   "lenses": [
+    "attunement",
+    "care-healing",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "A grounded-theory study of office workers who took contemporary dance and somatics-based leisure classes for more than three months. Dulled by sedentary work and emotional labour, they met 'unfamiliar sensations' again through body scanning, release technique and improvisation, practised staying with sensation, and described ending up with 'a reconnected body' and less burnout.",
+   "description_zh": "一项扎根理论研究，对象是参加现代舞与身体修习类休闲课程三个月以上的上班族。久坐与情绪劳动让他们的身体变钝；通过身体扫描、放松技术与即兴，他们重新遇见“陌生的感觉”，练习停留在感觉里，最后描述自己得到了“重新连上的身体”，倦怠也减轻了。",
+   "idea_en": "Burnout is an embodied condition, and practising staying with bodily sensation in a safe, non-directive setting is one way out of it.",
+   "idea_zh": "倦怠是一种具身的状态；在安全、不加指令的环境里练习停留在身体感觉中，是走出它的一条路。",
+   "method": "In-depth interviews, participant observation and reflection journals (March–October 2025), analysed with Strauss and Corbin's open, axial and selective coding into a six-stage paradigm model.",
+   "method_zh": "深度访谈、参与观察与反思日记（2025 年 3 月至 10 月），按 Strauss 与 Corbin 的开放、主轴与选择性编码，归纳为六阶段的范式模型。",
+   "keywords": [
+    "contemporary dance",
+    "somatics",
+    "burnout",
+    "office workers",
+    "interoception",
+    "release technique",
+    "grounded theory"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.21097/ksw.2026.11.21.4.507",
+    "doi": "10.21097/ksw.2026.11.21.4.507",
+    "arxiv": "",
+    "venue": "Journal of the Korean Society for Wellness 21(4), Nov 2026",
+    "title": "An Analysis of the Process of Physical Sensory Awareness, Burnout Recovery, and the Formation of Embodied Wellness Among Office Workers Through Modern Dance Leisure Activities"
+   },
+   "source_url": "https://doi.org/10.21097/ksw.2026.11.21.4.507",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "上班族在现代舞休闲活动中的身体感觉觉察、倦怠恢复与具身安适的形成",
+   "disciplines": [
+    "dance",
+    "somatics"
    ]
   },
   {
@@ -17931,6 +18633,56 @@
    ]
   },
   {
+   "id": "aysun-aydin--between-phenomenology-and-enactivism",
+   "creator_ids": [
+    "aysun-aydin"
+   ],
+   "title": "Between Phenomenology and Enactivism: From Lived Body to Body-Environment Process",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "enactive",
+   "also": [],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "A philosophical article arguing that enactivism's account of organism and environment is not a direct continuation of Merleau-Ponty's lived body, and that Eugene Gendlin's process philosophy supplies the link. His 'body-environment' and 'interaction first' treat body and environment as one process from the start, not as two things that later enter into relation.",
+   "description_zh": "一篇哲学文章，认为生成论关于有机体与环境的说法并不是梅洛-庞蒂“活的身体”的直接延续，而 Eugene Gendlin 的过程哲学补上了中间的一环：他的“身体—环境”与“互动在先”把身体与环境看作从一开始就交织的同一个过程，而不是后来才发生关系的两样东西。",
+   "idea_en": "Between the lived body of phenomenology and the enactive mind sits Gendlin's body-environment process: body and world are made together, not joined afterwards.",
+   "idea_zh": "在现象学的活的身体与生成的心智之间，是 Gendlin 的身体—环境过程：身体与世界是一起生成的，而不是事后接上的。",
+   "method": "Conceptual analysis that re-reads co-constitution, structural coupling and sense-making through Gendlin's process ontology.",
+   "method_zh": "概念分析：借 Gendlin 的过程本体论重读共同构成、结构耦合与意义生成。",
+   "keywords": [
+    "Eugene Gendlin",
+    "process philosophy",
+    "lived body",
+    "Merleau-Ponty",
+    "enactivism",
+    "body-environment",
+    "sense-making"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.58634/felsefedunyasi.1978484",
+    "doi": "10.58634/felsefedunyasi.1978484",
+    "arxiv": "",
+    "venue": "Felsefe Dünyası 84, Dec 2026",
+    "title": "Between Phenomenology and Enactivism: From Lived Body to Body-Environment Process"
+   },
+   "source_url": "https://doi.org/10.58634/felsefedunyasi.1978484",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "在现象学与生成论之间：从活的身体到身体—环境过程",
+   "disciplines": [
+    "philosophy"
+   ]
+  },
+  {
    "id": "orli-dahan--flesh-and-institution-childbirth",
    "creator_ids": [
     "orli-dahan"
@@ -18094,6 +18846,59 @@
    ]
   },
   {
+   "id": "hee-ran-lee--corponomy-bodily-techniques",
+   "creator_ids": [
+    "hee-ran-lee"
+   ],
+   "title": "Bodily Techniques of Entertainment Labor and Lecture Performance: Focusing on Eisa Jocson's Corponomy",
+   "year": 2026,
+   "field": "movement",
+   "sub": "performance",
+   "also": [
+    "intimate"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-politics",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "A study of Corponomy (2017), a lecture performance by the Filipino artist Eisa Jocson in which her body, trained in pole dancing, macho dancing, Japanese hostess clubs and Disney princess performance, is presented as an archive of labour techniques. Looking at the 2023 Seoul performance, the paper asks how each technique was formed in paid work, what the stage makes visible, what the training cost, and what changes when a technique moves into art institutions.",
+   "description_zh": "关于菲律宾艺术家 Eisa Jocson 的讲座表演《Corponomy》（2017）的研究。她的身体受过钢管舞、macho dancing、日本陪酒俱乐部与迪士尼公主表演的训练，在作品中被呈现为一份劳动技术的档案。文章以 2023 年首尔的演出为对象，追问每种技术如何在有偿劳动中形成、舞台让什么变得可见、训练的代价是什么，以及技术进入艺术机构后发生了什么变化。",
+   "idea_en": "Bodily skill is formed inside economic transactions, and a trained body carries that history even when it performs as art.",
+   "idea_zh": "身体的技艺是在经济交易中形成的；受过训练的身体即使作为艺术出场，也带着那段历史。",
+   "method": "Performance analysis with four questions (transaction, visibility, cost of formation, transfer) applied to the performance, the artist's documentation, a post-show talk and a public artist talk.",
+   "method_zh": "表演分析：以交易、可见性、形成的代价与转移四个问题，考察演出本身、艺术家的记录、演后谈与公开的艺术家讲座。",
+   "keywords": [
+    "Eisa Jocson",
+    "Corponomy",
+    "lecture performance",
+    "affective labour",
+    "pole dancing",
+    "macho dancing",
+    "bodily knowledge"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.21184/jkeia.2026.11.20.7.69",
+    "doi": "10.21184/jkeia.2026.11.20.7.69",
+    "arxiv": "",
+    "venue": "Journal of the Korea Entertainment Industry Association 20(7), Dec 2026",
+    "title": "Bodily Techniques of Entertainment Labor and Lecture Performance: Focusing on Eisa Jocson's Corponomy"
+   },
+   "source_url": "https://doi.org/10.21184/jkeia.2026.11.20.7.69",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "娱乐劳动的身体技术与讲座表演：以 Eisa Jocson 的《Corponomy》为中心",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "richard-shusterman--shusterman-stelarc-dialogue",
    "creator_ids": [
     "richard-shusterman",
@@ -18201,6 +19006,62 @@
    "title_zh": "身韵与武根：中国古典舞的身体美学回归",
    "disciplines": [
     "dance",
+    "philosophy"
+   ]
+  },
+  {
+   "id": "shogo-tanaka--body-of-wisdom",
+   "creator_ids": [
+    "shogo-tanaka"
+   ],
+   "title": "Body of Wisdom: The Embodied Dimensions of Life",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "phenomenology",
+   "also": [],
+   "modalities": [
+    "whole-soma",
+    "movement"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "intercorporeality",
+    "first-person"
+   ],
+   "kind": "publication",
+   "description": "A book on the embodied nature of knowledge by the philosopher and psychologist Shogo Tanaka. Chapters move from body schema and body image in motor learning and the question of whether one can be disembodied, to intercorporeality and aida, the shared in-between of people interacting, the narrative self, and the body as the subject of knowing, ending with habit, skilled action and contemplative practice.",
+   "description_zh": "哲学家与心理学家田中彰吾关于知识之具身性的著作。各章从运动学习中的身体图式与身体意象、人能否“脱离身体”的问题，写到身体间性与“间”（aida，人与人互动中共有的之间）、叙事自我，以及作为认识主体的身体，最后落在习惯、技艺性的行动与冥想修习上。",
+   "idea_en": "The body is not an instrument the mind uses but the medium through which we know, understand others and become wise.",
+   "idea_zh": "身体不是心智使用的工具，而是我们借以认识、理解他人并变得有智慧的媒介。",
+   "method": "Phenomenology in dialogue with cognitive science and psychology, with reflection on the methods and limits of studying embodied knowledge; published open access.",
+   "method_zh": "现象学与认知科学、心理学的对话，并反思研究具身知识的方法及其限度；以开放获取形式出版。",
+   "keywords": [
+    "embodied knowledge",
+    "body schema",
+    "body image",
+    "intercorporeality",
+    "aida",
+    "あいだ",
+    "Merleau-Ponty",
+    "narrative self"
+   ],
+   "images": [
+    "https://assets.cambridge.org/97810096/66596/large_cover/9781009666596i.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1017/9781009666541",
+    "doi": "10.1017/9781009666541",
+    "arxiv": "",
+    "venue": "Cambridge University Press, Dec 2026 (open access)",
+    "title": "Body of Wisdom: The Embodied Dimensions of Life"
+   },
+   "source_url": "https://doi.org/10.1017/9781009666541",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "智慧之身：生命的具身维度",
+   "disciplines": [
+    "health",
     "philosophy"
    ]
   },
@@ -18573,6 +19434,63 @@
    ]
   },
   {
+   "id": "marina-guzzo--choreographing-the-crisis",
+   "creator_ids": [
+    "marina-guzzo"
+   ],
+   "title": "Choreographing the Crisis: Gestures Between Art and Ecology",
+   "year": 2026,
+   "field": "movement",
+   "sub": "somatic-art",
+   "also": [
+    "practices"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma",
+    "touch"
+   ],
+   "lenses": [
+    "more-than-human",
+    "care-healing",
+    "body-politics"
+   ],
+   "kind": "publication",
+   "description": "A book by the Brazilian artist and researcher Marina Guzzo, with a preface by Erin Manning, that treats dance, performance and somatic practices as tools for resistance, care and renewal amid ecological collapse. Sixteen short chapters are named as verbs, from to ground, to rest and to vegetalize to to care, to touch and to fabulate, and the book closes with choreographic scores.",
+   "description_zh": "巴西艺术家与研究者 Marina Guzzo 的著作，Erin Manning 作序。书中把舞蹈、表演与身体修习当作在生态崩溃中抵抗、照护与更新的工具。十六个短章都以动词命名，从“落地”“休息”“植物化”到“照护”“触摸”“虚构”，书末附有编舞指令。",
+   "idea_en": "Choreography can be an open field for cultivating new ways of sensing and relating; rest, enchantment and refuge are political acts done with the body.",
+   "idea_zh": "编舞可以是一片开放的场地，用来培养新的感受与关联方式；休息、着迷与庇护，是用身体做出的政治行动。",
+   "method": "Artistic research at the meeting of body and landscape, drawing on multispecies thought, decolonial ecology and Indigenous cosmologies from the Global South.",
+   "method_zh": "在身体与风景交会处进行的艺术研究，借助多物种思想、去殖民生态学与全球南方的原住民宇宙观。",
+   "keywords": [
+    "choreography",
+    "ecology",
+    "somatic practices",
+    "multispecies",
+    "decolonial",
+    "rest",
+    "choreographic scores",
+    "Erin Manning"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.14361/9783839479445",
+    "doi": "10.14361/9783839479445",
+    "arxiv": "",
+    "venue": "transcript Verlag (Edition Kulturwissenschaft), Dec 2026",
+    "title": "Choreographing the Crisis: Gestures Between Art and Ecology"
+   },
+   "source_url": "https://doi.org/10.14361/9783839479445",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "为危机编舞：艺术与生态之间的姿态",
+   "disciplines": [
+    "art",
+    "dance"
+   ]
+  },
+  {
    "id": "lisa-raphals--invention-of-the-body-china-greece",
    "creator_ids": [
     "lisa-raphals"
@@ -18838,6 +19756,62 @@
    "disciplines": [
     "design",
     "hci"
+   ]
+  },
+  {
+   "id": "dewi-candraningrum--dancing-between-gods",
+   "creator_ids": [
+    "dewi-candraningrum"
+   ],
+   "title": "Dancing Between Gods: Otniel Tasman's Body Politics in Banyumas Lengger Performance",
+   "year": 2026,
+   "field": "intimate",
+   "sub": "queer-trans",
+   "also": [
+    "movement",
+    "practices"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-politics",
+    "movement-expression",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "A study of the Banyumas choreographer Otniel Tasman, who works in the cross-gender lengger lanang lineage of his teacher Dariah. Reading his book Lengger Agamaku (2024), three works (Nosheheorit, Amongster: Voyage of Lengger and the dance film Nyawiji) and interviews, it treats the dancing body as a site of kebatinan, Javanese spiritual interiority, in which mystical union and ancestral presence animate the dancer.",
+   "description_zh": "关于班尤马斯编舞家 Otniel Tasman 的研究。他承接老师 Dariah 的跨性别 lengger lanang 传统。文章细读他的著作《Lengger Agamaku》（2024）、三部作品（Nosheheorit、Amongster: Voyage of Lengger 与舞蹈影片 Nyawiji）以及访谈，把跳舞的身体看作 kebatinan（爪哇的内在灵性）发生的地方：神秘的合一与祖先的临在让舞者动起来。",
+   "idea_en": "Javanese kebatinan is an embodied way of knowing, and it resists being read only through Western queer and performance theory.",
+   "idea_zh": "爪哇的 kebatinan 是一种具身的认识方式，不能只用西方的酷儿理论与表演理论来读。",
+   "method": "Decolonial reading of the choreographer's book, three works and interviews conducted in 2025, proposing the concept gerak kebatinan (spirituality of movement).",
+   "method_zh": "以去殖民的方式解读编舞家的著作、三部作品与 2025 年的访谈，并提出 gerak kebatinan（动作的灵性）这一概念。",
+   "keywords": [
+    "Otniel Tasman",
+    "lengger lanang",
+    "Banyumas",
+    "kebatinan",
+    "cross-gender performance",
+    "Javanese dance",
+    "decolonial"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/01472526.2026.2775354",
+    "doi": "10.1080/01472526.2026.2775354",
+    "arxiv": "",
+    "venue": "Dance Chronicle, Dec 2026",
+    "title": "Dancing Between Gods: Otniel Tasman's Body Politics in Banyumas Lengger Performance"
+   },
+   "source_url": "https://doi.org/10.1080/01472526.2026.2775354",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "在诸神之间起舞：Otniel Tasman 在班尤马斯 lengger 表演中的身体政治",
+   "disciplines": [
+    "dance",
+    "philosophy"
    ]
   },
   {
@@ -19452,6 +20426,58 @@
    "disciplines": [
     "art",
     "design"
+   ]
+  },
+  {
+   "id": "yoon-kyung-shon--electrocalm",
+   "creator_ids": [
+    "yoon-kyung-shon"
+   ],
+   "title": "ElectroCalm",
+   "year": 2026,
+   "field": "care",
+   "sub": "stress-mental-health",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "electrical",
+    "touch"
+   ],
+   "lenses": [
+    "touching-back",
+    "care-healing"
+   ],
+   "kind": "prototype",
+   "description": "An eight-node array for transcutaneous electrical stimulation, tried on the neck and on the arm during a demanding memory task. People found both sites comparably comfortable but read the same stimulation differently depending on where it sat, and only neck stimulation produced cortical and autonomic changes consistent with lower stress.",
+   "description_zh": "一个八点位的经皮电刺激阵列，在高负荷记忆任务中分别贴在颈部和手臂上试用。人们觉得两个部位同样可以接受，但同样的刺激放在不同位置会被读出不同的意思；只有颈部的刺激带来了与压力下降一致的脑皮层与自主神经变化。",
+   "idea_en": "Where on the body a stimulation lands changes both what it does physiologically and what it is felt to mean.",
+   "idea_zh": "刺激落在身体的哪里，既改变它的生理作用，也改变它被感受到的意义。",
+   "method": "8-node TES array on neck versus arm during a 2-back task: a usability study of comfort and sensation, then an active versus inactive stimulation study with cortical and autonomic measures.",
+   "method_zh": "在 2-back 任务中把 8 点位经皮电刺激阵列分别置于颈部与手臂：先做关于舒适度与感觉的可用性研究，再以脑皮层与自主神经指标比较有刺激与无刺激。",
+   "keywords": [
+    "transcutaneous electrical stimulation",
+    "vagus nerve",
+    "electrotactile",
+    "stress",
+    "neck",
+    "wearable"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3857961",
+    "doi": "10.1145/3857961",
+    "arxiv": "",
+    "venue": "Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 10(4), Dec 2026",
+    "title": "ElectroCalm: Investigating User Experience and Physiological Responses to Multi-Node Transcutaneous Electrical Stimulation for Stress Modulation"
+   },
+   "source_url": "https://doi.org/10.1145/3857961",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "engineering",
+    "hci"
    ]
   },
   {
@@ -20235,6 +21261,60 @@
    ]
   },
   {
+   "id": "david-calvey--sensory-autoethnography-martial-arts",
+   "creator_ids": [
+    "david-calvey"
+   ],
+   "title": "Free your mind and be in the moment: A sensory longitudinal autoethnography of learning martial arts",
+   "year": 2026,
+   "field": "practices",
+   "sub": "east-asian-practices",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "movement",
+    "touch"
+   ],
+   "lenses": [
+    "first-person",
+    "intercorporeality",
+    "attunement"
+   ],
+   "kind": "paper",
+   "description": "A long-term sensory autoethnography of learning martial arts, mainly Jeet Kune Do, written from phenomenological and ethnomethodological sensibilities and borrowing from contact improvisation. Vignettes describe flow, negotiated touch between training partners, and the work of 'freeing the mind' so as to be in the moment.",
+   "description_zh": "一部关于习武（主要是截拳道）的长期感官自我民族志，带着现象学与常人方法学的敏感，并从接触即兴中取得启发。文中的片段描写了“流”、练习搭档之间被协商的触碰，以及为活在当下而“放空头脑”的功夫。",
+   "idea_en": "Skill in a martial art is learned between bodies, through touch negotiated moment by moment, and can be studied from inside the practice.",
+   "idea_zh": "武术的技艺是在身体与身体之间学会的，靠一刻一刻被协商的触碰；它可以从修习内部来研究。",
+   "method": "Longitudinal sensory autoethnography with ethnographic vignettes from training.",
+   "method_zh": "长期的感官自我民族志，以训练中的民族志片段为材料。",
+   "keywords": [
+    "martial arts",
+    "Jeet Kune Do",
+    "sensory autoethnography",
+    "flow",
+    "negotiated touch",
+    "contact improvisation"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1177/14687941261506697",
+    "doi": "10.1177/14687941261506697",
+    "arxiv": "",
+    "venue": "Qualitative Research, Dec 2026",
+    "title": "Free your mind and be in the moment: A sensory longitudinal autoethnography of learning martial arts"
+   },
+   "source_url": "https://doi.org/10.1177/14687941261506697",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "放空头脑，活在当下：一项关于习武的长期感官自我民族志",
+   "disciplines": [
+    "philosophy",
+    "somatics"
+   ]
+  },
+  {
    "id": "yunsun-shim--quantification-to-atmosphere",
    "creator_ids": [
     "yunsun-shim"
@@ -20841,6 +21921,60 @@
    "disciplines": [
     "art",
     "dance"
+   ]
+  },
+  {
+   "id": "xinyi-li--huangting-jing-meditation",
+   "creator_ids": [
+    "xinyi-li"
+   ],
+   "title": "Imagining the Inner Body: Huangting Jing Meditation and Positive Emotion",
+   "year": 2026,
+   "field": "practices",
+   "sub": "east-asian-practices",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "pain-interoception",
+    "whole-soma"
+   ],
+   "lenses": [
+    "attunement",
+    "body-mind-unity",
+    "care-healing"
+   ],
+   "kind": "paper",
+   "description": "Two randomised controlled trials of Huangting Jing meditation, a traditional Daoist practice that combines attention to the body with guided imagery. Against a waitlist it raised positive emotion; in the second trial it and mindfulness meditation both improved self-compassion, sleep and parts of interoceptive awareness, with bodily self-regulation and trusting as candidate pathways.",
+   "description_zh": "关于《黄庭经》冥想的两项随机对照试验。这是一种把对身体的关注与引导式想象结合起来的道家传统修习。与等待组相比，它提升了积极情绪；在第二项试验中，它与正念冥想都改善了自我关怀、睡眠和内感受觉察的若干维度，内感受中的自我调节与信任可能是起作用的途径。",
+   "idea_en": "Imagining the inside of the body, as Daoist practice has long done, is a culturally grounded route to trusting one's bodily sensations and to positive feeling.",
+   "idea_zh": "像道家修习长久以来所做的那样去想象身体的内部，是一条有文化根基的路，通向对身体感觉的信任与积极的感受。",
+   "method": "Study 1: 288 adults, practice versus waitlist. Study 2: 279 adults assigned to Huangting Jing meditation, mindfulness meditation or waitlist, measured at pretest, posttest and one-month follow-up, with exploratory mediation analysis.",
+   "method_zh": "研究一：288 名成人，修习组对等待组。研究二：279 名成人分到《黄庭经》冥想、正念冥想或等待组，在前测、后测与一个月随访时测量，并做探索性中介分析。",
+   "keywords": [
+    "Huangting Jing",
+    "黄庭经",
+    "Daoist meditation",
+    "guided imagery",
+    "interoceptive awareness",
+    "positive emotion",
+    "randomised controlled trial"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.31234/ze9b6",
+    "doi": "10.31234/ze9b6",
+    "arxiv": "",
+    "venue": "PsyArXiv preprint, Dec 2026",
+    "title": "Imagining the Inner Body: Huangting Jing Meditation and Positive Emotion"
+   },
+   "source_url": "https://doi.org/10.31234/ze9b6",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "想象内在的身体：《黄庭经》冥想与积极情绪",
+   "disciplines": [
+    "health"
    ]
   },
   {
@@ -21924,6 +23058,61 @@
    ]
   },
   {
+   "id": "kate-truitt--mindful-touch-in-psychotherapy",
+   "creator_ids": [
+    "kate-truitt"
+   ],
+   "title": "Mindful touch in psychotherapy: affective touch, interoceptive safety, and embodied clinical process",
+   "year": 2026,
+   "field": "practices",
+   "sub": "somatic-therapy",
+   "also": [
+    "care"
+   ],
+   "modalities": [
+    "touch",
+    "pain-interoception"
+   ],
+   "lenses": [
+    "care-healing",
+    "attunement"
+   ],
+   "kind": "paper",
+   "description": "A review that defines mindful touch in psychotherapy as intentional, gentle tactile input, applied by oneself, a clinician, a trusted other or through an object or device, with ongoing choice and attention to what the body does next. It separates slow stroking, static holding and alternating tapping, and proposes interoceptive safety: staying in contact with inner activation while still feeling able to continue, change or stop.",
+   "description_zh": "一篇综述，把心理治疗中的“正念触摸”界定为有意图的、温和的触觉输入：可以由自己、治疗师、可信任的他人施加，也可以借助物件或设备，过程中始终保有选择，并留意身体随后的反应。文章区分了缓慢抚触、静态按压或握持、交替轻拍，并提出“内感受安全”：在接触内在激活的同时，仍感到自己可以继续、调整或停下。",
+   "idea_en": "Touch can be specified physically, but what it means depends on body site, relationship, history and state; feeling safe inside one's own body is what the touch is for.",
+   "idea_zh": "触摸可以在物理上被规定，但它的意义取决于部位、关系、经历与当下状态；触摸要帮人找到的，是在自己身体里的安全感。",
+   "method": "Narrative synthesis of C-tactile and Aβ afferent research and of autonomic, endocrine and EEG studies, with a model of what touch is for before, during and after emotionally salient work.",
+   "method_zh": "叙述性综合 C 触觉纤维与 Aβ 传入研究，以及自主神经、内分泌与脑电研究，并提出触摸在情绪工作之前、之中、之后各起什么作用的模型。",
+   "keywords": [
+    "mindful touch",
+    "affective touch",
+    "C-tactile afferents",
+    "interoceptive safety",
+    "psychotherapy",
+    "self-touch"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/2029768/xml-images/fpsyg-17-2029768-g001.webp"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fpsyg.2026.2029768",
+    "doi": "10.3389/fpsyg.2026.2029768",
+    "arxiv": "",
+    "venue": "Frontiers in Psychology 17, Dec 2026",
+    "title": "Mindful touch in psychotherapy: affective touch, interoceptive safety, and embodied clinical process"
+   },
+   "source_url": "https://doi.org/10.3389/fpsyg.2026.2029768",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "心理治疗中的正念触摸：情感性触觉、内感受安全与具身的临床过程",
+   "disciplines": [
+    "health",
+    "somatics"
+   ]
+  },
+  {
    "id": "jose-manuel-vega-cebrian--motts",
    "creator_ids": [
     "jose-manuel-vega-cebrian",
@@ -22505,6 +23694,174 @@
    "disciplines": [
     "design",
     "hci"
+   ]
+  },
+  {
+   "id": "falk-heinrich--performative-beauty",
+   "creator_ids": [
+    "falk-heinrich"
+   ],
+   "title": "Performative Beauty: A Pragmatist and Somaesthetic Account",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "somaesthetics",
+   "also": [
+    "practices"
+   ],
+   "modalities": [
+    "whole-soma",
+    "movement"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "pleasure-play",
+    "first-person"
+   ],
+   "kind": "publication",
+   "description": "A book that treats beauty not as a property of objects but as something enacted through one's own actions and somatic practices. Reworking Dewey's pragmatist aesthetics through somaesthetics, embodiment theory and philosophies of play, and drawing on the author's own experience of Argentine tango, it builds a vocabulary of somaesthetic awareness, unity, presence, playfulness and consummation.",
+   "description_zh": "这本书不把美当作对象的属性，而当作通过自己的行动与身体修习被做出来的东西。作者借身体美学、具身理论与游戏哲学重读杜威的实用主义美学，并以自己跳阿根廷探戈的经验为依据，建立起一套词汇：身体美学的觉察、统一、在场、玩性与圆成。",
+   "idea_en": "Beauty can be done as well as seen: it arises in playful transactions between a sentient body and its surroundings.",
+   "idea_zh": "美可以被看见，也可以被做出来：它产生于有感受的身体与环境之间带着玩性的往来。",
+   "method": "Philosophical argument grounded in first-person experience of tango and other somatic practices.",
+   "method_zh": "以探戈及其他身体修习的第一人称经验为基础的哲学论证。",
+   "keywords": [
+    "somaesthetics",
+    "John Dewey",
+    "pragmatist aesthetics",
+    "beauty",
+    "Argentine tango",
+    "play",
+    "performativity"
+   ],
+   "images": [
+    "https://images.tandf.co.uk/common/jackets/crclarge/978100374/9781003741947.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.4324/9781003741947",
+    "doi": "10.4324/9781003741947",
+    "arxiv": "",
+    "venue": "Routledge, Feb 2026",
+    "title": "Performative Beauty: A Pragmatist and Somaesthetic Account"
+   },
+   "source_url": "https://doi.org/10.4324/9781003741947",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "表演性的美：一种实用主义与身体美学的阐述",
+   "disciplines": [
+    "art",
+    "philosophy"
+   ]
+  },
+  {
+   "id": "alberica-bazzoni--performing-embodiment",
+   "creator_ids": [
+    "alberica-bazzoni",
+    "federica-buongiorno"
+   ],
+   "title": "Performing Embodiment: Choreographies of Affect, Language, and Social Norms",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "phenomenology",
+   "also": [
+    "movement",
+    "intimate"
+   ],
+   "modalities": [
+    "whole-soma",
+    "movement",
+    "voice-sound"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "movement-expression",
+    "body-politics"
+   ],
+   "kind": "publication",
+   "description": "An open-access edited volume that joins performativity and embodiment to find alternatives to mind–body dualism: the body does and is done, in co-constitution with the world. Chapters cover language as embodied practice, Susan Kozel on affective choreographies, dancing tango, female masculinity in combat sports and choreographies of knowledge, with 'choreography' naming the patterns through which norms discipline bodies or are challenged by them.",
+   "description_zh": "一部开放获取的编著，把表演性与具身结合起来，寻找身心二元论之外的说法：身体既在做，也被做，与世界相互构成。各章讨论作为具身实践的语言、Susan Kozel 的“情感编舞”、跳探戈、格斗运动中的女性阳刚气质，以及知识的编舞；“编舞”指的是规范借以规训身体、或被身体挑战的那些动作模式。",
+   "idea_en": "Think of the body as doing before being; choreography names how activity and passivity, design and improvisation, are patterned in social life.",
+   "idea_zh": "先把身体想成“做”而不是“是”；“编舞”说的是主动与被动、设计与即兴在社会生活中如何被编排。",
+   "method": "Nine essays from philosophy, literary studies, dance and gender studies, in the ICI Berlin series Cultural Inquiry.",
+   "method_zh": "来自哲学、文学研究、舞蹈与性别研究的九篇文章，收入 ICI Berlin 的 Cultural Inquiry 丛书。",
+   "keywords": [
+    "performativity",
+    "embodiment",
+    "choreography",
+    "affect",
+    "mind-body dualism",
+    "Susan Kozel",
+    "tango",
+    "disability"
+   ],
+   "images": [
+    "https://press.ici-berlin.org/files/large/10.37050_ci-39/cover_ci_39.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.37050/ci-39",
+    "doi": "10.37050/ci-39",
+    "arxiv": "",
+    "venue": "ICI Berlin Press (Cultural Inquiry 39), 2026, open access",
+    "title": "Performing Embodiment: Choreographies of Affect, Language, and Social Norms"
+   },
+   "source_url": "https://press.ici-berlin.org/catalogue/doi/10.37050/ci-39",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "表演具身：情感、语言与社会规范的编舞",
+   "disciplines": [
+    "philosophy"
+   ]
+  },
+  {
+   "id": "kristian-moltke-martiny--phenomenology-in-qualitative-research",
+   "creator_ids": [
+    "kristian-moltke-martiny",
+    "simon-hoffding"
+   ],
+   "title": "Phenomenology in qualitative research: expanding its use and pluralizing its evaluative criteria",
+   "year": 2026,
+   "field": "methods",
+   "sub": "first-person",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "A methods paper on how phenomenology is used in qualitative research, interviews in particular. Instead of arguing over the 'correct' use, the authors define a pragmatic use judged by scientific and societal impact, show how phenomenology can support participation and public engagement beyond academia, and call for plural criteria for evaluating such work.",
+   "description_zh": "一篇方法论文，讨论现象学在质性研究、尤其是访谈中的用法。作者不再纠缠什么才是“正确”的用法，而是界定一种以科学与社会影响来衡量的“务实用法”，说明现象学如何支持学院之外的参与和公众介入，并呼吁用多元的标准来评价这类研究。",
+   "idea_en": "First-person methods can be judged by what they make possible for participants and publics, not only by fidelity to philosophical texts.",
+   "idea_zh": "评价第一人称方法，可以看它为参与者与公众带来了什么，而不只看它是否忠于哲学文本。",
+   "method": "Conceptual and methodological argument building on work from the Center for Subjectivity Research in Copenhagen.",
+   "method_zh": "在哥本哈根主体性研究中心相关工作的基础上展开的概念与方法论论证。",
+   "keywords": [
+    "phenomenological interview",
+    "qualitative research",
+    "first-person methods",
+    "participation",
+    "evaluation criteria"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/s11097-026-10229-0",
+    "doi": "10.1007/s11097-026-10229-0",
+    "arxiv": "",
+    "venue": "Phenomenology and the Cognitive Sciences, Nov 2026",
+    "title": "Phenomenology in qualitative research: expanding its use and pluralizing its evaluative criteria"
+   },
+   "source_url": "https://doi.org/10.1007/s11097-026-10229-0",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "质性研究中的现象学：扩展其用途，并使评价标准多元化",
+   "disciplines": [
+    "health",
+    "philosophy"
    ]
   },
   {
@@ -23751,6 +25108,62 @@
    ]
   },
   {
+   "id": "ziyu-chen--soft-air-living-body",
+   "creator_ids": [
+    "ziyu-chen"
+   ],
+   "title": "Soft air, living body: a review of pneumatic wearable interaction systems for embodied cognition research",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "actuation",
+   "also": [
+    "social"
+   ],
+   "modalities": [
+    "shape-change",
+    "touch",
+    "breath"
+   ],
+   "lenses": [
+    "touching-back",
+    "affective-loop"
+   ],
+   "kind": "paper",
+   "description": "A systematic review of 148 studies of pneumatic wearables from 2001 to 2026 that asks what they do to embodied experience. It finds four recurring configurations: bodily augmentation and perception, inflation synchronised with bodily rhythms such as breathing, affective and social touch, and boundary interaction between body and environment. Direct evidence for interoceptive effects is still thin.",
+   "description_zh": "对 2001 至 2026 年间 148 项气动可穿戴研究的系统综述，追问它们对具身经验做了什么。综述归纳出四种反复出现的配置：身体增强与感知、与呼吸等身体节律同步的充气、情感与社交性的触摸，以及身体与环境之间的边界交互；关于内感受效果的直接证据仍然很少。",
+   "idea_en": "Air pressing on the body is used in a few recurring ways; telling shown effects from assumed ones helps anyone designing inflatables for the felt body.",
+   "idea_zh": "空气压在身上的用法其实只有几种；分清哪些效果被证明过、哪些只是假设，对为被感受的身体设计充气装置很有帮助。",
+   "method": "PRISMA-style review of Web of Science, the ACM Digital Library and IEEE Xplore, coded with a six-dimension, 29-code framework and co-occurrence analysis.",
+   "method_zh": "按 PRISMA 原则检索 Web of Science、ACM Digital Library 与 IEEE Xplore，以六个维度、29 个编码的框架编码，并做共现分析。",
+   "keywords": [
+    "pneumatic wearables",
+    "inflatables",
+    "shape change",
+    "embodied cognition",
+    "systematic review",
+    "haptics"
+   ],
+   "images": [
+    "https://www.frontiersin.org/files/Articles/1966765/xml-images/fpsyg-17-1966765-g003.webp"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fpsyg.2026.1966765",
+    "doi": "10.3389/fpsyg.2026.1966765",
+    "arxiv": "",
+    "venue": "Frontiers in Psychology 17, Dec 2026",
+    "title": "Soft air, living body: a review of pneumatic wearable interaction systems for embodied cognition research"
+   },
+   "source_url": "https://doi.org/10.3389/fpsyg.2026.1966765",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "柔软的空气，活的身体：面向具身认知研究的气动可穿戴交互系统综述",
+   "disciplines": [
+    "design",
+    "hci"
+   ]
+  },
+  {
    "id": "sachiyo-ito-jaeger--soma-design-mental-health-review",
    "creator_ids": [
     "sachiyo-ito-jaeger",
@@ -24494,6 +25907,62 @@
    ]
   },
   {
+   "id": "helen-payne--bodymind-approach-student-anxiety",
+   "creator_ids": [
+    "helen-payne"
+   ],
+   "title": "Student anxiety, interoception and kinaesthetic awareness: learning to regulate through The BodyMind Approach",
+   "year": 2026,
+   "field": "practices",
+   "sub": "somatic-therapy",
+   "also": [
+    "care",
+    "affect"
+   ],
+   "modalities": [
+    "pain-interoception",
+    "posture-balance",
+    "movement"
+   ],
+   "lenses": [
+    "care-healing",
+    "attunement",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "A theoretical article arguing that student anxiety is partly a matter of misreading signals from inside the body and of low kinaesthetic awareness. The BodyMind Approach, an embodied, arts-based model, is proposed as a way for students to interpret those signals more accurately and to sense their body and its position in space.",
+   "description_zh": "一篇理论文章，认为学生的焦虑部分来自误读身体内部的信号，以及动觉觉察不足。文章提出用 The BodyMind Approach 这一具身的、以艺术为基础的模式，帮助学生更准确地解读这些信号，并感受自己的身体及其在空间中的位置。",
+   "idea_en": "Anxiety can be worked on by learning to sense and interpret the body more accurately, not only by changing thoughts.",
+   "idea_zh": "应对焦虑，可以从学会更准确地感受和解读身体入手，而不只是改变想法。",
+   "method": "Conceptual argument linking the somatic error hypothesis of interoception, kinaesthetic awareness and anxiety to the practices of The BodyMind Approach.",
+   "method_zh": "概念性论证：把内感受的“躯体误差假说”、动觉觉察与焦虑，同 The BodyMind Approach 的做法联系起来。",
+   "keywords": [
+    "The BodyMind Approach",
+    "interoception",
+    "kinaesthetic awareness",
+    "anxiety",
+    "higher education",
+    "somatic error hypothesis"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3389/fpsyg.2026.2036755",
+    "doi": "10.3389/fpsyg.2026.2036755",
+    "arxiv": "",
+    "venue": "Frontiers in Psychology 17, Dec 2026",
+    "title": "Student anxiety, interoception and kinaesthetic awareness: learning to regulate through The BodyMind Approach"
+   },
+   "source_url": "https://doi.org/10.3389/fpsyg.2026.2036755",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "学生焦虑、内感受与动觉觉察：通过 The BodyMind Approach 学习自我调节",
+   "disciplines": [
+    "health",
+    "somatics"
+   ]
+  },
+  {
    "id": "jiabao-li--super-mom-training-gym",
    "creator_ids": [
     "jiabao-li"
@@ -24785,6 +26254,58 @@
    ]
   },
   {
+   "id": "jan-sotkovsky--testing-words-through-the-body",
+   "creator_ids": [
+    "jan-sotkovsky"
+   ],
+   "title": "Testing words through the body: on the bodily dimension of playwriting",
+   "year": 2026,
+   "field": "movement",
+   "sub": "performance",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "whole-soma",
+    "voice-sound"
+   ],
+   "lenses": [
+    "first-person",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "An artistic-research study of playwriting as bodily work. Using Otakar Zich's concepts of mental transfiguration and inner tactile perception, and the writing of his own comedy Třináctkrát za svědka (Thirteen Times a Wedding Witness), the author describes how the plausibility of characters and situations is checked through inner bodily response and mental improvisation, much as an actor works.",
+   "description_zh": "一项把剧本写作当作身体工作的艺术研究。作者借用 Otakar Zich 的“心理变形”与“内在触觉感知”两个概念，并以自己创作喜剧 Třináctkrát za svědka（意为“十三次当婚礼见证人”）的过程为例，描述人物与情境是否可信，如何通过内在的身体反应与心里的即兴来检验，这与演员的工作很相似。",
+   "idea_en": "A playwright tests words in the body: constructing a play is somatic as well as intellectual work.",
+   "idea_zh": "剧作家用身体检验台词：构造一出戏既是智力的工作，也是身体的工作。",
+   "method": "First-person reflection on the author's own writing process, framed by Zich's Aesthetics of the Dramatic Art.",
+   "method_zh": "对作者自身写作过程的第一人称反思，以 Zich 的《戏剧艺术美学》为框架。",
+   "keywords": [
+    "playwriting",
+    "artistic research",
+    "Otakar Zich",
+    "inner tactile perception",
+    "somatic experience",
+    "dramaturgy"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.5817/ty2026-2-4",
+    "doi": "10.5817/ty2026-2-4",
+    "arxiv": "",
+    "venue": "Theatralia 2026(2)",
+    "title": "Testing words through the body: on the bodily dimension of playwriting"
+   },
+   "source_url": "https://doi.org/10.5817/ty2026-2-4",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "用身体检验台词：论剧本写作的身体维度",
+   "disciplines": [
+    "art"
+   ]
+  },
+  {
    "id": "katja-kolcio--the-body-remembers-freedom",
    "creator_ids": [
     "katja-kolcio",
@@ -24838,6 +26359,112 @@
    "disciplines": [
     "health",
     "somatics"
+   ]
+  },
+  {
+   "id": "iira-rautiainen--embodiment-of-being-in-the-moment",
+   "creator_ids": [
+    "iira-rautiainen"
+   ],
+   "title": "The Embodiment of Being-in-the-Moment: Playful and Carnivalistic Emergent Choreographies",
+   "year": 2026,
+   "field": "social",
+   "sub": "synchrony",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "pleasure-play",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "A video-based study of spontaneous shared movement in classrooms and between romantic partners at home. Using Goffman's focused and unfocused interaction, a phenomenological notion of intercorporeality and Bakhtin's carnival, it describes 'emergent choreographies' in which people express a playful mood of being in the moment together, shaped by the objects and space around them.",
+   "description_zh": "一项基于视频的研究，观察课堂上以及伴侣在家中自发出现的共同动作。借助戈夫曼的“有焦点与无焦点互动”、现象学的身体间性概念与巴赫金的狂欢理论，文章描述了“涌现的编舞”：人们以此表达一种一起活在当下的嬉戏情绪，而周围的物件与空间也参与塑造它。",
+   "idea_en": "Being together has a bodily mood that shows up as small, playful shared choreographies, well outside focused conversation.",
+   "idea_zh": "“在一起”有一种身体上的情绪，它表现为细小、嬉戏的共同编舞，远不止于专注的交谈。",
+   "method": "Multimodal analysis of video recordings of classroom peer interaction and of interaction between romantic partners.",
+   "method_zh": "对课堂同伴互动与伴侣互动的录像做多模态分析。",
+   "keywords": [
+    "intercorporeality",
+    "emergent choreography",
+    "Goffman",
+    "Bakhtin",
+    "carnival",
+    "co-presence",
+    "video analysis"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/s10746-026-09890-w",
+    "doi": "10.1007/s10746-026-09890-w",
+    "arxiv": "",
+    "venue": "Human Studies, Dec 2026",
+    "title": "The Embodiment of Being-in-the-Moment: Playful and Carnivalistic Emergent Choreographies"
+   },
+   "source_url": "https://doi.org/10.1007/s10746-026-09890-w",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "活在当下的具身：嬉戏与狂欢式的涌现编舞",
+   "disciplines": [
+    "health",
+    "philosophy"
+   ]
+  },
+  {
+   "id": "lise-ulrik-andreasen--leaky-body-is-present",
+   "creator_ids": [
+    "lise-ulrik-andreasen"
+   ],
+   "title": "The Leaky Body is Present: Menstruating Children and School as a Workplace",
+   "year": 2026,
+   "field": "intimate",
+   "sub": "menstruation",
+   "also": [],
+   "modalities": [
+    "intimate-body"
+   ],
+   "lenses": [
+    "body-politics",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "An ethnography of menstruation in Danish compulsory schools, based on eight months of fieldwork with menstruating pupils aged 12 to 16. Treating school as children's workplace, it shows how timetables, peer dynamics and toilet infrastructure turn periods into friction, vulnerability or possibility, and argues that menstrual wellbeing is an institutional responsibility.",
+   "description_zh": "一部关于丹麦义务教育学校中月经的民族志，基于对 12 至 16 岁来月经学生八个月的田野工作。文章把学校看作孩子的工作场所，说明课表、同伴关系与厕所设施如何让月经变成摩擦、脆弱或可能，并主张月经期间的安适是机构的责任。",
+   "idea_en": "A leaking body is shaped by the rhythms and infrastructure around it; designing for menstruation starts with timetables and toilets as much as with products.",
+   "idea_zh": "会渗漏的身体被周围的节奏与设施所塑造；为月经做设计，要从课表与厕所开始，而不只是产品。",
+   "method": "Ethnographic fieldwork analysed through feminist new materialism and theories of leakiness.",
+   "method_zh": "民族志田野工作，以女性主义新物质主义与“渗漏”理论进行分析。",
+   "keywords": [
+    "menstruation",
+    "school",
+    "ethnography",
+    "leaky body",
+    "feminist new materialism",
+    "toilets",
+    "children's rights"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/23293691.2026.2768388",
+    "doi": "10.1080/23293691.2026.2768388",
+    "arxiv": "",
+    "venue": "Women's Reproductive Health, Dec 2026",
+    "title": "The Leaky Body is Present: Menstruating Children and School as a Workplace"
+   },
+   "source_url": "https://doi.org/10.1080/23293691.2026.2768388",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "渗漏的身体在场：来月经的孩子与作为工作场所的学校",
+   "disciplines": [
+    "health",
+    "philosophy"
    ]
   },
   {
@@ -24995,6 +26622,61 @@
    "video": {},
    "title_zh": "关系性的心灵：一种关于自我的生成理论",
    "disciplines": [
+    "philosophy"
+   ]
+  },
+  {
+   "id": "martin-pleiss--spiral-of-self-enabling-action",
+   "creator_ids": [
+    "martin-pleiss"
+   ],
+   "title": "The Spiral of Self-Enabling Action: A Phenomenology of Sense and Contexts in an Aesthetic Virtual Reality",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "movement",
+    "light-vision"
+   ],
+   "lenses": [
+    "first-person",
+    "estrangement",
+    "body-mind-unity"
+   ],
+   "kind": "publication",
+   "description": "A phenomenological study of how people find their footing in William Latham's abstract virtual artwork Mutator VR: Vortex, where almost nothing is familiar. Across three iterations of the environment, each reach, gesture and moment of curiosity widens what can be perceived and done, a process the author calls a spiral of self-enabling action.",
+   "description_zh": "一项现象学研究：在 William Latham 的抽象虚拟艺术作品 Mutator VR: Vortex 里几乎没有什么是熟悉的，人们如何在其中站稳脚跟。经过环境的三次迭代，每一次伸手、每一个手势、每一刻好奇都拓宽了能被感知、能去做的东西，作者把这个过程称为“自我赋能行动的螺旋”。",
+   "idea_en": "In an unfamiliar world, sense is not worked out in the head first: acting with the body opens the context that makes further action possible.",
+   "idea_zh": "在陌生的世界里，意义不是先在脑子里想出来的：用身体去行动，才打开让下一步行动成为可能的情境。",
+   "method": "Phenomenological data from factual variations of a context-thin virtual reality environment, read through Merleau-Ponty and 4E cognition.",
+   "method_zh": "在一个情境稀薄的虚拟现实环境中做“事实变更”，取得现象学材料，并以梅洛-庞蒂与 4E 认知来解读。",
+   "keywords": [
+    "Mutator VR: Vortex",
+    "William Latham",
+    "virtual reality",
+    "phenomenology",
+    "4E cognition",
+    "sense-making",
+    "proto-gestures"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.14361/9783839480878",
+    "doi": "10.14361/9783839480878",
+    "arxiv": "",
+    "venue": "transcript Verlag (Edition Moderne Postmoderne), Nov 2026",
+    "title": "The Spiral of Self-Enabling Action: A Phenomenology of Sense and Contexts in an Aesthetic Virtual Reality"
+   },
+   "source_url": "https://doi.org/10.14361/9783839480878",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "自我赋能行动的螺旋：一个审美虚拟现实中关于意义与情境的现象学",
+   "disciplines": [
+    "art",
     "philosophy"
    ]
   },
@@ -25159,6 +26841,64 @@
    "title_zh": "与沉睡的身体一起思考：女性主义对人与地球关系的重新想象",
    "disciplines": [
     "philosophy"
+   ]
+  },
+  {
+   "id": "qiaoqiao-ren--touch-is-not-enough",
+   "creator_ids": [
+    "qiaoqiao-ren",
+    "madeline-balaam"
+   ],
+   "title": "Touch Is Not Enough: Context-Dependent Interpretation and Prediction of Affective Haptics",
+   "year": 2026,
+   "field": "social",
+   "sub": "mediated-touch",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "vibration",
+    "touch"
+   ],
+   "lenses": [
+    "affective-loop",
+    "touching-back",
+    "intercorporeality"
+   ],
+   "kind": "paper",
+   "description": "An experiment in which 32 people watched a humanoid robot in six situations, then felt a vibration pattern on a wearable sleeve, one designed as anger and one as comfort, and rated the robot's emotion. How pleasant the touch seemed depended on the situation, arousal followed the vibration pattern itself, and dominance depended on both.",
+   "description_zh": "一项实验：32 位参与者先看人形机器人处于六种情境的视频，再通过可穿戴袖套感受一段振动，一种设计为“愤怒”，一种设计为“安慰”，然后评价机器人的情绪。触摸让人觉得有多愉快取决于情境，唤醒度跟随振动模式本身，支配感则两者都有关。",
+   "idea_en": "The same touch means different things in different situations: affect in haptics comes from touch plus context, not from the signal alone.",
+   "idea_zh": "同样的触摸在不同情境里意思不同：触觉里的情感来自触摸加情境，而不只是信号本身。",
+   "method": "Vibrotactile sleeve; video-only, haptics-only and combined conditions rated on valence, arousal and dominance, with a dimension-specific prediction model built from the results.",
+   "method_zh": "振动触觉袖套；在只看视频、只有触觉与两者结合三种条件下评定效价、唤醒与支配，并据此建立分维度的预测模型。",
+   "keywords": [
+    "affective haptics",
+    "social touch",
+    "humanoid robot",
+    "vibrotactile sleeve",
+    "context",
+    "valence arousal dominance"
+   ],
+   "images": [
+    "https://arxiv.org/html/2612.09190v1/img/setup.jpg"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.09190",
+    "doi": "",
+    "arxiv": "2612.09190",
+    "venue": "arXiv preprint, Dec 2026",
+    "title": "Touch Is Not Enough: Context-Dependent Interpretation and Prediction of Affective Haptics"
+   },
+   "source_url": "https://arxiv.org/abs/2612.09190",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "光有触摸还不够：情感触觉的情境依赖解读与预测",
+   "disciplines": [
+    "design",
+    "engineering",
+    "hci"
    ]
   },
   {
@@ -25943,6 +27683,58 @@
    ]
   },
   {
+   "id": "andreia-valente--when-wearables-distort-time",
+   "creator_ids": [
+    "andreia-valente"
+   ],
+   "title": "When Wearables Distort Time: Unintended Effects of Haptic Heartbeat Biofeedback on Temporal Cognition and Motor Performance",
+   "year": 2026,
+   "field": "affect",
+   "sub": "interoception",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "heartbeat",
+    "vibration"
+   ],
+   "lenses": [
+    "touching-back",
+    "affective-loop"
+   ],
+   "kind": "paper",
+   "description": "A study of a wearable that taps a heartbeat-like rhythm on the body at 50 or 100 beats per minute. The slow rhythm made people underestimate how much time had passed, the fast one made them overestimate it and lowered their heart rate variability, and both sped up reaction times.",
+   "description_zh": "一项关于可穿戴设备的研究：它以每分钟 50 次或 100 次的类心跳节奏轻敲身体。慢节奏让人低估流逝的时间，快节奏让人高估时间并降低心率变异性，两种节奏都加快了反应。",
+   "idea_en": "A felt artificial pulse is not neutral feedback: its tempo quietly reshapes how long time feels and how ready the body is to act.",
+   "idea_zh": "被感受到的人工脉搏并不是中性的反馈：它的快慢会悄悄改变时间感，以及身体准备行动的状态。",
+   "method": "A wearable haptic device delivered heartbeat-like feedback at 50 and 100 BPM during time-estimation and reaction-time tasks; results are read against interoceptive illusion, physiological modulation and neural entrainment accounts.",
+   "method_zh": "可穿戴触觉设备在时间估计与反应时任务中以 50 和 100 BPM 给出类心跳反馈；结果对照内感受错觉、生理调节与神经同步三种解释来解读。",
+   "keywords": [
+    "haptic heartbeat",
+    "biofeedback",
+    "time perception",
+    "interoceptive illusion",
+    "heart rate variability",
+    "wearable"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3857955",
+    "doi": "10.1145/3857955",
+    "arxiv": "",
+    "venue": "Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 10(4), Dec 2026",
+    "title": "When Wearables Distort Time: Unintended Effects of Haptic Heartbeat Biofeedback on Temporal Cognition and Motor Performance"
+   },
+   "source_url": "https://doi.org/10.1145/3857955",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "当可穿戴设备扭曲时间：触觉心跳生物反馈对时间认知与动作表现的意外影响",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "rakesh-patibanda--when-the-body-is-moved",
    "creator_ids": [
     "rakesh-patibanda",
@@ -25995,6 +27787,56 @@
    "video": {},
    "also": [],
    "title_zh": "当身体被推动：隐形控制下的玩性",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
+   "id": "guangrui-fan--when-the-score-speaks-first",
+   "creator_ids": [
+    "guangrui-fan"
+   ],
+   "title": "When the Score Speaks First: Negotiating the Authority of Wearable Wellness Scores in Everyday Life",
+   "year": 2026,
+   "field": "affect",
+   "sub": "body-data",
+   "also": [],
+   "modalities": [
+    "whole-soma",
+    "heartbeat"
+   ],
+   "lenses": [
+    "body-data",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "An interview and 21-day diary study with 20 long-term wearable users in China and Malaysia on how they treat readiness, recovery, stress and strain scores. Scores were believed when they matched how the body felt and lost influence when context seemed missing; people followed them, put bodily experience first, or used them to justify a choice they already preferred.",
+   "description_zh": "对中国与马来西亚 20 位长期可穿戴用户的访谈与 21 天日记研究，看他们如何对待准备度、恢复、压力与负荷等评分。评分与身体感受一致时被相信，缺了情境时就失去影响；人们有时照做，有时以身体感受为先，有时拿它为自己本来想做的选择找理由。",
+   "idea_en": "A wellness score is a negotiated authority: it can be believed but not followed, or doubted yet used, and the felt body stays part of the negotiation.",
+   "idea_zh": "健康评分是一种被协商的权威：可以信而不从，也可以疑而照用，被感受的身体始终参与这场协商。",
+   "method": "Interpretivist study with entry and exit interviews and a 21-day critical-incident diary (40 interviews, 318 incidents), ending in design hypotheses such as optional self-assessment before seeing a score.",
+   "method_zh": "诠释取向研究：入组与结束访谈加 21 天关键事件日记（40 次访谈、318 个事件），最后提出设计假设，例如看到评分前先做一次可选的自我评估。",
+   "keywords": [
+    "wellness scores",
+    "readiness",
+    "recovery",
+    "self-tracking",
+    "bodily experience",
+    "diary study"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3857957",
+    "doi": "10.1145/3857957",
+    "arxiv": "",
+    "venue": "Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. (IMWUT) 10(4), Dec 2026",
+    "title": "When the Score Speaks First: Negotiating the Authority of Wearable Wellness Scores in Everyday Life"
+   },
+   "source_url": "https://doi.org/10.1145/3857957",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "分数先开口：日常生活中与可穿戴健康评分的权威协商",
    "disciplines": [
     "hci"
    ]
@@ -72030,6 +73872,41 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12-15",
+   "date": "2026-12-15",
+   "title": "15 December 2026: felt heartbeats, wellness scores, Body of Wisdom, choreographing the crisis",
+   "title_zh": "2026 年 12 月 15 日：被感受的心跳、健康评分、《智慧之身》与为危机编舞",
+   "summary": "Twenty-four new works. From IMWUT (December 2026): a haptic heartbeat that changes how long time feels, ElectroCalm's electrical stimulation on the neck and arm, and wellness scores negotiated against the felt body. Also a review of 148 pneumatic wearables, context-dependent affective touch from a robot, AI-assisted group reasoning about bodily skill, mindful touch in psychotherapy and Huangting Jing meditation. Books: Shogo Tanaka's Body of Wisdom (Cambridge, open access), Marina Guzzo's Choreographing the Crisis, Martin Pleiß on finding one's footing in Mutator VR, and two earlier 2026 titles, Falk Heinrich's Performative Beauty and the open-access volume Performing Embodiment. Papers on Otniel Tasman's lengger, Eisa Jocson's Corponomy, martial arts, dance improvisation and menstruation at school.",
+   "summary_zh": "二十四项新作品。来自 IMWUT（2026 年 12 月）：会改变时间感的触觉心跳、贴在颈部与手臂上的电刺激 ElectroCalm，以及与身体感受相协商的健康评分。另有 148 项气动可穿戴研究的综述、取决于情境的机器人情感触摸、AI 辅助的身体技能协同推理、心理治疗中的正念触摸与《黄庭经》冥想。著作：田中彰吾《Body of Wisdom》（剑桥大学出版社，开放获取）、Marina Guzzo《Choreographing the Crisis》、Martin Pleiß 关于在 Mutator VR 中站稳脚跟的现象学，以及 2026 年早些时候出版的两本：Falk Heinrich《Performative Beauty》与开放获取的文集《Performing Embodiment》。论文涉及 Otniel Tasman 的 lengger 舞、Eisa Jocson 的《Corponomy》、武术、舞蹈即兴与学校里的月经。",
+   "works": [
+    "hitoshi-komatsu--ai-assisted-collaborative-abduction",
+    "alessandra-florentina-randazzo--aesthetics-of-existence-improvisation",
+    "haein-seo--modern-dance-office-workers",
+    "aysun-aydin--between-phenomenology-and-enactivism",
+    "hee-ran-lee--corponomy-bodily-techniques",
+    "shogo-tanaka--body-of-wisdom",
+    "marina-guzzo--choreographing-the-crisis",
+    "dewi-candraningrum--dancing-between-gods",
+    "yoon-kyung-shon--electrocalm",
+    "david-calvey--sensory-autoethnography-martial-arts",
+    "xinyi-li--huangting-jing-meditation",
+    "kate-truitt--mindful-touch-in-psychotherapy",
+    "falk-heinrich--performative-beauty",
+    "alberica-bazzoni--performing-embodiment",
+    "kristian-moltke-martiny--phenomenology-in-qualitative-research",
+    "ziyu-chen--soft-air-living-body",
+    "helen-payne--bodymind-approach-student-anxiety",
+    "jan-sotkovsky--testing-words-through-the-body",
+    "iira-rautiainen--embodiment-of-being-in-the-moment",
+    "lise-ulrik-andreasen--leaky-body-is-present",
+    "martin-pleiss--spiral-of-self-enabling-action",
+    "qiaoqiao-ren--touch-is-not-enough",
+    "andreia-valente--when-wearables-distort-time",
+    "guangrui-fan--when-the-score-speaks-first"
+   ],
+   "media": []
+  },
   {
    "id": "2026-12-09",
    "date": "2026-12-09",
