@@ -1640,6 +1640,78 @@
   "batch": "latest-2026-12d"
  },
  {
+  "name": "Zhang, Pei, Lei, Zordan — YOUBLUE: an embodied robotic biofeedback system for interoceptive sensibility (IJHCI, Dec 2026)",
+  "why": "From Mirna Zordan's SUSTech group; DOI verified, but no abstract is indexed yet and the publisher page is bot-walled. Add once the abstract can be read.",
+  "link": "https://doi.org/10.1080/10447318.2026.2776754",
+  "found_via": "mirna-zordan",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Berman, Shuper Engelhard, Federman — Therapeutic Processes in Dance/Movement Therapy for People with Parkinson's Disease (The Arts in Psychotherapy, Dec 2026)",
+  "why": "Dance/movement therapy and a motor condition; abstract not available yet.",
+  "link": "https://doi.org/10.1016/j.aip.2026.102588",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Shannon Rose Riley — Ecosomatic Movement Research and Felt Thinking (Dance Chronicle, Dec 2026)",
+  "why": "Three-page piece, probably a review of a book on ecosomatics; no abstract. Find the book it discusses.",
+  "link": "https://doi.org/10.1080/01472526.2026.2775812",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Refiguring Menopause (edited volume, Liverpool University Press, due Feb 2027)",
+  "why": "DOI registered in December 2026; not published yet and the publisher page could not be read.",
+  "link": "https://doi.org/10.3828/9781807812003",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Candelario & Henley (eds.) — Dance Research Methodologies: Ethics, Orientations, and Practices, 2nd edition (Routledge, listed for Feb 2027)",
+  "why": "Chapters registered in December 2026 include Crip Choreography (Elisabeth Motley) and Decolonial and Somatic Ethnography for Research in Dance Education (Ojeya Cruz Banks). Add as a methods book once it is out.",
+  "link": "https://doi.org/10.4324/9781003727163",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Huang, Shi, Jiang, Je — EchoYourMove: audio feedback in virtual avatar co-embodiment (IJHCI, Dec 2026)",
+  "why": "Two people share one avatar; audio feedback changes agency and co-presence. Quantitative, little on felt experience; borderline.",
+  "link": "https://doi.org/10.1080/10447318.2026.2773224",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "PRESENCE 35 special issue — Immersed into the Metaverse: Ethnographies of Presence and Embodiment in Virtual Reality (eds. Erofeeva & Berliner)",
+  "why": "Completed on 18 Dec 2026; Brocq's article was added. Other articles to check: Berliner on how social VR users prepare immersion, Boellstorff on metaverse ethnography.",
+  "link": "https://doi.org/10.1162/pres.e.481",
+  "found_via": "jose-hopkins-brocq",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "张沐辰《浮点/℃》 — 北京时代美术馆《源生·穿越》 (14 Dec 2026–9 May 2027)",
+  "why": "Thermal imaging turns visitors' body heat into moving light; body mostly as input, and no image or video of the work itself was found.",
+  "link": "https://news.bjd.com.cn/2026/12/16/12069130.shtml",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Marie Chouinard — Becoming Breath (Montreal Museum of Fine Arts, 20 Feb–9 May 2027)",
+  "why": "Exhibition with daily dancer performances and an interactive work on breath; not open yet.",
+  "link": "https://www.mbam.qc.ca/en/exhibitions/14081/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12e"
+ },
+ {
   "name": "Nina Davies — Image Syncers (2025; Prix Ars Electronica 2026 Interactive Art + Honorary Mention)",
   "why": "Dancers reproduce AI-generated movement by hand; first shown 2025 (Future Gallery, Western Front 2026), so outside the date window. Strong dance-tech candidate.",
   "link": "https://archive.aec.at/prix/319490/",

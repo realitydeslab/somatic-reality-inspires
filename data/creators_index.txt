@@ -3,6 +3,7 @@ aaron-pengyu-zhu | Aaron Pengyu Zhu | 1 works
 ad-verheul | Ad Verheul | 1 works
 adrien-verhulst | Adrien Verhulst | 1 works
 aimee-mullins | Aimee Mullins | 1 works
+akari-shimabukuro | Akari Shimabukuro | 1 works
 akifumi-takahashi | Akifumi Takahashi | 1 works
 alberica-bazzoni | Alberica Bazzoni | 1 works
 albrecht-schmidt | Albrecht Schmidt | 3 works
@@ -26,6 +27,7 @@ amirhosein-asghari-tavana | Amirhosein Asghari Tavana | 1 works
 amon-rapp | Amon Rapp | 1 works
 amy-diane-morrow | Amy Diane Morrow | 1 works
 amy-huggard | Amy Huggard | 1 works
+ana-carolina-navarro | Ana Carolina Navarro | 1 works
 ana-paiva | Ana Paiva | 1 works
 ana-tajadura-jimenez | Ana Tajadura-Jiménez | 12 works
 andrea-stevenson-won | Andrea Stevenson Won | 2 works
@@ -39,6 +41,7 @@ anna-eaglin | Anna Eaglin | 1 works
 anna-halprin | Anna Halprin | 1 works
 anna-stahl | Anna Ståhl | 18 works
 anna-vallgarda | Anna Vallgårda | 2 works
+annika-lubbert | Annika Lübbert | 1 works
 annkatrin-jung | Annkatrin Jung | 1 works
 anran-feng | Anran Feng | 1 works
 antonin-cheymol | Antonin Cheymol | 1 works
@@ -150,6 +153,7 @@ donna-haraway | Donna Haraway | 1 works
 doppel | doppel | 1 works
 dorota-koczanowicz | Dorota Koczanowicz | 2 works
 dorothe-smit | Dorothé Smit | 1 works
+douglas-atkinson | Douglas Atkinson | 1 works
 douglas-engelbart | Douglas Engelbart | 1 works
 drew-leder | Drew Leder | 1 works
 eberhard-graether | Eberhard Graether | 1 works
@@ -293,9 +297,11 @@ jonas-hauer | Jonas Hauer | 1 works
 jonas-lowgren | Jonas Löwgren | 2 works
 jonathan-eden | Jonathan Eden | 1 works
 jonathan-grudin | Jonathan Grudin | 4 works
+jonathan-posthuma | Jonathan F. Posthuma | 1 works
 jonathan-wolpaw | Jonathan R. Wolpaw | 1 works
 joo-young-park | Joo Young Park | 7 works
 joris-janssen | Joris H. Janssen | 2 works
+jose-hopkins-brocq | Jose Hopkins Brocq | 1 works
 jose-manuel-vega-cebrian | José Manuel Vega-Cebrián | 1 works
 joseph-la-delfa | Joseph La Delfa | 6 works
 joseph-newbold | Joseph W. Newbold | 1 works
@@ -349,6 +355,7 @@ lancel-maat | Lancel & Maat | 2 works
 laura-devendorf | Laura Devendorf | 1 works
 laura-forlano | Laura Forlano | 1 works
 laura-mojica | Laura Mojica | 1 works
+laurence-kirmayer | Laurence J. Kirmayer | 1 works
 lee-bul | Lee Bul | 1 works
 leigh-hochberg | Leigh R. Hochberg | 2 works
 lenart-skof | Lenart Škof | 1 works
@@ -444,6 +451,7 @@ mikko-salminen | Mikko Salminen | 1 works
 miles-greenberg | Miles Greenberg | 1 works
 milica-zec | Milica Zec | 1 works
 min-tanaka | Min Tanaka | 1 works
+minsol-michelle-kim | Minsol Michelle Kim | 1 works
 miquel-alfaras | Miquel Alfaras | 3 works
 miriam-kyselo | Miriam Kyselo | 1 works
 mirjana-prpa | Mirjana Prpa | 3 works
@@ -508,7 +516,7 @@ pat-pataranutaporn | Pat Pataranutaporn | 1 works
 patricia-cornelio | Patricia Cornelio | 1 works
 patrick-baudisch | Patrick Baudisch | 3 works
 patrick-ganzer | Patrick D. Ganzer | 1 works
-pattie-maes | Pattie Maes | 7 works
+pattie-maes | Pattie Maes | 8 works
 paul-bach-y-rita | Paul Bach-y-Rita | 1 works
 paul-bucci | Paul Bucci | 1 works
 paul-dourish | Paul Dourish | 1 works
@@ -538,6 +546,7 @@ qiaoqiao-ren | Qiaoqiao Ren | 1 works
 r-michael-winters | R. Michael Winters | 1 works
 rachael-garrett | Rachael Garrett | 11 works
 rachel-keys | Rachel Keys | 1 works
+rachel-meyers | Rachel Meyers | 1 works
 rafael-lozano-hemmer | Rafael Lozano-Hemmer | 1 works
 rafael-yuste | Rafael Yuste | 1 works
 rajesh-rao | Rajesh P. N. Rao | 1 works
@@ -575,7 +584,7 @@ samory-houzangbe | Samory Houzangbe | 1 works
 samuel-bianchini | Samuel Bianchini | 1 works
 sang-won-leigh | Sang-won Leigh | 3 works
 sanne-beijer | Sanne Beijer | 1 works
-sara-eriksson | Sara Eriksson | 3 works
+sara-eriksson | Sara Eriksson | 4 works
 sarah-fdili-alaoui | Sarah Fdili Alaoui | 13 works
 sarah-fox | Sarah Fox | 1 works
 sarah-garfinkel | Sarah Garfinkel | 1 works
@@ -650,6 +659,7 @@ thorhildur-asgeirsdottir | Thórhildur Ásgeirsdóttir | 1 works
 tian-zhao | Tian Zhao | 1 works
 tina-stromsted | Tina Stromsted | 1 works
 tom-calvert | Tom Calvert | 1 works
+tomas-oramus | Tomáš Oramus | 1 works
 tomoya-sasaki | Tomoya Sasaki | 3 works
 toni-robertson | Toni Robertson | 5 works
 tony-shu | Tony Shu | 1 works
@@ -707,8 +717,10 @@ yoichi-ochiai | Yoichi Ochiai | 1 works
 yoko-ono | Yoko Ono | 1 works
 yolande-strengers | Yolande Strengers | 1 works
 yoon-kyung-shon | Yoon Kyung Shon | 1 works
+yorghos-voutos | Yorghos Voutos | 1 works
 yuasa-yasuo | Yuasa Yasuo | 2 works
 yudai-tanaka | Yudai Tanaka | 8 works
+yuehui-long | Yuehui Long | 1 works
 yuheng-tao | Yuheng Tao | 1 works
 yujie-tao | Yujie Tao | 2 works
 yun-ho | Yun Ho | 1 works

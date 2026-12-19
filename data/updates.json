@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "title": "19 December 2026: dancing over Zoom, datafied dance, a heartbeat you can hug, the first person plural",
+  "title_zh": "2026 年 12 月 19 日：隔着 Zoom 跳舞、被数据化的舞蹈、可以拥抱的心跳与第一人称复数",
+  "summary": "Thirteen new works. On dance: Sara Eriksson, Barry Brown and Donald McMillan show how dancers keep in time with each other over Zoom (PACM HCI, GROUP issue), an essay in Body & Society sets the datafied body against dancing flesh, and an ontology lets dancers revise the categories dance AI uses. On heartbeats: Embracing Yourself, a soft object you hug to feel your pulse outside your body; MIT Media Lab's two-week SomaSync study of a heartbeat-synchronized watch; and VR biofeedback that carries over to stress (Communications Psychology). Methods and practices: the First Person Plural approach to collective creativity, cold-water swimming as estrangement, designers' tactile-affects in digital garment prototyping, and Bartenieff Fundamentals in three professions. Also Laurence Kirmayer's book Unraveling the World-Knot (Cambridge), a first-person reading of the VR piece Plastisapiens, and a sonification of fear in a horror game.",
+  "summary_zh": "十三项新作品。关于舞蹈：Sara Eriksson、Barry Brown 与 Donald McMillan 说明舞者如何隔着 Zoom 彼此合拍（PACM HCI，GROUP 专刊）；Body & Society 上的一篇文章把被数据化的身体与起舞的肉身对照起来；还有一套让舞者修订舞蹈 AI 所用类别的本体。关于心跳：Embracing Yourself，抱住一件柔软的物体，在身体之外感到自己的脉搏；麻省理工学院媒体实验室为期两周的 SomaSync 研究，测试与心跳同步的手表；以及能迁移到压力情境的 VR 生物反馈（Communications Psychology）。方法与修习：研究集体创造力的“第一人称复数”方法、作为陌生化的冷水游泳、数字服装打样中设计师的“触觉情感”，以及三个专业里的 Bartenieff 基本动作。此外还有 Laurence Kirmayer 的著作《Unraveling the World-Knot》（剑桥大学出版社）、对 VR 作品 Plastisapiens 的第一人称解读，以及把恐怖游戏中的恐惧变成声音的作品。",
+  "batches": [
+   "latest-2026-12e"
+  ]
+ },
+ {
   "id": "2026-12-15",
   "date": "2026-12-15",
   "title": "15 December 2026: felt heartbeats, wellness scores, Body of Wisdom, choreographing the crisis",

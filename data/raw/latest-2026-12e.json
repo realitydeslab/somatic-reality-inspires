@@ -1,0 +1,956 @@
+{
+ "batch": "latest-2026-12e",
+ "creators": [
+  {
+   "id": "yuehui-long",
+   "name": "Yuehui Long",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, School of Arts, Shanghai University of Sport",
+   "role_zh": "上海体育大学艺术学院研究者",
+   "based": "Shanghai, CN",
+   "based_zh": "上海，中国",
+   "bio": "Writes on dance, the body and digital technology.",
+   "bio_zh": "研究舞蹈、身体与数字技术。",
+   "why": "Separates the datafied body from the dancing flesh and shows how AI feedback, generation and scoring can still shape bodily habits.",
+   "why_zh": "区分被数据化的身体与起舞的肉身，并说明 AI 的反馈、生成与评分仍会塑造身体习惯。",
+   "disciplines": [
+    "dance",
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "akari-shimabukuro",
+   "name": "Akari Shimabukuro",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Graduate student, Graduate School of Science and Technology, University of Tsukuba",
+   "role_zh": "筑波大学理工情报生命学术院研究生",
+   "based": "Tsukuba, JP",
+   "based_zh": "筑波，日本",
+   "bio": "Builds audio-haptic interfaces for bodily awareness with Keiichi Zempo's group.",
+   "bio_zh": "在善甫启一的团队中制作面向身体觉察的声音与触觉界面。",
+   "why": "Her hug interface lets the heartbeat be felt outside the body and then takes the feedback away so attention returns inward.",
+   "why_zh": "她的拥抱界面让心跳在身体之外被感受到，随后撤去反馈，让注意力回到体内。",
+   "disciplines": [
+    "hci",
+    "engineering"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yorghos-voutos",
+   "name": "Yorghos Voutos",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Department of Informatics and Computer Engineering, University of West Attica",
+   "role_zh": "西阿提卡大学信息与计算机工程系研究者",
+   "based": "Athens, GR",
+   "based_zh": "雅典，希腊",
+   "bio": "Works on knowledge representation for dance and cultural heritage, with philosophers of dance at the University of Athens.",
+   "bio_zh": "研究舞蹈与文化遗产的知识表示，并与雅典大学的舞蹈哲学研究者合作。",
+   "why": "Asks who defines the body categories that dance AI systems perceive, and lets practitioners revise them.",
+   "why_zh": "追问舞蹈 AI 系统所感知的身体类别由谁来定义，并让实践者能够修订它们。",
+   "disciplines": [
+    "engineering",
+    "dance"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tomas-oramus",
+   "name": "Tomáš Oramus",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Academy of Performing Arts in Prague (AMU)",
+   "role_zh": "布拉格表演艺术学院（AMU）研究者",
+   "based": "Prague, CZ",
+   "based_zh": "布拉格，捷克",
+   "bio": "Works with Petr Neubauer on games, sound and physiological data as material for composition.",
+   "bio_zh": "与 Petr Neubauer 合作，以游戏、声音与生理数据作为创作材料。",
+   "why": "Treats heart rate, breath and skin conductance as a score to be composed, not a chart to be averaged.",
+   "why_zh": "把心率、呼吸与皮肤电当作可以谱写的乐谱，而不是用来求平均的图表。",
+   "disciplines": [
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "rachel-meyers",
+   "name": "Rachel Meyers",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Composer and musician; PhD candidate in music composition, University of Tasmania",
+   "role_zh": "作曲家、音乐人；塔斯马尼亚大学作曲博士候选人",
+   "based": "lutruwita / Tasmania, AU",
+   "based_zh": "塔斯马尼亚，澳大利亚",
+   "bio": "Composes from sustained bodily practice in coastal waters, with field recording as documentation.",
+   "bio_zh": "从在近海持续进行的身体实践出发作曲，田野录音只作为记录。",
+   "why": "Uses cold-water swimming as estrangement within practice-led research.",
+   "why_zh": "在以实践为主导的研究中，把冷水游泳用作陌生化的方法。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "annika-lubbert",
+   "name": "Annika Lübbert",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Wageningen University & Research and Amsterdam Institute for Advanced Metropolitan Solutions",
+   "role_zh": "瓦赫宁根大学与阿姆斯特丹先进都市方案研究所研究者",
+   "based": "Amsterdam, NL",
+   "based_zh": "阿姆斯特丹，荷兰",
+   "bio": "Studies interpersonal coordination and collective creativity with movement-based group protocols, with Asaf Bachrach, Julien Laroche, Katrin Heimann and Lior Noy.",
+   "bio_zh": "与 Asaf Bachrach、Julien Laroche、Katrin Heimann、Lior Noy 等人合作，用基于动作的群体方案研究人际协调与集体创造力。",
+   "why": "Extends first-person research to a first person plural: moments a group shares yet lives differently.",
+   "why_zh": "把第一人称研究拓展为第一人称复数：一个群体共同经历、却各自感受不同的时刻。",
+   "disciplines": [
+    "health",
+    "dance"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "laurence-kirmayer",
+   "name": "Laurence J. Kirmayer",
+   "name_zh": "",
+   "kind": "person",
+   "role": "James McGill Professor and Director, Division of Social and Transcultural Psychiatry, McGill University",
+   "role_zh": "麦吉尔大学 James McGill 讲席教授，社会与跨文化精神医学部主任",
+   "based": "Montreal, CA",
+   "based_zh": "蒙特利尔，加拿大",
+   "bio": "Cultural psychiatrist who writes on embodiment, metaphor, placebo and the cultural shaping of illness experience.",
+   "bio_zh": "文化精神医学家，研究具身性、隐喻、安慰剂效应以及文化对病痛体验的塑造。",
+   "why": "Shows how mind-body dualism is built into clinical practice and how an embodied, social view of mind can undo it.",
+   "why_zh": "他说明身心二元论如何嵌在临床实践之中，以及具身而社会性的心灵观怎样把它解开。",
+   "disciplines": [
+    "health",
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ana-carolina-navarro",
+   "name": "Ana Carolina Navarro",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Biomedical Engineering Program, Federal University of Rio de Janeiro",
+   "role_zh": "里约热内卢联邦大学生物医学工程项目研究者",
+   "based": "Rio de Janeiro, BR",
+   "based_zh": "里约热内卢，巴西",
+   "bio": "Studies somatic movement education, in particular Bartenieff Fundamentals, across health and arts programmes.",
+   "bio_zh": "研究身体动作教育，尤其是在健康与艺术专业中的 Bartenieff 基本动作。",
+   "why": "Follows one somatic practice into three professions and reports what students make of it, discomfort included.",
+   "why_zh": "她追踪同一种身体修习进入三个专业的过程，并记录学生的理解，也包括他们的不适。",
+   "disciplines": [
+    "somatics",
+    "health"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jonathan-posthuma",
+   "name": "Jonathan F. Posthuma",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Behavioural Science Institute, Radboud University",
+   "role_zh": "拉德堡德大学行为科学研究所研究者",
+   "based": "Nijmegen, NL",
+   "based_zh": "奈梅亨，荷兰",
+   "bio": "Works on stress regulation and biofeedback in virtual reality with Floris Klumpers and Karin Roelofs.",
+   "bio_zh": "与 Floris Klumpers、Karin Roelofs 合作，研究压力调节与虚拟现实中的生物反馈。",
+   "why": "Tests whether a bodily skill learned under arousal in VR carries over to stressful situations and daily life.",
+   "why_zh": "他检验在 VR 的高唤醒状态下学到的身体技能，能否迁移到压力情境与日常生活。",
+   "disciplines": [
+    "health"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jose-hopkins-brocq",
+   "name": "Jose Hopkins Brocq",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Leiden University Centre for the Arts in Society (LUCAS)",
+   "role_zh": "莱顿大学艺术与社会研究中心（LUCAS）研究者",
+   "based": "Leiden, NL",
+   "based_zh": "莱顿，荷兰",
+   "bio": "Studies virtual reality through first-person, phenomenological and feminist auto-theoretical writing.",
+   "bio_zh": "以第一人称、现象学与女性主义自我理论的写作研究虚拟现实。",
+   "why": "Reads the mismatch between what one knows and what the body feels in VR as a way of knowing rather than a break in presence.",
+   "why_zh": "把 VR 中所知与身体所感之间的不一致，读作一种认识方式，而不是临场感的中断。",
+   "disciplines": [
+    "philosophy",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "douglas-atkinson",
+   "name": "Douglas Atkinson",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Reader in Fashion Technologies, Manchester Fashion Institute, Manchester Metropolitan University",
+   "role_zh": "曼彻斯特都会大学曼彻斯特时装学院时装技术准教授（Reader）",
+   "based": "Manchester, UK",
+   "based_zh": "曼彻斯特，英国",
+   "bio": "Studies touch in garment design and the sensory experience of virtual textiles; his doctoral ethnography was titled Tailoring Digital Touch.",
+   "bio_zh": "研究服装设计中的触觉以及虚拟纺织品的感官体验；博士论文是题为 Tailoring Digital Touch 的民族志。",
+   "why": "Describes designers' skilled touch as tactile-affects and tracks what happens to it in 3D prototyping software.",
+   "why_zh": "把设计师熟练的触摸称为“触觉情感”，并追踪它在三维打样软件中的变化。",
+   "disciplines": [
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "minsol-michelle-kim",
+   "name": "Minsol Michelle Kim",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Fluid Interfaces group, MIT Media Lab",
+   "role_zh": "麻省理工学院媒体实验室 Fluid Interfaces 组研究者",
+   "based": "Cambridge, US",
+   "based_zh": "剑桥，美国",
+   "bio": "Builds and tests wearables that feed bodily signals back to the wearer, with Pattie Maes.",
+   "bio_zh": "与 Pattie Maes 合作，制作并测试把身体信号反馈给佩戴者的可穿戴设备。",
+   "why": "Ran the first in-the-wild causal test of whether feeling your own heartbeat on the wrist improves mental health.",
+   "why_zh": "她做了第一项在日常环境中的因果检验：在手腕上感受自己的心跳是否改善心理健康。",
+   "disciplines": [
+    "hci",
+    "health"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "yuehui-long--datafied-bodies-dancing-flesh",
+   "creator_ids": [
+    "yuehui-long"
+   ],
+   "title": "Datafied bodies, dancing flesh: The tensions of artificial intelligence-driven digitalisation in contemporary dance",
+   "year": 2026,
+   "field": "movement",
+   "sub": "dance-tech",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "movement"
+   ],
+   "lenses": [
+    "body-data",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "An essay on what happens when AI enters contemporary dance through computational representation, generated movement and automated evaluation. It names three tensions: data captures only selected structures of a movement, yet its feedback shapes how dancers move; generated movement stays within the conditions the data set; and automated scoring carries norms that, repeated, reorder what dance values.",
+   "description_zh": "一篇关于 AI 进入当代舞蹈的文章：它经由计算表征、动作生成与自动评价而来。文章指出三重张力：数据只抓住动作中被挑选的结构，它的反馈却影响舞者怎样动；生成的动作始终处在数据划定的条件之内；自动评分带着特定规范，反复使用后会重排舞蹈所看重的东西。",
+   "idea_en": "The datafied body never exhausts the dancing flesh, but its feedback, suggestions and scores can still train bodily habits, so dancers need room to reinterpret, rework and question them.",
+   "idea_zh": "被数据化的身体永远穷尽不了起舞的肉身，但它的反馈、建议与评分仍会训练身体习惯，所以舞者需要重新解读、改写和质疑它们的余地。",
+   "method": "Conceptual analysis drawing on the theory of technological mediation, organised around ontological, generative and axiological tensions.",
+   "method_zh": "概念分析，借助技术中介理论，围绕本体论、生成与价值论三重张力展开。",
+   "keywords": [
+    "contemporary dance",
+    "artificial intelligence",
+    "datafied body",
+    "motion capture",
+    "technological mediation",
+    "choreography"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1177/1357034x261515024",
+    "doi": "10.1177/1357034x261515024",
+    "arxiv": "",
+    "venue": "Body & Society, Dec 2026 (online first)",
+    "title": "Datafied bodies, dancing flesh: The tensions of artificial intelligence-driven digitalisation in contemporary dance"
+   },
+   "source_url": "https://doi.org/10.1177/1357034x261515024",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "akari-shimabukuro--embracing-yourself",
+   "creator_ids": [
+    "akari-shimabukuro"
+   ],
+   "title": "Embracing Yourself: Guiding Heartbeat Awareness Through Sound, Touch, and Hug Pressure",
+   "year": 2026,
+   "field": "affect",
+   "sub": "interoception",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "heartbeat",
+    "touch",
+    "voice-sound"
+   ],
+   "lenses": [
+    "attunement",
+    "touching-back"
+   ],
+   "kind": "prototype",
+   "description": "An interface in which you hug a soft object and hear and feel your own heartbeat outside your body. Hugging harder changes the texture, closeness and spatial quality of the sound and vibration; after sustained pressure the feedback fades and stops, leaving you with the sensations that remain in your own body.",
+   "description_zh": "一个界面：抱住一件柔软的物体，就能在身体之外听到并感到自己的心跳。抱得越紧，声音与振动的质感、远近和空间感随之改变；持续用力之后，反馈渐渐消退并停止，只留下你自己身体里还在的感觉。",
+   "idea_en": "Take the external signal away at the right moment: the contrast between a heartbeat felt outside and what is left inside turns attention back to the body.",
+   "idea_zh": "在合适的时刻把外部信号撤走：身外的心跳与体内余下的感觉之间的对比，会把注意力带回身体。",
+   "method": "A soft object with a pressure sensor plays the user's heartbeat as audio-haptic feedback that hug pressure modulates continuously, with a fade-out the authors call feedback-offset reorientation; nothing is shown on a screen.",
+   "method_zh": "带压力传感器的柔软物体把使用者的心跳呈现为声音与触觉反馈，并随拥抱的压力连续变化；作者把其中的渐隐称为“反馈撤离后的重新定向”。整个过程不依赖屏幕。",
+   "keywords": [
+    "heartbeat awareness",
+    "audio-haptic feedback",
+    "hug",
+    "cardiac sonification",
+    "interoception",
+    "soft object"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1109/gcce70022.2026.11819430",
+    "doi": "10.1109/gcce70022.2026.11819430",
+    "arxiv": "",
+    "venue": "IEEE GCCE 2026",
+    "title": "Embracing Yourself: Guiding Heartbeat Awareness Through Sound, Touch, and Hug Pressure"
+   },
+   "source_url": "https://doi.org/10.1109/gcce70022.2026.11819430",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "sara-eriksson--dancing-together-online",
+   "creator_ids": [
+    "sara-eriksson"
+   ],
+   "title": "Dancing Together Online: Achieving Interactional Synchrony in Video-Mediated Dance",
+   "year": 2026,
+   "field": "social",
+   "sub": "synchrony",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "A close video analysis of 18 hours of publicly posted dance classes held over Zoom. It shows that moving in time with others is central to dancing together, and that dancers get there over video through a stream of sequential and temporal adjustments, which the authors call continual reflexive adjustment.",
+   "description_zh": "对 18 小时公开发布的 Zoom 舞蹈课录像所做的细致视频分析。研究表明，与他人合拍是一起跳舞的关键；隔着视频，舞者靠一连串次序与时间上的调整做到这一点，作者称之为“持续的反身调整”。",
+   "idea_en": "Synchrony is not delivered by the connection; dancers achieve it moment by moment, coordinating and communicating through movement itself.",
+   "idea_zh": "同步不是网络给的；它由舞者一刻一刻地达成，用动作本身来协调与交流。",
+   "method": "Interaction analysis of recorded video-mediated dance classes, followed by design directions for real-time video representations of dance in remote and hybrid activities.",
+   "method_zh": "对视频中介的舞蹈课录像做互动分析，并据此提出在远程与混合活动中实时呈现舞蹈影像的设计方向。",
+   "keywords": [
+    "online dance",
+    "synchrony",
+    "video-mediated interaction",
+    "Zoom",
+    "continual reflexive adjustment",
+    "video analysis"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3859400",
+    "doi": "10.1145/3859400",
+    "arxiv": "",
+    "venue": "Proc. ACM Hum.-Comput. Interact. 11(1), GROUP, Jan 2027",
+    "title": "Dancing Together Online: Achieving Interactional Synchrony in Video-Mediated Dance"
+   },
+   "source_url": "https://doi.org/10.1145/3859400",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "yorghos-voutos--embodiment-aware-dance-ontology",
+   "creator_ids": [
+    "yorghos-voutos"
+   ],
+   "title": "Who Defines the Categories? An Embodiment-Aware Ontology for Human–AI Co-Creation in Dance",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "ai-ml",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement"
+   ],
+   "lenses": [
+    "movement-expression",
+    "body-data"
+   ],
+   "kind": "paper",
+   "description": "A conceptual and design paper arguing that pose estimation, motion capture and generative choreography tools carry assumptions about body, movement, style and authorship that dancers rarely share. It sets skeleton- and dataset-based systems beside human-made vocabularies (Laban Movement Analysis, ancient Greek orchesis, the six elements of Thai classical dance) and proposes an ontology in which practitioners can revise the machine's categories.",
+   "description_zh": "一篇概念与设计论文：姿态估计、动作捕捉和生成式编舞工具都带着关于身体、动作、风格与作者的预设，而舞者很少认同。文章把基于骨架与数据集的系统，同人所创造的语汇（拉班动作分析、古希腊的 orchesis、泰国古典舞六要素）并置，并提出一套让实践者可以修订机器类别的本体。",
+   "idea_en": "What resists formalisation in lived dance is a design space, not a defect: co-creation means negotiating the categories a machine uses to perceive a body.",
+   "idea_zh": "亲身起舞中难以形式化的部分是设计空间，而不是缺陷：共同创作意味着协商机器用来感知身体的那些类别。",
+   "method": "Six design principles derived from published work with dance and movement practitioners in Greece, implemented as the Embodiment-Aware Dance Ontology (EADO) on SKOS and PROV-O and checked with an OWL 2 DL reasoner, SHACL constraints and competency questions.",
+   "method_zh": "从已发表的希腊舞蹈与动作实践者研究中得出六条设计原则，并以 SKOS 与 PROV-O 实现为“具身感知舞蹈本体”（EADO），用 OWL 2 DL 推理机、SHACL 约束与能力问题加以验证。",
+   "keywords": [
+    "dance",
+    "ontology",
+    "human–AI co-creation",
+    "Laban Movement Analysis",
+    "pose estimation",
+    "tacit knowledge",
+    "EADO"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/mti10120139",
+    "doi": "10.3390/mti10120139",
+    "arxiv": "",
+    "venue": "Multimodal Technologies and Interaction 10(12), 139, Dec 2026",
+    "title": "Who Defines the Categories? An Embodiment-Aware Ontology for Human–AI Co-Creation in Dance"
+   },
+   "source_url": "https://doi.org/10.3390/mti10120139",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://mdpi-res.com/mti/mti-10-00139/article_deploy/html/images/mti-10-00139-g001.png"
+   ]
+  },
+  {
+   "id": "tomas-oramus--the-sound-of-anxiety",
+   "creator_ids": [
+    "tomas-oramus"
+   ],
+   "title": "The Sound of Anxiety: Sonification of Physiological Responses in Survival Horror Gameplay",
+   "year": 2026,
+   "field": "affect",
+   "sub": "biosignals",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "heartbeat",
+    "breath",
+    "skin-arousal"
+   ],
+   "lenses": [
+    "body-data",
+    "affective-loop"
+   ],
+   "kind": "paper",
+   "description": "An artistic research exposition that turns the heart rate, breathing and skin conductance of people playing the horror game Resident Evil Village into an audiovisual composition. Heartbeat tempo and breath are stylised rather than mirrored mechanically, so that a listener can follow the player's changing inner state.",
+   "description_zh": "一份艺术研究成果：把人们玩恐怖游戏 Resident Evil Village 时的心率、呼吸与皮肤电，变成一部视听作品。心跳的速度与呼吸经过风格化处理，而不是机械地照搬，听者可以由此跟随玩家内在状态的变化。",
+   "idea_en": "Sonified with deliberate dramaturgy, body data keeps the moment-to-moment, visceral character that summary statistics flatten, including surprises such as the heart slowing in fear.",
+   "idea_zh": "带着明确的戏剧构思把身体数据变成声音，能保留被统计摘要抹平的、一刻接一刻的切身质感，也包括恐惧时心跳反而变慢这样的意外。",
+   "method": "Heart rate (ECG), chest respiration and electrodermal activity were recorded with Plux Biosignals sensors during gameplay, converted to MIDI tempo and control data in Avid Pro Tools, and mixed with the game footage on the Dolby Atmos stage at Studio FAMU.",
+   "method_zh": "游戏过程中用 Plux Biosignals 传感器记录心率（心电）、胸部呼吸与皮肤电活动，在 Avid Pro Tools 中转成 MIDI 的速度与控制数据，并在 Studio FAMU 的杜比全景声混音棚与游戏画面合成。",
+   "keywords": [
+    "sonification",
+    "heart rate",
+    "respiration",
+    "electrodermal activity",
+    "horror game",
+    "artistic research",
+    "auditory display"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.22501/artact.3317508",
+    "doi": "10.22501/artact.3317508",
+    "arxiv": "",
+    "venue": "ArteActa – Journal for Performing Arts and Artistic Research 16, Dec 2026",
+    "title": "THE SOUND OF ANXIETY: Sonification of Physiological Responses in Survival Horror Gameplay"
+   },
+   "source_url": "https://www.researchcatalogue.net/view/3317508/3317523",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "rachel-meyers--embodied-encounter",
+   "creator_ids": [
+    "rachel-meyers"
+   ],
+   "title": "Embodied Encounter",
+   "year": 2026,
+   "field": "methods",
+   "sub": "estrangement",
+   "also": [
+    "practices"
+   ],
+   "modalities": [
+    "heat",
+    "breath",
+    "voice-sound"
+   ],
+   "lenses": [
+    "estrangement",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "A composer's reflection on three years of swimming without thermal protection in the coastal waters of southern Tasmania, in every season, as part of practice-led research. In the cold, breath falters, sound thickens through water and bone and the edges of the body loosen; she describes how this changed the way she listens and composes.",
+   "description_zh": "一位作曲家的反思：作为以实践为主导的研究的一部分，她三年来不穿保暖装备，在塔斯马尼亚南部近海四季下水游泳。在寒冷中，呼吸变得不稳，声音透过水与骨头变得厚重，身体的边界松开；她写下这如何改变了自己聆听与作曲的方式。",
+   "idea_en": "Cold water works as estrangement: it makes the familiar body strange and gives a knowledge that recorders and hydrophones can document but cannot produce.",
+   "idea_zh": "冷水就是一种陌生化：它让熟悉的身体变得陌生，带来录音机和水听器只能记录、却无法产生的认识。",
+   "method": "Phenomenological field notes from a sustained swimming practice, interwoven with an account of the compositional process; field recorders, hydrophones and underwater measurements serve as documentation rather than primary method.",
+   "method_zh": "来自长期游泳实践的现象学田野笔记，与对作曲过程的叙述交织在一起；田野录音机、水听器与水下测量只作记录，而不是主要方法。",
+   "keywords": [
+    "cold-water swimming",
+    "estrangement",
+    "practice-led research",
+    "composition",
+    "listening",
+    "phenomenological field notes"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.52214/x96q2978",
+    "doi": "10.52214/x96q2978",
+    "arxiv": "",
+    "venue": "openwork 3(1), 2026",
+    "title": "Embodied Encounter"
+   },
+   "source_url": "https://doi.org/10.52214/x96q2978",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "annika-lubbert--first-person-plural",
+   "creator_ids": [
+    "annika-lubbert"
+   ],
+   "title": "The First Person Plural: Perspectives and Methods for an Intersubjective Approach to the Science of Collective Creativity",
+   "year": 2026,
+   "field": "methods",
+   "sub": "first-person",
+   "also": [
+    "social"
+   ],
+   "modalities": [
+    "whole-soma",
+    "movement"
+   ],
+   "lenses": [
+    "first-person",
+    "intercorporeality"
+   ],
+   "kind": "method",
+   "description": "A methodological and conceptual framework for studying collective creativity from within the group. Scientists take part in open-ended group protocols and return together to moments that everyone recognised as significant but lived differently, which the authors call salient dissensual moments.",
+   "description_zh": "一个从群体内部研究集体创造力的方法与概念框架。科学家亲自参与开放式的群体方案，并与大家一起回到那些人人都认为重要、却各自经历不同的时刻，作者称之为“显著的异感时刻”。",
+   "idea_en": "Between first-person and third-person methods there is a 'we': moments shared yet lived differently, felt as enactive friction, are where collective sense-making can be studied.",
+   "idea_zh": "在第一人称与第三人称方法之间，还有一个“我们”：共同经历却感受不同的时刻，被感受为“生成性的摩擦”，正是研究集体意义建构的地方。",
+   "method": "Protocols combine simple open-ended instructions with iterative collective reorientation around what emerged as significant; the analyses are experiential and conceptual, and the protocols are designed to be joined with behavioural and physiological recordings.",
+   "method_zh": "方案把简单而开放的指令，与围绕新浮现的重要之处反复进行的集体重新定向结合起来；分析是体验性与概念性的，方案也为接入行为与生理记录而设计。",
+   "keywords": [
+    "first person plural",
+    "collective creativity",
+    "intersubjectivity",
+    "enactive friction",
+    "dissensus",
+    "participatory sense-making"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1177/10597123261516802",
+    "doi": "10.1177/10597123261516802",
+    "arxiv": "",
+    "venue": "Adaptive Behavior, Dec 2026 (online first)",
+    "title": "The First Person Plural: Perspectives and Methods for an Intersubjective Approach to the Science of Collective Creativity"
+   },
+   "source_url": "https://doi.org/10.1177/10597123261516802",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "laurence-kirmayer--unraveling-the-world-knot",
+   "creator_ids": [
+    "laurence-kirmayer"
+   ],
+   "title": "Unraveling the World-Knot",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "enactive",
+   "also": [
+    "care"
+   ],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "care-healing"
+   ],
+   "kind": "publication",
+   "description": "A book by a cultural psychiatrist on how the mind-body problem shows up in biomedicine and psychiatry, in dualistic models and metaphors that shape clinical practice. Drawing on systems biology, cognitive science and anthropology, it treats mind, consciousness and agency as processes that emerge from embodied engagement with a social world, and discusses placebo effects, hypnotic suggestion, the stories that construct a self, and imagination.",
+   "description_zh": "一位文化精神医学家的著作：身心问题如何出现在生物医学与精神医学中，表现为塑造临床实践的二元模型与隐喻。本书借助系统生物学、认知科学与人类学，把心灵、意识与能动性看作从身体与社会世界的交往中生成的过程，并讨论安慰剂效应、催眠暗示、建构自我的故事以及想象。",
+   "idea_en": "Mind-body dualism is not only a philosophical puzzle; it is built into clinics, and undoing it changes how a person in illness is understood and treated.",
+   "idea_zh": "身心二元论不只是哲学难题；它就嵌在诊室里，解开它会改变人们如何理解和对待病中的人。",
+   "method": "Philosophical and clinical analysis across diverse clinical situations, using multilevel systems theory and embodied approaches to mind.",
+   "method_zh": "结合多种临床情境的哲学与临床分析，运用多层次系统理论与具身的心灵观。",
+   "keywords": [
+    "mind-body problem",
+    "psychiatry",
+    "biomedicine",
+    "embodiment",
+    "placebo",
+    "hypnosis",
+    "systems theory"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1017/9781009772099",
+    "doi": "10.1017/9781009772099",
+    "arxiv": "",
+    "venue": "Cambridge University Press, 2026",
+    "title": "Unraveling the World-Knot"
+   },
+   "source_url": "https://www.cambridge.org/core/books/unraveling-the-worldknot/59802CC0B76D5DD14C5B270EFE4766DD",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://assets.cambridge.org/97810097/72136/large_cover/9781009772136i.jpg"
+   ]
+  },
+  {
+   "id": "ana-carolina-navarro--bartenieff-fundamentals-education",
+   "creator_ids": [
+    "ana-carolina-navarro"
+   ],
+   "title": "Bartenieff Fundamentals in dance, music therapy, and occupational therapy education: A qualitative multiple-case study",
+   "year": 2026,
+   "field": "practices",
+   "sub": "movement-education",
+   "also": [
+    "care"
+   ],
+   "modalities": [
+    "movement",
+    "posture-balance"
+   ],
+   "lenses": [
+    "attunement",
+    "care-healing"
+   ],
+   "kind": "paper",
+   "description": "A qualitative study of classes based on Bartenieff Fundamentals taught to undergraduate students of dance, music therapy and occupational therapy at a Brazilian public university in 2024 and 2025. Students turned their attention to how their bodies organise movement and linked this to their future work, alongside resistance, uncertainty and discomfort.",
+   "description_zh": "一项质性研究：2024 至 2025 年，巴西一所公立大学向舞蹈、音乐治疗与作业治疗专业的本科生讲授以 Bartenieff 基本动作为基础的课程。学生把注意力转向身体如何组织动作，并把它与将来的工作联系起来，同时也出现了抗拒、不确定与不适。",
+   "idea_en": "The same somatic exercises mean different things in different professions: movement exploration for dancers, nonverbal musical interaction for music therapists, functional activity and care for occupational therapists.",
+   "idea_zh": "同样的身体练习在不同专业里意味着不同的东西：对舞者是动作探索，对音乐治疗师是非语言的音乐互动，对作业治疗师是功能性活动与照护。",
+   "method": "Interpretive multiple-case study using teaching journals, classroom videos and student group discussions, analysed with reflexive thematic analysis and cross-case comparison.",
+   "method_zh": "解释性的多案例研究，资料来自教学日志、课堂录像与学生小组讨论，以反思性主题分析和跨案例比较进行分析。",
+   "keywords": [
+    "Bartenieff Fundamentals",
+    "Laban",
+    "somatic education",
+    "music therapy",
+    "occupational therapy",
+    "dance education"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1016/j.aip.2026.102587",
+    "doi": "10.1016/j.aip.2026.102587",
+    "arxiv": "",
+    "venue": "The Arts in Psychotherapy 102, Feb 2027 (online Dec 2026)",
+    "title": "Bartenieff Fundamentals in dance, music therapy, and occupational therapy education: A qualitative multiple-case study"
+   },
+   "source_url": "https://doi.org/10.1016/j.aip.2026.102587",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "jonathan-posthuma--vr-hrv-biofeedback-transfer",
+   "creator_ids": [
+    "jonathan-posthuma"
+   ],
+   "title": "Acquiring transfer of heart rate variability regulation to high-arousal contexts via virtual reality biofeedback",
+   "year": 2026,
+   "field": "care",
+   "sub": "stress-mental-health",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "heartbeat",
+    "breath"
+   ],
+   "lenses": [
+    "affective-loop",
+    "care-healing"
+   ],
+   "kind": "paper",
+   "description": "A preregistered study with 106 participants testing whether heart rate variability biofeedback learned inside an immersive, gamified virtual reality setting carries over to high-arousal situations. Two days of training raised voluntary heart rate variability during play and in later transfer tasks, and a month later participants reported being more aware of their breathing in daily life.",
+   "description_zh": "一项有 106 名参与者的预注册研究，检验在沉浸式、游戏化的虚拟现实中学到的心率变异性生物反馈，能否迁移到高唤醒的情境。两天的训练提高了游戏中以及之后迁移任务中的自主心率变异性；一个月后，参与者说自己在日常生活里对呼吸更有觉察。",
+   "idea_en": "Self-regulation is better practised where it is needed: learning to steady the body in the middle of arousal, rather than in a quiet room, helps the skill travel.",
+   "idea_zh": "自我调节最好在需要它的地方练习：在唤醒之中而不是在安静的房间里学着稳住身体，这项技能才带得走。",
+   "method": "Participants were quasi-randomly assigned to two days of gamified VR training with heart rate variability biofeedback (n = 55) or to a control group without biofeedback (n = 51); regulation, cognitive control and decision-making under high arousal were measured before and after.",
+   "method_zh": "参与者被准随机分配到两天的带心率变异性生物反馈的游戏化 VR 训练组（55 人），或没有生物反馈的对照组（51 人）；训练前后测量高唤醒下的调节能力、认知控制与决策。",
+   "keywords": [
+    "heart rate variability",
+    "biofeedback",
+    "virtual reality",
+    "stress resilience",
+    "breathing awareness",
+    "transfer"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1038/s44271-026-00568-8",
+    "doi": "10.1038/s44271-026-00568-8",
+    "arxiv": "",
+    "venue": "Communications Psychology, Dec 2026",
+    "title": "Acquiring transfer of heart rate variability regulation to high-arousal contexts via virtual reality biofeedback"
+   },
+   "source_url": "https://www.nature.com/articles/s44271-026-00568-8",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs44271-026-00568-8/MediaObjects/44271_2026_568_Fig1_HTML.png"
+   ]
+  },
+  {
+   "id": "jose-hopkins-brocq--staying-with-contradiction",
+   "creator_ids": [
+    "jose-hopkins-brocq"
+   ],
+   "title": "Staying with Contradiction: Embodied Presence as Epistemic Friction in Virtual Reality",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "breath",
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person",
+    "more-than-human"
+   ],
+   "kind": "paper",
+   "description": "A first-person analysis of Plastisapiens (2022), a meditative virtual reality experience that stages bodily permeability and ecological contamination through guided breathing. The author knows the air is ordinary yet feels contamination as a bodily intensity, and argues that such unresolved contradiction structures presence in VR rather than breaking it.",
+   "description_zh": "对 Plastisapiens（2022）的第一人称分析。这是一部冥想式的虚拟现实作品，通过引导呼吸呈现身体的可渗透与生态污染。作者明知吸入的是普通空气，却把污染感受为身体上的强度，并由此主张：这种无法化解的矛盾构成了 VR 中的临场感，而不是打断它。",
+   "idea_en": "Presence in VR does not need coherence: living with incompatible registers at once (biological, technological, narrative) can itself be a way of knowing.",
+   "idea_zh": "VR 中的临场感并不需要一致：同时活在互不相容的层面里（生物的、技术的、叙事的），本身就可以是一种认识方式。",
+   "method": "Phenomenological description, auto-hermeneutic analysis and feminist auto-theory, read through Gloria Anzaldúa's nepantla and conocimiento; four modalities are named: multimodal assembly, operational performance, affective realization and implicated feeling.",
+   "method_zh": "现象学描述、自我诠释分析与女性主义自我理论，并借 Gloria Anzaldúa 的 nepantla 与 conocimiento 来解读；文中提出四种样态：多模态的组装、操作性的表演、情感上的实现与被牵连的感受。",
+   "keywords": [
+    "virtual reality",
+    "presence",
+    "Plastisapiens",
+    "guided breathing",
+    "first-person analysis",
+    "Gloria Anzaldúa",
+    "contradiction"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/pres.a.465",
+    "doi": "10.1162/pres.a.465",
+    "arxiv": "",
+    "venue": "PRESENCE: Virtual and Augmented Reality 35, 641–657 (special issue: Ethnographies of Presence and Embodiment in Virtual Reality), 2026",
+    "title": "Staying with Contradiction: Embodied Presence as Epistemic Friction in Virtual Reality"
+   },
+   "source_url": "https://doi.org/10.1162/pres.a.465",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  },
+  {
+   "id": "douglas-atkinson--tactile-affects-garment-prototyping",
+   "creator_ids": [
+    "douglas-atkinson"
+   ],
+   "title": "Tracing Skilled Tactile-Affects Across Physical and Digital Garment Prototyping",
+   "year": 2026,
+   "field": "methods",
+   "sub": "material-exploration",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "touch"
+   ],
+   "lenses": [
+    "first-person",
+    "attunement"
+   ],
+   "kind": "paper",
+   "description": "A chapter on tactile-affects: the skilled forms of touch and feeling through which garment designers know how to act on cloth. Long-term ethnographic material shows that when prototyping moves into 3D software such as Clo3D, traces of earlier touch stay present, but the social passing-on of these skills breaks down.",
+   "description_zh": "一篇讨论“触觉情感”的章节：服装设计师凭借熟练的触摸与感受，知道该怎样对待布料。长期的民族志资料显示，当打样转入 Clo3D 这类三维软件，过去触摸留下的痕迹仍然在场，但这些技能在人与人之间的传递却中断了。",
+   "idea_en": "Touch skills are made between hands, materials and colleagues; digital tools that keep the material trace but drop the social circulation cut off how such skills are learned.",
+   "idea_zh": "触摸的技能形成于手、材料与同事之间；只保留材料痕迹、却丢掉社会流通的数字工具，会切断这种技能的习得。",
+   "method": "Longitudinal ethnography of designers' use of touch in traditional and digital garment development.",
+   "method_zh": "对设计师在传统与数字服装开发中如何使用触摸的长期民族志研究。",
+   "keywords": [
+    "touch",
+    "tactile-affects",
+    "garment design",
+    "digital prototyping",
+    "Clo3D",
+    "ethnography",
+    "tacit skill"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.4324/9781003776611-13",
+    "doi": "10.4324/9781003776611-13",
+    "arxiv": "",
+    "venue": "In: Fashion and Affect in the Digital Age (Routledge), pp. 149–163, Dec 2026",
+    "title": "Tracing Skilled Tactile-Affects Across Physical and Digital Garment Prototyping"
+   },
+   "source_url": "https://doi.org/10.4324/9781003776611-13",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://images.tandf.co.uk/common/jackets/crclarge/978100377/9781003776611.jpg"
+   ]
+  },
+  {
+   "id": "minsol-michelle-kim--somasync",
+   "creator_ids": [
+    "minsol-michelle-kim",
+    "pattie-maes"
+   ],
+   "title": "SomaSync",
+   "year": 2026,
+   "field": "affect",
+   "sub": "interoception",
+   "also": [
+    "care"
+   ],
+   "modalities": [
+    "heartbeat",
+    "vibration"
+   ],
+   "lenses": [
+    "touching-back",
+    "body-data"
+   ],
+   "kind": "prototype",
+   "description": "A two-week study of a customised smartwatch that taps the wearer's own heartbeat on the wrist in real time, compared with a time-shifted sham. Real-time feedback did not improve mental health or interoceptive accuracy overall; people with higher anxiety did improve, and more so with the sham.",
+   "description_zh": "一项为期两周的研究：一只改装的智能手表把佩戴者自己的心跳实时敲在手腕上，并与时间错开的假反馈作比较。总体上，实时反馈没有改善心理健康或内感受准确度；焦虑水平较高的人确有好转，而且在假反馈下好转得更多。",
+   "idea_en": "Amplifying a body signal does not by itself improve wellbeing; what seems to matter is how the felt signal is interpreted, not how accurately it is sensed.",
+   "idea_zh": "放大一个身体信号，本身并不会带来安适；起作用的似乎是人怎样解读这个被感受到的信号，而不是感知得有多准。",
+   "method": "Preregistered within-subject field study with heartbeat-synchronized versus temporally shifted haptic feedback from a wrist-worn watch, with repeated measures of mental health, interoceptive accuracy, awareness, confidence and daily mood.",
+   "method_zh": "预注册的被试内田野研究：腕戴手表给出与心跳同步的触觉反馈，或时间错开的触觉反馈，并反复测量心理健康、内感受准确度、觉察、信心与每日情绪。",
+   "keywords": [
+    "heartbeat",
+    "haptic feedback",
+    "interoception",
+    "wearable",
+    "anxiety",
+    "sham feedback",
+    "in-the-wild study"
+   ],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.27892",
+    "doi": "",
+    "arxiv": "2612.27892",
+    "venue": "arXiv preprint, Dec 2026",
+    "title": "Mental Health Effects of a Wearable Heartbeat-Synchronized Haptic Device"
+   },
+   "source_url": "https://www.media.mit.edu/projects/somasync/overview/",
+   "code_url": "",
+   "collections": [],
+   "exhibited": []
+  }
+ ],
+ "leads": [
+  {
+   "name": "Zhang, Pei, Lei, Zordan — YOUBLUE: an embodied robotic biofeedback system for interoceptive sensibility (IJHCI, Dec 2026)",
+   "why": "From Mirna Zordan's SUSTech group; DOI verified, but no abstract is indexed yet and the publisher page is bot-walled. Add once the abstract can be read.",
+   "link": "https://doi.org/10.1080/10447318.2026.2776754",
+   "found_via": "mirna-zordan",
+   "status": "open"
+  },
+  {
+   "name": "Berman, Shuper Engelhard, Federman — Therapeutic Processes in Dance/Movement Therapy for People with Parkinson's Disease (The Arts in Psychotherapy, Dec 2026)",
+   "why": "Dance/movement therapy and a motor condition; abstract not available yet.",
+   "link": "https://doi.org/10.1016/j.aip.2026.102588",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Shannon Rose Riley — Ecosomatic Movement Research and Felt Thinking (Dance Chronicle, Dec 2026)",
+   "why": "Three-page piece, probably a review of a book on ecosomatics; no abstract. Find the book it discusses.",
+   "link": "https://doi.org/10.1080/01472526.2026.2775812",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Refiguring Menopause (edited volume, Liverpool University Press, due Feb 2027)",
+   "why": "DOI registered in December 2026; not published yet and the publisher page could not be read.",
+   "link": "https://doi.org/10.3828/9781807812003",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Candelario & Henley (eds.) — Dance Research Methodologies: Ethics, Orientations, and Practices, 2nd edition (Routledge, listed for Feb 2027)",
+   "why": "Chapters registered in December 2026 include Crip Choreography (Elisabeth Motley) and Decolonial and Somatic Ethnography for Research in Dance Education (Ojeya Cruz Banks). Add as a methods book once it is out.",
+   "link": "https://doi.org/10.4324/9781003727163",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Gemeinboeck, Rochette, Hutchison, Mah, Saunders — Resonating with Machinelike Bodies: the HRX Theatre methodology (arXiv 2612.23233)",
+   "why": "Longer account of the HRX Theatre already in the gallery (petra-gemeinboeck--hrx-theatre), with five workshops, 34 participants and the Performative Body Mapping motion-capture dataset.",
+   "link": "https://arxiv.org/abs/2612.23233",
+   "found_via": "petra-gemeinboeck",
+   "status": "duplicate"
+  },
+  {
+   "name": "Huang, Shi, Jiang, Je — EchoYourMove: audio feedback in virtual avatar co-embodiment (IJHCI, Dec 2026)",
+   "why": "Two people share one avatar; audio feedback changes agency and co-presence. Quantitative, little on felt experience; borderline.",
+   "link": "https://doi.org/10.1080/10447318.2026.2773224",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "PRESENCE 35 special issue — Immersed into the Metaverse: Ethnographies of Presence and Embodiment in Virtual Reality (eds. Erofeeva & Berliner)",
+   "why": "Completed on 18 Dec 2026; Brocq's article was added. Other articles to check: Berliner on how social VR users prepare immersion, Boellstorff on metaverse ethnography.",
+   "link": "https://doi.org/10.1162/pres.e.481",
+   "found_via": "jose-hopkins-brocq",
+   "status": "open"
+  },
+  {
+   "name": "张沐辰《浮点/℃》 — 北京时代美术馆《源生·穿越》 (14 Dec 2026–9 May 2027)",
+   "why": "Thermal imaging turns visitors' body heat into moving light; body mostly as input, and no image or video of the work itself was found.",
+   "link": "https://news.bjd.com.cn/2026/12/16/12069130.shtml",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Marie Chouinard — Becoming Breath (Montreal Museum of Fine Arts, 20 Feb–9 May 2027)",
+   "why": "Exhibition with daily dancer performances and an interactive work on breath; not open yet.",
+   "link": "https://www.mbam.qc.ca/en/exhibitions/14081/",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}
