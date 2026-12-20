@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "taxonomy": {
   "fields": [
    {
@@ -10200,6 +10200,268 @@
    "work_count": 1
   },
   {
+   "id": "minghong-zhang",
+   "links": {},
+   "connected_to": [
+    "mirna-zordan"
+   ],
+   "name": "Minghong Zhang",
+   "kind": "person",
+   "role": "Researcher, School of Design, Southern University of Science and Technology (SUSTech)",
+   "role_zh": "南方科技大学设计学院研究者",
+   "based": "Shenzhen, CN",
+   "based_zh": "深圳，中国",
+   "bio": "Design researcher in Mirna Zordan's group at SUSTech who works on robotic biofeedback for emotion regulation and body awareness.",
+   "bio_zh": "南方科技大学 Mirna Zordan 团队的设计研究者，研究用于情绪调节与身体觉察的机器人生物反馈。",
+   "why": "Gives biofeedback a creature-like body, so that breathing and heartbeat are met as something approachable and not read as clinical data.",
+   "why_zh": "让生物反馈有了一个像小动物的身体，于是呼吸与心跳成了可以亲近的东西，而不是要去读的临床数据。",
+   "disciplines": [
+    "design",
+    "hci"
+   ],
+   "discovered_via": "mirna-zordan",
+   "work_count": 1
+  },
+  {
+   "id": "junko-araki",
+   "links": {},
+   "connected_to": [],
+   "name": "Junko Araki",
+   "kind": "person",
+   "role": "Researcher, Clinical Mental Health Counseling, University of Western States",
+   "role_zh": "西部各州大学临床心理健康咨询专业研究者",
+   "based": "Portland, US",
+   "based_zh": "波特兰，美国",
+   "bio": "Studies embodiment among professional dancers from the perspective of counselling and dance/movement therapy.",
+   "bio_zh": "从心理咨询与舞动治疗的角度研究职业舞者的具身经验。",
+   "why": "Describes the dancer's body as several lived modes and wellbeing as the ability to move between them.",
+   "why_zh": "把舞者的身体描述为几种被活出来的模式，把安适理解为在它们之间移动的能力。",
+   "disciplines": [
+    "somatics",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "felix-krell",
+   "links": {},
+   "connected_to": [],
+   "name": "Felix Krell",
+   "kind": "person",
+   "role": "Researcher, Paris Lodron University Salzburg",
+   "role_zh": "萨尔茨堡大学研究者",
+   "based": "Salzburg, AT",
+   "based_zh": "萨尔茨堡，奥地利",
+   "bio": "Ethnographer of social virtual reality who spent four years with long-term VRChat communities.",
+   "bio_zh": "研究社交虚拟现实的民族志学者，在长期活跃的 VRChat 社群中做了四年田野。",
+   "why": "Shows that the way a virtual body feels, phantom sensations included, is learned from other users.",
+   "why_zh": "说明虚拟身体的感受方式（包括幻触）是从其他用户那里学来的。",
+   "disciplines": [
+    "hci"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "david-berliner",
+   "links": {},
+   "connected_to": [],
+   "name": "David Berliner",
+   "kind": "person",
+   "role": "Professor of Anthropology, Université libre de Bruxelles",
+   "role_zh": "布鲁塞尔自由大学人类学教授",
+   "based": "Brussels, BE",
+   "based_zh": "布鲁塞尔，比利时",
+   "bio": "Anthropologist at the Laboratoire d'Anthropologie des Mondes Contemporains who works on memory, nostalgia and experiences of becoming other; co-editor of the PRESENCE special issue on ethnographies of presence and embodiment in virtual reality.",
+   "bio_zh": "布鲁塞尔自由大学当代世界人类学实验室的人类学家，研究记忆、怀旧与“成为他者”的经验；PRESENCE 关于虚拟现实中在场与具身民族志的专刊的联合主编。",
+   "why": "Describes immersion in social VR as a slow bodily attunement instead of an instant effect of the headset.",
+   "why_zh": "把社交 VR 中的沉浸描述为缓慢的身体调适，而不是戴上头显就立刻出现的效果。",
+   "disciplines": [
+    "hci",
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "aleksandra-zheleva",
+   "links": {},
+   "connected_to": [
+    "katleen-gabriels"
+   ],
+   "name": "Aleksandra Zheleva",
+   "kind": "person",
+   "role": "Researcher, imec-mict-UGent, Department of Communication Sciences, Ghent University",
+   "role_zh": "根特大学传播学系 imec-mict-UGent 研究者",
+   "based": "Ghent, BE",
+   "based_zh": "根特，比利时",
+   "bio": "Communication scientist who studies presence and social experience in virtual reality.",
+   "bio_zh": "研究虚拟现实中的在场感与社交经验的传播学者。",
+   "why": "Turns presence from a measured variable into a reflective research practice, with tools such as affective journaling and embodied description.",
+   "why_zh": "把在场感从一个被测量的变量变成一种反思性的研究实践，工具包括情感日志与具身描述。",
+   "disciplines": [
+    "hci"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "katleen-gabriels",
+   "links": {},
+   "connected_to": [
+    "aleksandra-zheleva"
+   ],
+   "name": "Katleen Gabriels",
+   "kind": "person",
+   "role": "Philosopher of technology, Department of Philosophy, Maastricht University",
+   "role_zh": "马斯特里赫特大学哲学系技术哲学学者",
+   "based": "Maastricht, NL",
+   "based_zh": "马斯特里赫特，荷兰",
+   "bio": "Moral philosopher specialising in computer ethics, with long-standing research on social virtual worlds.",
+   "bio_zh": "专攻计算机伦理的道德哲学学者，长期研究社交虚拟世界。",
+   "why": "Brings an ethics of care to the question of how researchers are present with others in social VR.",
+   "why_zh": "把关怀伦理带进一个问题：研究者在社交 VR 中如何与他人共同在场。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "aleksandra-zheleva",
+   "work_count": 1
+  },
+  {
+   "id": "val-meneau",
+   "links": {},
+   "connected_to": [
+    "sydney-hutchinson"
+   ],
+   "name": "Val Meneau",
+   "kind": "person",
+   "role": "Research associate, Department of Diversity Research, University of Göttingen",
+   "role_zh": "哥廷根大学多样性研究系研究员",
+   "based": "Göttingen, DE",
+   "based_zh": "哥廷根，德国",
+   "bio": "Dance researcher; author of DanceSport's Economy of Desire (Bloomsbury, 2025).",
+   "bio_zh": "舞蹈研究者，著有 DanceSport's Economy of Desire（Bloomsbury，2025）。",
+   "why": "Studies how gender and desire are built into the techniques of couple dancing, and how dancers undo them.",
+   "why_zh": "研究性别与欲望如何被写进双人舞的技术里，以及舞者如何把它们拆解开。",
+   "disciplines": [
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sydney-hutchinson",
+   "links": {},
+   "connected_to": [
+    "val-meneau"
+   ],
+   "name": "Sydney Hutchinson",
+   "kind": "person",
+   "role": "Ethnomusicologist, State Institute for Music Research (Staatliches Institut für Musikforschung), Berlin",
+   "role_zh": "柏林国立音乐研究所民族音乐学家",
+   "based": "Berlin, DE",
+   "based_zh": "柏林，德国",
+   "bio": "Ethnomusicologist and dance scholar who writes on gender, music and social dance in the Caribbean and its diasporas.",
+   "bio_zh": "民族音乐学与舞蹈学者，研究加勒比及其离散社群中的性别、音乐与社交舞。",
+   "why": "Brings ethnographic attention to how social dance rehearses and unsettles gender in the body.",
+   "why_zh": "以民族志的细致去看社交舞如何在身体上演练性别，又如何让它松动。",
+   "disciplines": [
+    "dance"
+   ],
+   "discovered_via": "val-meneau",
+   "work_count": 1
+  },
+  {
+   "id": "abhishek-choubey",
+   "links": {},
+   "connected_to": [
+    "sandra-pauletto"
+   ],
+   "name": "Abhishek Choubey",
+   "kind": "person",
+   "role": "Researcher, Media Technology and Interaction Design, KTH Royal Institute of Technology",
+   "role_zh": "瑞典皇家理工学院媒体技术与交互设计系研究者",
+   "based": "Stockholm, SE",
+   "based_zh": "斯德哥尔摩，瑞典",
+   "bio": "Works on the sonification of sleep data and on involving the sleeper in its design.",
+   "bio_zh": "研究睡眠数据的声音化，以及让睡眠者本人参与其设计。",
+   "why": "Lets a person decide how her own sleep should sound, so that body data is met as an experience and not as a score.",
+   "why_zh": "让一个人自己决定她的睡眠该是什么声音，于是身体数据成了一段经验，而不是一个分数。",
+   "disciplines": [
+    "hci",
+    "design"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sandra-pauletto",
+   "links": {},
+   "connected_to": [
+    "abhishek-choubey"
+   ],
+   "name": "Sandra Pauletto",
+   "kind": "person",
+   "role": "Associate Professor, Media Technology and Interaction Design, KTH Royal Institute of Technology",
+   "role_zh": "瑞典皇家理工学院媒体技术与交互设计系副教授",
+   "based": "Stockholm, SE",
+   "based_zh": "斯德哥尔摩，瑞典",
+   "bio": "Sound designer and researcher in sonic interaction design and sonification.",
+   "bio_zh": "声音设计师，研究声音交互设计与数据声音化。",
+   "why": "Treats sound as a way to live with data over time, here the stages of one's own sleep.",
+   "why_zh": "把声音当作在时间中与数据相处的方式，这里的数据是一个人自己的睡眠阶段。",
+   "disciplines": [
+    "hci",
+    "design"
+   ],
+   "discovered_via": "abhishek-choubey",
+   "work_count": 1
+  },
+  {
+   "id": "zhibin-peng",
+   "links": {},
+   "connected_to": [],
+   "name": "Zhibin Peng",
+   "kind": "person",
+   "role": "Researcher, School of English Studies, Sichuan International Studies University",
+   "role_zh": "四川外国语大学英语学院研究者",
+   "based": "Chongqing, CN",
+   "based_zh": "重庆，中国",
+   "bio": "Cognitive linguist who studies conceptual metaphor in Chinese Buddhist texts.",
+   "bio_zh": "研究汉语佛教文献中概念隐喻的认知语言学者。",
+   "why": "Shows how the Platform Sutra builds its teaching of the mind on bodily experience of objects, movement and perception.",
+   "why_zh": "说明《六祖坛经》怎样把关于心的教法建立在对物体、运动与感知的身体经验之上。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "tim-etchells",
+   "links": {
+    "site": "https://timetchells.com/"
+   },
+   "connected_to": [],
+   "name": "Tim Etchells",
+   "kind": "person",
+   "role": "Artist and writer; artistic director of Forced Entertainment",
+   "role_zh": "艺术家、作家，Forced Entertainment 艺术总监",
+   "based": "Sheffield, UK",
+   "based_zh": "谢菲尔德，英国",
+   "bio": "Works across performance, text, neon and LED, and has led the performance group Forced Entertainment since 1984.",
+   "bio_zh": "创作横跨表演、文字、霓虹与 LED，自 1984 年起主持表演团体 Forced Entertainment。",
+   "why": "Uses a few public words to turn attention to one's own body, here the heartbeat and the breath.",
+   "why_zh": "用公共空间里的寥寥数语，把注意力引回自己的身体，这里是心跳与呼吸。",
+   "disciplines": [
+    "art",
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "shin-hanagata",
    "links": {
     "site": "https://www.shinhanagata.com/en"
@@ -12799,7 +13061,7 @@
     "hci"
    ],
    "discovered_via": "seed",
-   "work_count": 2
+   "work_count": 3
   },
   {
    "id": "chan-qiu",
@@ -18989,6 +19251,60 @@
    ]
   },
   {
+   "id": "felix-krell--becoming-a-social-vr-user",
+   "creator_ids": [
+    "felix-krell"
+   ],
+   "title": "Becoming a Social VR User: Acculturated Perception and Social Behavior in Long-Term VRChat Communities",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [
+    "social"
+   ],
+   "modalities": [
+    "whole-soma",
+    "touch"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "extended-body",
+    "attunement"
+   ],
+   "kind": "paper",
+   "description": "A four-year ethnography of long-term VRChat communities on how newcomers become power users. Following Howard Becker's Becoming a Marihuana User, it shows established users teaching their peers to give weight to bodily co-presence when embodying avatars, and helping them make sense of phantom sensations and sensory mismatches, until very long sessions and motion sickness stop being obstacles.",
+   "description_zh": "对长期活跃的 VRChat 社群所做的四年民族志，讨论新手如何变成资深用户。作者借 Howard Becker 的《成为大麻使用者》指出：老用户教同伴在化身为虚拟形象时看重身体之间的共同在场，帮他们理解幻触与感官错位，直到超长时间的佩戴和晕动症不再是障碍。",
+   "idea_en": "How a virtual body feels is learned in company: perception in social VR is acculturated, passed from experienced users to newcomers, and not fixed by the headset or by the person.",
+   "idea_zh": "虚拟身体是什么感觉，是在同伴之间学会的：社交 VR 里的感知经过社群的涵化，由老用户传给新人，而不是由头显或个人预先决定。",
+   "method": "Life-world-analytical ethnography over four years with 32 semi-structured interviews and observation in VRChat, analysed from a phenomenological and interactionist angle.",
+   "method_zh": "为期四年的生活世界分析民族志，包含 32 次半结构访谈与在 VRChat 中的观察，从现象学与互动论的角度分析。",
+   "keywords": [
+    "social VR",
+    "VRChat",
+    "phantom sensations",
+    "avatar embodiment",
+    "intercorporeality",
+    "ethnography",
+    "Howard Becker"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/pres.a.439",
+    "doi": "10.1162/pres.a.439",
+    "arxiv": "",
+    "venue": "PRESENCE: Virtual and Augmented Reality 35, 2026 (special issue: Immersed into the Metaverse)",
+    "title": "Becoming a Social VR User: Acculturated Perception and Social Behavior in Long-Term VRChat Communities"
+   },
+   "source_url": "https://doi.org/10.1162/pres.a.439",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "成为社交 VR 用户：长期 VRChat 社群中经涵化的感知与社交行为",
+   "disciplines": [
+    "hci"
+   ]
+  },
+  {
    "id": "aysun-aydin--between-phenomenology-and-enactivism",
    "creator_ids": [
     "aysun-aydin"
@@ -20603,6 +20919,59 @@
    "images": [],
    "also": [],
    "title_zh": "设计亲密的人类世",
+   "disciplines": [
+    "design",
+    "hci"
+   ]
+  },
+  {
+   "id": "abhishek-choubey--personalised-sleep-sonification",
+   "creator_ids": [
+    "abhishek-choubey",
+    "sandra-pauletto"
+   ],
+   "title": "Designing Personalised Sleep Sonification",
+   "year": 2026,
+   "field": "affect",
+   "sub": "body-data",
+   "modalities": [
+    "brain",
+    "voice-sound"
+   ],
+   "lenses": [
+    "body-data",
+    "attunement"
+   ],
+   "kind": "paper",
+   "description": "A design study in which one person helped shape how her own sleep sounds. Her EEG was recorded over three 90-minute naps and, across three interviews, she guided the sounds for each sleep stage: water throughout, deeper and lower tones as sleep deepens, more fanciful textures for REM, and abrupt sounds for waking after falling asleep.",
+   "description_zh": "一项设计研究：一位参与者参与决定自己的睡眠听起来是什么样。研究者在三次 90 分钟的小睡中记录她的脑电，并在三次访谈里由她引导每个睡眠阶段的声音：水声贯穿始终，睡得越深声音越低沉，快速眼动期用更奇幻的音色，入睡后的醒来则是突兀的声响。",
+   "idea_en": "Sleep data can be listened to as an unfolding experience instead of read as a score, and it becomes meaningful when the sleeper's own associations decide what each stage sounds like.",
+   "idea_zh": "睡眠数据可以当作一段展开的经验来听，而不是当作一个分数来读；由睡眠者自己的联想决定每个阶段的声音时，它才有了意义。",
+   "method": "Eight-channel EEG (Mentalab Explore Pro) staged automatically with YASA; sleep stages and their durations are sent over OSC to Pure Data, where they order and time stage-specific sound layers; three one-hour interviews about a week apart drove the design iterations.",
+   "method_zh": "8 通道脑电（Mentalab Explore Pro），用 YASA 自动分期；睡眠阶段及其时长经 OSC 送入 Pure Data，由它安排各阶段声音层的顺序与时间；三次各一小时、相隔约一周的访谈推动设计迭代。",
+   "keywords": [
+    "sonification",
+    "sleep",
+    "EEG",
+    "personalisation",
+    "participatory design",
+    "Pure Data",
+    "KTH"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.61782/fa.2026.0130",
+    "doi": "10.61782/fa.2026.0130",
+    "arxiv": "",
+    "venue": "Forum Acusticum 2026 (12th Convention of the European Acoustics Association), Graz",
+    "title": "Designing Personalised Sleep Sonification"
+   },
+   "source_url": "https://dael.euracoustics.org/confs/landing_pages/fa2026/000130.html",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "设计个性化的睡眠声音化",
    "disciplines": [
     "design",
     "hci"
@@ -22228,6 +22597,60 @@
    ]
   },
   {
+   "id": "tim-etchells--heartbeat-breathing",
+   "creator_ids": [
+    "tim-etchells"
+   ],
+   "title": "Heartbeat / Breathing",
+   "year": 2026,
+   "field": "movement",
+   "sub": "somatic-art",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "heartbeat",
+    "breath",
+    "light-vision"
+   ],
+   "lenses": [
+    "attunement",
+    "intercorporeality"
+   ],
+   "kind": "artwork",
+   "description": "Two red neon texts at either end of the Onassis Ready arts complex in Athens read 'The Sound of Your Heartbeat' and 'The Sound of Your Breathing'. Visible from far away, they invite whoever reads them to notice two of the body's most basic rhythms.",
+   "description_zh": "雅典 Onassis Ready 艺术园区建筑的两端各有一行红色霓虹字：“The Sound of Your Heartbeat”（你心跳的声音）和“The Sound of Your Breathing”（你呼吸的声音）。它们在很远处就能看见，请读到的人留意身体最基本的两种节律。",
+   "idea_en": "A sentence can work as an interoceptive prompt: monumental neon points to the most fragile signs of life, each reader's own pulse and breath, and to the fact that everyone reading shares them.",
+   "idea_zh": "一句话就可以是一次内感受的提示：巨大的霓虹指向最脆弱的生命迹象，也就是每位读者自己的脉搏与呼吸，并指向所有读者共有它们这件事。",
+   "method": "Large red neon lettering mounted on both ends of a converted industrial building in the Rentis district; there are no sensors, and the work addresses the reader's attention directly.",
+   "method_zh": "大型红色霓虹字装在 Rentis 区一座改造过的工业建筑两端；没有任何传感器，作品直接对读者的注意力说话。",
+   "keywords": [
+    "neon",
+    "text art",
+    "public art",
+    "interoception",
+    "heartbeat",
+    "breathing",
+    "Onassis Ready",
+    "Athens"
+   ],
+   "images": [
+    "https://www.iefimerida.gr/sites/default/files/styles/big_article_image/public/2026-11/frasi-kokkino-neon_3.jpg?itok=qkH697WP"
+   ],
+   "source_url": "https://www.iefimerida.gr/english/giant-red-neon-words-invite-athens-listen-its-own-heartbeat",
+   "code_url": "",
+   "exhibited": [
+    "Onassis Ready, Athens (2026)"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "心跳／呼吸",
+   "disciplines": [
+    "art",
+    "dance"
+   ]
+  },
+  {
    "id": "tarek-atoui--hold",
    "creator_ids": [
     "tarek-atoui"
@@ -22330,6 +22753,56 @@
    "disciplines": [
     "design",
     "hci"
+   ]
+  },
+  {
+   "id": "david-berliner--how-social-vr-users-prepare-immersion",
+   "creator_ids": [
+    "david-berliner"
+   ],
+   "title": "How Social Virtual Reality Users Prepare Immersion",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "attunement",
+    "extended-body"
+   ],
+   "kind": "paper",
+   "description": "An anthropological study among VRChat users that questions the idea of immersion as immediate, something that kicks in once the headset is on. In their accounts, immersive experience develops gradually through prolonged exposure and bodily attunement, moving from first novelty to practices of optimisation, and is built materially, imaginatively and socially over time.",
+   "description_zh": "一项在 VRChat 用户中进行的人类学研究，质疑“沉浸是即时的、头显一戴就来”的想法。在用户的讲述里，沉浸经验是经由长时间的接触与身体调适逐渐形成的，从最初的新奇转向各种优化的做法，并在时间中由物质条件、想象与社交共同搭建起来。",
+   "idea_en": "Immersion is prepared, not switched on: a body attunes to a virtual world through time, equipment, imagination and what other users pass on.",
+   "idea_zh": "沉浸是准备出来的，不是打开开关就有的：身体靠时间、设备、想象和其他用户传下来的经验，慢慢调适进一个虚拟世界。",
+   "method": "Phenomenological anthropology: fieldwork among Social VR users in VRChat and analysis of the stories they tell in retrospect about their immersive experiences.",
+   "method_zh": "现象学人类学：在 VRChat 的社交 VR 用户中做田野，并分析他们事后对沉浸经验的讲述。",
+   "keywords": [
+    "social VR",
+    "immersion",
+    "bodily attunement",
+    "immediacy",
+    "phenomenological anthropology",
+    "VRChat"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/pres.a.463",
+    "doi": "10.1162/pres.a.463",
+    "arxiv": "",
+    "venue": "PRESENCE: Virtual and Augmented Reality 35, 2026 (special issue: Immersed into the Metaverse)",
+    "title": "How Social Virtual Reality Users Prepare Immersion"
+   },
+   "source_url": "https://doi.org/10.1162/pres.a.463",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "社交 VR 用户如何为沉浸做准备",
+   "disciplines": [
+    "hci",
+    "philosophy"
    ]
   },
   {
@@ -24602,6 +25075,60 @@
    ]
   },
   {
+   "id": "aleksandra-zheleva--presence-as-method",
+   "creator_ids": [
+    "aleksandra-zheleva",
+    "katleen-gabriels"
+   ],
+   "title": "Presence-as-method",
+   "year": 2026,
+   "field": "methods",
+   "sub": "first-person",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person",
+    "intercorporeality"
+   ],
+   "kind": "method",
+   "description": "A toolkit for doing ethnography inside social VR that treats presence as a shared, situated and ethical practice instead of a measurable output of a technical system. It has four tools: iterative positionality, ongoing consent, affective journaling and embodied description, shown at work in an encounter in VRChat.",
+   "description_zh": "一套在社交 VR 内部做民族志的工具包：它不把在场感当作技术系统可测量的输出，而把它当作一种共享的、处境化的、带有伦理的实践。工具有四件：反复校准的立场、持续的同意、情感日志与具身描述，并以 VRChat 中的一次相遇作示范。",
+   "idea_en": "Presence can be a research practice and not a score: by keeping track of how your own body and feelings are engaged in a shared virtual space, you see power, vulnerability and sociality that measurement strips away.",
+   "idea_zh": "在场感可以是一种研究实践，而不是一个分数：留意自己的身体与感受在共享的虚拟空间里如何被调动，就能看到被测量抹掉的权力、脆弱与社交。",
+   "method": "A relational framework built on Annemarie Mol's logic of care and on a decade of the authors' research on social virtual worlds; the four tools are illustrated with one ethnographic encounter in VRChat.",
+   "method_zh": "以 Annemarie Mol 的“照护的逻辑”和两位作者十年来对社交虚拟世界的研究为基础的关系性框架；四件工具以 VRChat 中的一次民族志相遇来说明。",
+   "keywords": [
+    "presence",
+    "immersive ethnography",
+    "social VR",
+    "affective journaling",
+    "embodied description",
+    "ongoing consent",
+    "logic of care"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/pres.a.451",
+    "doi": "10.1162/pres.a.451",
+    "arxiv": "",
+    "venue": "PRESENCE: Virtual and Augmented Reality 35, 2026 (special issue: Immersed into the Metaverse)",
+    "title": "Capturing Presence as a Method? A Relational Toolkit for Immersive Ethnography in Social Virtual Reality"
+   },
+   "source_url": "https://doi.org/10.1162/pres.a.451",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "以在场为方法",
+   "disciplines": [
+    "hci",
+    "philosophy"
+   ]
+  },
+  {
    "id": "wouter-van-mensvoort--interoceptive-smartwatch",
    "creator_ids": [
     "wouter-van-mensvoort",
@@ -24756,6 +25283,64 @@
    "disciplines": [
     "dance",
     "somatics"
+   ]
+  },
+  {
+   "id": "val-meneau--queering-partner-dance",
+   "creator_ids": [
+    "val-meneau",
+    "sydney-hutchinson"
+   ],
+   "title": "Queering Partner Dance",
+   "year": 2026,
+   "field": "intimate",
+   "sub": "queer-trans",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "touch"
+   ],
+   "lenses": [
+    "body-politics",
+    "intercorporeality",
+    "pleasure-play"
+   ],
+   "kind": "publication",
+   "description": "An edited volume by dancer-scholars on queer practices in partner dance: tango, ballroom, Latin hustle, salsa and swing, with chapters on teaching and on queer dance spaces. It shows that queering a dance means more than new gender constellations or a different distribution of roles: movements, steps, techniques and expectations are modified, and the dance is reoriented towards those it usually excludes.",
+   "description_zh": "一本由兼为舞者的学者撰写的文集，讨论双人舞中的酷儿实践：探戈、国标舞、拉丁哈梭、萨尔萨与摇摆舞，另有关于教学与酷儿舞蹈空间的章节。它说明，把一种舞“酷儿化”不只是换一种性别组合或角色分配：动作、舞步、技术与期待都被改动，舞蹈也转向那些通常被它排除在外的人。",
+   "idea_en": "Leading and following are learned in the body, so they can be relearned: changing the roles of a couple dance changes its technique, its touch and what it expects of a body.",
+   "idea_zh": "引带与跟随是在身体里学会的，所以也可以重新学：改变双人舞里的角色，就改变了它的技术、它的触碰，以及它对一个身体的期待。",
+   "method": "Edited collection that sets studies of several dance genres and regions side by side; the contributors are dancers as well as researchers.",
+   "method_zh": "一部文集，把对多个舞种与地区的研究并置在一起；撰稿人既是研究者也是舞者。",
+   "keywords": [
+    "queer tango",
+    "ballroom",
+    "salsa",
+    "Latin hustle",
+    "swing",
+    "lead and follow",
+    "gender roles",
+    "social dance"
+   ],
+   "images": [
+    "https://content.schweitzer-online.de/static/catalog_manager/live/media_files/representation/A75627920/76796623_xxl_1.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.5040/9781350562752",
+    "doi": "10.5040/9781350562752",
+    "arxiv": "",
+    "venue": "Bloomsbury Academic, 2026",
+    "title": "Queering Partner Dance"
+   },
+   "source_url": "https://doi.org/10.5040/9781350562752",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "title_zh": "酷儿化双人舞",
+   "disciplines": [
+    "dance"
    ]
   },
   {
@@ -27038,6 +27623,55 @@
    ]
   },
   {
+   "id": "zhibin-peng--embodied-mind-in-chan-buddhism",
+   "creator_ids": [
+    "zhibin-peng"
+   ],
+   "title": "The Embodied Mind in Chan Buddhism: A Conceptual Metaphor Analysis of the Platform Sutra and the Sinicization of Buddhist Thought",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "east-asian-thought",
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "A study of the metaphors in the Dunhuang manuscript of the Platform Sutra of the Sixth Patriarch. It identifies 240 conceptual metaphors, mostly of entities, journeys, actions, perception and nature: afflictions are dust, the mind is as wide as the sky, awakening is the mind opening, insight is seeing one's nature.",
+   "description_zh": "一项对敦煌本《六祖坛经》中隐喻的研究。它辨认出 240 个概念隐喻，主要属于实体、旅程、动作、感知与自然几类：烦恼是尘埃，心量广大犹如虚空，开悟是“心开”，证悟是“见性”。",
+   "idea_en": "Huineng's teaching does not proceed as disembodied doctrine: sudden awakening is made thinkable, speakable and practicable through everyday bodily experience of objects, movement, seeing and hearing.",
+   "idea_zh": "慧能的教法不是脱离身体的教义：顿悟之所以能被想、被说、被修，靠的是对物体、运动、看与听的日常身体经验。",
+   "method": "Conceptual Metaphor Theory with the Metaphor Identification Procedure applied to the Chinese text, source domains annotated by two raters, and a comparison with studies of translated Indian Mahayana sutras.",
+   "method_zh": "以概念隐喻理论和隐喻识别程序分析中文原文，由两位标注者标注源域，并与对汉译印度大乘经典的同类研究相比较。",
+   "keywords": [
+    "Chan Buddhism",
+    "Platform Sutra",
+    "Huineng",
+    "conceptual metaphor",
+    "embodied cognition",
+    "sudden awakening",
+    "Dunhuang manuscript"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.3390/rel17121486",
+    "doi": "10.3390/rel17121486",
+    "arxiv": "",
+    "venue": "Religions 17(12), 2026",
+    "title": "The Embodied Mind in Chan Buddhism: A Conceptual Metaphor Analysis of the Platform Sutra and the Sinicization of Buddhist Thought"
+   },
+   "source_url": "https://www.mdpi.com/2077-1444/17/12/1486",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "also": [],
+   "title_zh": "禅宗中的具身心智：《六祖坛经》的概念隐喻分析与佛教思想的中国化",
+   "disciplines": [
+    "philosophy"
+   ]
+  },
+  {
    "id": "iira-rautiainen--embodiment-of-being-in-the-moment",
    "creator_ids": [
     "iira-rautiainen"
@@ -27570,6 +28204,60 @@
    "title_zh": "三重身体框架",
    "disciplines": [
     "hci"
+   ]
+  },
+  {
+   "id": "junko-araki--the-multifaceted-body",
+   "creator_ids": [
+    "junko-araki"
+   ],
+   "title": "The multifaceted body: a dance/movement therapy framework for embodied flexibility",
+   "year": 2026,
+   "field": "practices",
+   "sub": "somatic-therapy",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "whole-soma",
+    "movement"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "care-healing",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "A grounded theory study of how professional dancers live their bodies. It identifies three connected bodily modes, the dancing body, the functional body and the personal body, and finds that distress comes from rigidity or overidentification with one mode, not from having several.",
+   "description_zh": "一项关于职业舞者如何活在自己身体里的扎根理论研究。它辨认出三种相互连接的身体模式：舞蹈的身体、功能的身体与个人的身体，并发现痛苦来自僵在某一种模式里或过度认同它，而不是来自身体有多重面向。",
+   "idea_en": "Wellbeing as embodied flexibility: the capacity to move on purpose between bodily modes as personal, relational and performance demands change.",
+   "idea_zh": "把安适理解为具身的灵活性：随着个人、关系与演出要求的变化，有意识地在不同身体模式之间移动的能力。",
+   "method": "Grounded theory study with professional dancers; the resulting Multifaceted Body Model is offered as a framework for assessment and intervention in dance/movement therapy.",
+   "method_zh": "以职业舞者为对象的扎根理论研究；由此得出的“多面身体模型”被提出作为舞动治疗中评估与干预的框架。",
+   "keywords": [
+    "dance/movement therapy",
+    "embodiment",
+    "professional dancers",
+    "grounded theory",
+    "Multifaceted Body Model",
+    "embodied flexibility"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/17432979.2026.2761336",
+    "doi": "10.1080/17432979.2026.2761336",
+    "arxiv": "",
+    "venue": "Body, Movement and Dance in Psychotherapy, Dec 2026 (online first)",
+    "title": "The multifaceted body: a dance/movement therapy framework for embodied flexibility"
+   },
+   "source_url": "https://doi.org/10.1080/17432979.2026.2761336",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "title_zh": "多面的身体：面向具身灵活性的舞动治疗框架",
+   "disciplines": [
+    "health",
+    "somatics"
    ]
   },
   {
@@ -28898,6 +29586,62 @@
    "disciplines": [
     "art",
     "design"
+   ]
+  },
+  {
+   "id": "minghong-zhang--youblue",
+   "creator_ids": [
+    "minghong-zhang",
+    "mirna-zordan"
+   ],
+   "title": "YOUBLUE",
+   "year": 2026,
+   "field": "affect",
+   "sub": "biosignals",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "breath",
+    "heartbeat",
+    "light-vision"
+   ],
+   "lenses": [
+    "body-data",
+    "attunement",
+    "affective-loop"
+   ],
+   "kind": "prototype",
+   "description": "A zoomorphic robot that shows a person's breathing or heartbeat as expressive light and motion. In a museum, 91 visitors tried either the breathing-driven or the heartbeat-driven version; after a brief interaction they reported more awareness of their bodily signals, more positive and aroused feeling and less anxiety, and they described the breathing version as easier to follow and to influence.",
+   "description_zh": "一台动物造型的机器人，把人的呼吸或心跳变成有表情的光与动作。在一家博物馆里，91 位观众试用了由呼吸驱动或由心跳驱动的版本；短暂互动之后，他们自述对身体信号的觉察更多，情绪更积极、更被唤起，焦虑更少，并觉得呼吸版本更容易跟上，也更容易去影响。",
+   "idea_en": "Body signals are easier to attend to when a creature-like body shows them back to you: the mapping has to be legible and open to your influence, and an approachable form keeps biofeedback from feeling clinical.",
+   "idea_zh": "当一个像生物的身体把你的身体信号演给你看时，它们更容易被注意到：映射要读得懂、能被你影响，而亲切的造型让生物反馈不再像临床检查。",
+   "method": "The visitor's breathing or heartbeat is sensed and mapped to the robot's light and movement; an exploratory in-the-wild study with 91 museum visitors compared the two mappings with pre- and post-interaction self-reports of interoceptive sensibility, valence, arousal and state anxiety, plus qualitative comments.",
+   "method_zh": "感测观众的呼吸或心跳，并映射到机器人的光与动作上；在博物馆现场对 91 位观众做探索性研究，比较两种映射，收集互动前后的自述（内感受敏感性、效价、唤醒度与状态焦虑）以及质性反馈。",
+   "keywords": [
+    "robotic biofeedback",
+    "interoceptive sensibility",
+    "breathing",
+    "heartbeat",
+    "zoomorphic robot",
+    "museum study",
+    "physiological computing"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1080/10447318.2026.2776754",
+    "doi": "10.1080/10447318.2026.2776754",
+    "arxiv": "",
+    "venue": "International Journal of Human–Computer Interaction, Dec 2026 (online first)",
+    "title": "YOUBLUE: Exploring an Embodied Robotic Biofeedback System for Interoceptive Sensibility"
+   },
+   "source_url": "https://doi.org/10.1080/10447318.2026.2776754",
+   "code_url": "",
+   "exhibited": [],
+   "video": {},
+   "images": [],
+   "disciplines": [
+    "design",
+    "hci"
    ]
   },
   {
@@ -74819,6 +75563,26 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12-20",
+   "date": "2026-12-20",
+   "title": "20 December 2026: a robot that shows your breath, learning a virtual body, queer partner dance, a neon heartbeat",
+   "title_zh": "2026 年 12 月 20 日：把呼吸演给你看的机器人、学会一副虚拟身体、酷儿双人舞与霓虹心跳",
+   "summary": "Nine new works. YOUBLUE, a creature-like robot from SUSTech that shows a museum visitor's breathing or heartbeat as light and motion (IJHCI). Three articles from the PRESENCE special issue on ethnographies of embodiment in virtual reality: how VRChat users learn from each other what a virtual body feels like, phantom sensations included; how immersion is prepared through slow bodily attunement; and presence-as-method, a toolkit with affective journaling and embodied description. Also the Multifaceted Body Model from dance/movement therapy, the edited volume Queering Partner Dance (Bloomsbury), a KTH study in which a sleeper shapes the sound of her own sleep, a reading of the embodied metaphors in the Platform Sutra, and Tim Etchells's neon Heartbeat / Breathing on the Onassis Ready building in Athens.",
+   "summary_zh": "九项新作品。YOUBLUE：南方科技大学的一台像小动物的机器人，把博物馆观众的呼吸或心跳变成光与动作（IJHCI）。PRESENCE 关于虚拟现实中具身民族志的专刊里的三篇文章：VRChat 用户如何彼此学会一副虚拟身体的感受（包括幻触）；沉浸如何经由缓慢的身体调适被准备出来；以及“以在场为方法”，一套包含情感日志与具身描述的工具包。此外还有舞动治疗中的“多面身体模型”、文集《Queering Partner Dance》（Bloomsbury）、瑞典皇家理工学院让睡眠者决定自己睡眠声音的研究、对《六祖坛经》中具身隐喻的解读，以及 Tim Etchells 在雅典 Onassis Ready 建筑上的霓虹作品 Heartbeat / Breathing。",
+   "works": [
+    "felix-krell--becoming-a-social-vr-user",
+    "abhishek-choubey--personalised-sleep-sonification",
+    "tim-etchells--heartbeat-breathing",
+    "david-berliner--how-social-vr-users-prepare-immersion",
+    "aleksandra-zheleva--presence-as-method",
+    "val-meneau--queering-partner-dance",
+    "zhibin-peng--embodied-mind-in-chan-buddhism",
+    "junko-araki--the-multifaceted-body",
+    "minghong-zhang--youblue"
+   ],
+   "media": []
+  },
   {
    "id": "2026-12-19",
    "date": "2026-12-19",

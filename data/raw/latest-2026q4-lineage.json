@@ -944,10 +944,10 @@
  "leads": [
   {
    "name": "Malisova, Tsaknaki, Homewood, Stavrakis — Affective Ontological Disruption (AOD): a speculative co-design method for early-stage more-than-human interaction design (CoDesign, Nov 2026)",
-   "why": "Tsaknaki co-authored method paper; abstract and figures not accessible (T&F 403), so the body angle could not be verified. Good candidate for a method entry once read.",
+   "why": "Abstract now read: a speculative co-design method grounded in Object-Oriented Ontology for articulating the wellbeing of non-human entities and technologies; no felt-body angle despite the title.",
    "link": "https://doi.org/10.1080/15710882.2026.2754159",
    "found_via": "vasiliki-tsaknaki",
-   "status": "open"
+   "status": "off_topic"
   },
   {
    "name": "Aryan Saini — Designing Pneumatic Wearables (Monash PhD thesis, 2026)",

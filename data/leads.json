@@ -1336,14 +1336,6 @@
   "batch": "latest-2026-12"
  },
  {
-  "name": "Val Meneau & Sydney Hutchinson (eds.) — Queering Partner Dance (Bloomsbury, 2026)",
-  "why": "Edited volume on queer tango, ballroom and salsa; publication date within 2026 not confirmed.",
-  "link": "https://doi.org/10.5040/9781350562752",
-  "found_via": "latest-2026-12",
-  "status": "open",
-  "batch": "latest-2026-12"
- },
- {
   "name": "Chen, Park, Ren, Balaam, Andrikopoulos — Press-Based Haptic Interaction via Structural Design of Pneumatic Soft Actuators (IROS 2026)",
   "why": "KTH (Balaam) work on press-based social touch; engineering framing, check for a felt-experience companion paper.",
   "link": "https://doi.org/10.1109/iros61738.2026.11776817",
@@ -1464,14 +1456,6 @@
   "batch": "latest-2026-12c"
  },
  {
-  "name": "Park et al. — Whirling Wishes: a paper-and-breath installation for hospital waiting spaces (SIGGRAPH Asia 2026 Posters)",
-  "why": "Breath-driven installation for waiting patients; abstract and media not found yet.",
-  "link": "https://doi.org/10.1145/3829333.3847895",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12c"
- },
- {
   "name": "Leena Yahya Sonbuol — Arts-Based Phenomenological Practice: The Water in Me Protocol (Visual Arts Research, 2026)",
   "why": "Breaching experiments on lived body, place and identity; possible method entry.",
   "link": "https://doi.org/10.5406/21518009.52.2.05",
@@ -1568,14 +1552,6 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "Navarro et al. — Bartenieff Fundamentals in Dance, Music Therapy, and Occupational Therapy Education (The Arts in Psychotherapy, Dec 2026)",
-  "why": "Laban/Bartenieff practice in therapy education; abstract not available yet.",
-  "link": "https://doi.org/10.1016/j.aip.2026.102587",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12d"
- },
- {
   "name": "Imani & Edalati — Dance as an Embodied Form of Resistance in Iran (Journal of Resistance Studies 12(2), 2026)",
   "why": "Nine dance videos as everyday resistance; sociological more than somatic.",
   "link": "https://doi.org/10.63961/2026.024",
@@ -1640,14 +1616,6 @@
   "batch": "latest-2026-12d"
  },
  {
-  "name": "Zhang, Pei, Lei, Zordan — YOUBLUE: an embodied robotic biofeedback system for interoceptive sensibility (IJHCI, Dec 2026)",
-  "why": "From Mirna Zordan's SUSTech group; DOI verified, but no abstract is indexed yet and the publisher page is bot-walled. Add once the abstract can be read.",
-  "link": "https://doi.org/10.1080/10447318.2026.2776754",
-  "found_via": "mirna-zordan",
-  "status": "open",
-  "batch": "latest-2026-12e"
- },
- {
   "name": "Berman, Shuper Engelhard, Federman — Therapeutic Processes in Dance/Movement Therapy for People with Parkinson's Disease (The Arts in Psychotherapy, Dec 2026)",
   "why": "Dance/movement therapy and a motor condition; abstract not available yet.",
   "link": "https://doi.org/10.1016/j.aip.2026.102588",
@@ -1688,14 +1656,6 @@
   "batch": "latest-2026-12e"
  },
  {
-  "name": "PRESENCE 35 special issue — Immersed into the Metaverse: Ethnographies of Presence and Embodiment in Virtual Reality (eds. Erofeeva & Berliner)",
-  "why": "Completed on 18 Dec 2026; Brocq's article was added. Other articles to check: Berliner on how social VR users prepare immersion, Boellstorff on metaverse ethnography.",
-  "link": "https://doi.org/10.1162/pres.e.481",
-  "found_via": "jose-hopkins-brocq",
-  "status": "open",
-  "batch": "latest-2026-12e"
- },
- {
   "name": "张沐辰《浮点/℃》 — 北京时代美术馆《源生·穿越》 (14 Dec 2026–9 May 2027)",
   "why": "Thermal imaging turns visitors' body heat into moving light; body mostly as input, and no image or video of the work itself was found.",
   "link": "https://news.bjd.com.cn/2026/12/16/12069130.shtml",
@@ -1710,6 +1670,94 @@
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Petra Kuppers — Contact Improvisation: A Crip/Mad Archive Dances Assemblage (Disability Studies Quarterly 46(1), 18 Dec 2026)",
+  "why": "Contact improvisation read through Kuppers's Crip/Mad Archive Dances project; DOI verified, but no abstract is indexed and the journal site is bot-walled. Add once the article can be read.",
+  "link": "https://doi.org/10.18061/dsq.6987",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Who Decides What This Body Is? — NTT InterCommunication Center [ICC], Tokyo (5 Dec 2026–7 Mar 2027)",
+  "why": "Five artists on who defines the body: Ikezoe Shun, Seeing myself in you [Exhibition Cut] (2026); Komiya Lisa Marina, CLEAN LIFE (2025); Hanagata Shin, Ergonomic Embryo (2025–); Hiwa K, You Won't Feel a Thing (2025); Fukuhara Shiho, Irrigation of Life (2026). Work pages have images but no descriptions yet; check each for a felt-body angle.",
+  "link": "https://www.ntticc.or.jp/en/exhibitions/2026/who-decides-what-this-body-is/",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Barraguan-Porras et al. (Guayaba Colectivo) — Rewilding Language(s): EcoSomatic practices and Living Glossary Laboratories (J. Environmental Science and Agricultural Research 4(6), Dec 2026)",
+  "why": "EcoSomatic method from a wetland restoration project with pastoralist families in Colombia: moving through, studying and inhabiting a territory. Good Global South fit, but the journal accepted it within a week; look for a stronger source or the collective's own documentation.",
+  "link": "https://doi.org/10.61440/jesar.2026.v4.226",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Barbara Lüneburg — Expression, Gender, and Charisma (Leuven University Press, due 15 Apr 2027)",
+  "why": "Artistic research on musicians' gesture, posture and bodily presence; introduces Re-enacting Embodiment, a method in which performers study other musicians' bodily practices by re-enacting them. Not published yet.",
+  "link": "https://doi.org/10.11116/9789461668738",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Brunner, Naef, Legrand et al. — User Experience of People with Stroke in Co-designing Real-Time Gait Biofeedback (Applied Psychophysiology and Biofeedback, Dec 2026)",
+  "why": "Ten people after stroke each co-designed their own gait biofeedback (positive feedback, movement-mirroring avatars, visual and auditory cues); rehabilitation framing, little on felt experience.",
+  "link": "https://doi.org/10.1007/s10484-026-09821-6",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Lane & Recacha García — Enacting a utopian future in The Picnic: choreography and costume as co-constitutive practices (Studies in Costume & Performance 11(2), 2026)",
+  "why": "Devising process of the dance work The Picnic (Sadler's Wells, 2024): costume as wearable scenography, collective pleasure and sensuous engagement as ethics. Borderline; closer to scenography than soma design.",
+  "link": "https://doi.org/10.1386/scp_00175_7",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Maiko Minatoya — When Felt beats Actual: An Interoceptive Inference-based Account for Heartbeat Biofeedback (OSF Preprints, Dec 2026)",
+  "why": "Title suggests that a felt heartbeat can work better than the measured one; no abstract indexed and the preprint could not be located through the OSF API.",
+  "link": "https://openalex.org/W7252955252",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Dereziński et al. — SOMA: Synesthetic Observation of Movement and Art (Springer LNNS, 2027)",
+  "why": "A system for artistic creation through emotion, movement and technology from Gdańsk, Toruń and Warsaw; chapter registered, no abstract yet.",
+  "link": "https://doi.org/10.1007/978-3-032-39402-6_24",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Marotta & Moschella — Inhabited by Textiles: A New Materialist Account of Bodies, Garments and Care in Design Education (MDPI Proceedings 152, Dec 2026)",
+  "why": "Short conference paper on sensorial intra-action with everyday garments in fashion design teaching; theoretical, two pedagogical practices only sketched.",
+  "link": "https://doi.org/10.3390/proceedings2026152039",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Weger, Hueck, Massoud, Sparby — Anthroposophical Meditation: A Qualitative Long-Term Study (Journal of Consciousness Studies 33(11), Dec 2026)",
+  "why": "48 meditators over six months, first-person reports in seven domains; contemplative more than somatic.",
+  "link": "https://doi.org/10.53765/20512201.33.11.210",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12f"
+ },
+ {
+  "name": "Rafael Lozano-Hemmer — Look Alive (Georgetown University Art Galleries, 18 Sep 2026–11 Apr 2027)",
+  "why": "Exhibition in which visitors' heart rates, read by camera, drive 3,000 light bulbs; probably Pulse Topology (2021) under an exhibition title. Check which works are shown and whether they are already in the gallery.",
+  "link": "https://thehoya.com/science/gu-art-gallery-installation-turns-visitor-heartbeats-into-interactive-art/",
+  "found_via": "rafael-lozano-hemmer",
+  "status": "open",
+  "batch": "latest-2026-12f"
  },
  {
   "name": "Nina Davies — Image Syncers (2025; Prix Ars Electronica 2026 Interactive Art + Honorary Mention)",
@@ -1966,14 +2014,6 @@
   "found_via": "arxiv",
   "status": "open",
   "batch": "latest-2026q4-hci"
- },
- {
-  "name": "Malisova, Tsaknaki, Homewood, Stavrakis — Affective Ontological Disruption (AOD): a speculative co-design method for early-stage more-than-human interaction design (CoDesign, Nov 2026)",
-  "why": "Tsaknaki co-authored method paper; abstract and figures not accessible (T&F 403), so the body angle could not be verified. Good candidate for a method entry once read.",
-  "link": "https://doi.org/10.1080/15710882.2026.2754159",
-  "found_via": "vasiliki-tsaknaki",
-  "status": "open",
-  "batch": "latest-2026q4-lineage"
  },
  {
   "name": "Aryan Saini — Designing Pneumatic Wearables (Monash PhD thesis, 2026)",

@@ -288,12 +288,44 @@
   "batch": "intimate-care"
  },
  {
+  "name": "Val Meneau & Sydney Hutchinson (eds.) — Queering Partner Dance (Bloomsbury, 2026)",
+  "why": "Published by Bloomsbury Academic on 12 Nov 2026; added in latest-2026-12f as val-meneau--queering-partner-dance.",
+  "link": "https://doi.org/10.5040/9781350562752",
+  "found_via": "latest-2026-12",
+  "status": "duplicate",
+  "batch": "latest-2026-12"
+ },
+ {
   "name": "Amy Diane Morrow — Somatic Revolutions: Gender, Sexuality, and Decolonial Embodiment in Afro-Latin Partner Dance (Studies in Gender and Sexuality, Oct 2026)",
   "why": "Autoethnographic somatic inquiry via Katherine Dunham; published in October, indexed in December. Added in latest-2026-12b.",
   "link": "https://doi.org/10.1080/15240657.2026.2750632",
   "found_via": "latest-2026-12",
   "status": "duplicate",
   "batch": "latest-2026-12"
+ },
+ {
+  "name": "Park et al. — Whirling Wishes: a paper-and-breath installation for hospital waiting spaces (SIGGRAPH Asia 2026 Posters)",
+  "why": "Abstract now read: handwritten messages become breath-driven virtual pinwheels in a hospital waiting area; breath is only an input and visitors hardly noticed the wind feedback.",
+  "link": "https://doi.org/10.1145/3829333.3847895",
+  "found_via": "seed",
+  "status": "off_topic",
+  "batch": "latest-2026-12c"
+ },
+ {
+  "name": "Navarro et al. — Bartenieff Fundamentals in Dance, Music Therapy, and Occupational Therapy Education (The Arts in Psychotherapy, Dec 2026)",
+  "why": "Added in latest-2026-12e as ana-carolina-navarro--bartenieff-fundamentals-education.",
+  "link": "https://doi.org/10.1016/j.aip.2026.102587",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12d"
+ },
+ {
+  "name": "Zhang, Pei, Lei, Zordan — YOUBLUE: an embodied robotic biofeedback system for interoceptive sensibility (IJHCI, Dec 2026)",
+  "why": "Abstract now indexed; added in latest-2026-12f as minghong-zhang--youblue.",
+  "link": "https://doi.org/10.1080/10447318.2026.2776754",
+  "found_via": "mirna-zordan",
+  "status": "duplicate",
+  "batch": "latest-2026-12e"
  },
  {
   "name": "Gemeinboeck, Rochette, Hutchison, Mah, Saunders — Resonating with Machinelike Bodies: the HRX Theatre methodology (arXiv 2612.23233)",
@@ -304,12 +336,28 @@
   "batch": "latest-2026-12e"
  },
  {
+  "name": "PRESENCE 35 special issue — Immersed into the Metaverse: Ethnographies of Presence and Embodiment in Virtual Reality (eds. Erofeeva & Berliner)",
+  "why": "Special issue checked: Krell (acculturated perception in VRChat), Berliner (preparing immersion) and Zheleva & Gabriels (presence-as-method) were added in latest-2026-12f; the other articles are about co-presence, onboarding and VR exposure therapy and were left out.",
+  "link": "https://doi.org/10.1162/pres.e.481",
+  "found_via": "jose-hopkins-brocq",
+  "status": "duplicate",
+  "batch": "latest-2026-12e"
+ },
+ {
   "name": "Mark W. Scala & Nora N. Khan (eds.) — Shimmer: Artists Dream a Posthuman World (MIT Press, Aug 2026)",
   "why": "Published 4 Aug 2026 (DOI 10.7551/mitpress/15922.001.0001) but mainly about posthuman ecology, AI and XR rather than the felt body; MIT Press page blocks image checks.",
   "link": "https://doi.org/10.7551/mitpress/15922.001.0001",
   "found_via": "seed",
   "status": "off_topic",
   "batch": "latest-2026q4-art"
+ },
+ {
+  "name": "Malisova, Tsaknaki, Homewood, Stavrakis — Affective Ontological Disruption (AOD): a speculative co-design method for early-stage more-than-human interaction design (CoDesign, Nov 2026)",
+  "why": "Abstract now read: a speculative co-design method grounded in Object-Oriented Ontology for articulating the wellbeing of non-human entities and technologies; no felt-body angle despite the title.",
+  "link": "https://doi.org/10.1080/15710882.2026.2754159",
+  "found_via": "vasiliki-tsaknaki",
+  "status": "off_topic",
+  "batch": "latest-2026q4-lineage"
  },
  {
   "name": "Seo, Kim, Seok, Choi — Webcam-based real-time visual feedback during Baduanjin practice (JMIR Formative, Sept 2026)",

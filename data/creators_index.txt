@@ -1,5 +1,6 @@
 a-d-craig | A. D. (Bud) Craig | 1 works
 aaron-pengyu-zhu | Aaron Pengyu Zhu | 1 works
+abhishek-choubey | Abhishek Choubey | 1 works
 ad-verheul | Ad Verheul | 1 works
 adrien-verhulst | Adrien Verhulst | 1 works
 aimee-mullins | Aimee Mullins | 1 works
@@ -8,6 +9,7 @@ akifumi-takahashi | Akifumi Takahashi | 1 works
 alberica-bazzoni | Alberica Bazzoni | 1 works
 albrecht-schmidt | Albrecht Schmidt | 3 works
 alejandra-gomez-ortega | Alejandra Gómez Ortega | 2 works
+aleksandra-zheleva | Aleksandra Zheleva | 1 works
 alessandra-florentina-randazzo | Alessandra Florentina Randazzo | 1 works
 alex-ahmed | Alex A. Ahmed | 1 works
 alexander-refsum-jensenius | Alexander Refsum Jensenius | 1 works
@@ -129,6 +131,7 @@ danielle-lottridge | Danielle Lottridge | 1 works
 danielle-wilde | Danielle Wilde | 3 works
 danlin-huang | Danlin Huang | 5 works
 daria-halprin | Daria Halprin | 1 works
+david-berliner | David Berliner | 1 works
 david-calvey | David Calvey | 1 works
 david-chalmers | David Chalmers | 1 works
 david-eagleman | David Eagleman | 1 works
@@ -185,6 +188,7 @@ fan-zhang | Fan Zhang | 1 works
 fannie-liu | Fannie Liu | 2 works
 federica-buongiorno | Federica Buongiorno | 1 works
 federico-espositi | Federico Espositi | 1 works
+felix-krell | Felix Krell | 1 works
 florentina-holzinger | Florentina Holzinger | 1 works
 florian-mueller | Florian 'Floyd' Mueller | 66 works
 franca-garzotto | Franca Garzotto | 1 works
@@ -316,6 +320,7 @@ julian-huxley | Julian Huxley | 1 works
 jun-nishida | Jun Nishida | 8 works
 jun-rekimoto | Jun Rekimoto | 2 works
 junichi-nabeshima | Junichi Nabeshima | 1 works
+junko-araki | Junko Araki | 1 works
 ka-kei-lee | Ka Kei Lee | 1 works
 kai-kunze | Kai Kunze | 5 works
 karen-anne-cochrane | Karen Anne Cochrane | 2 works
@@ -329,6 +334,7 @@ kathryn-linn-geurts | Kathryn Linn Geurts | 1 works
 kathryn-ringland | Kathryn E. Ringland | 1 works
 kathy-nie | Kathy Nie | 1 works
 katja-kolcio | Katja Kolcio | 1 works
+katleen-gabriels | Katleen Gabriels | 1 works
 katta-spiel | Katta Spiel | 6 works
 kazuo-ohno | Kazuo Ohno | 1 works
 kazuo-shiraga | Kazuo Shiraga | 1 works
@@ -451,11 +457,12 @@ mikko-salminen | Mikko Salminen | 1 works
 miles-greenberg | Miles Greenberg | 1 works
 milica-zec | Milica Zec | 1 works
 min-tanaka | Min Tanaka | 1 works
+minghong-zhang | Minghong Zhang | 1 works
 minsol-michelle-kim | Minsol Michelle Kim | 1 works
 miquel-alfaras | Miquel Alfaras | 3 works
 miriam-kyselo | Miriam Kyselo | 1 works
 mirjana-prpa | Mirjana Prpa | 3 works
-mirna-zordan | Mirna Zordan | 2 works
+mirna-zordan | Mirna Zordan | 3 works
 mithil-guruvugari | Mithil Guruvugari | 1 works
 mohammad-mahdi-dehshibi | Mohammad Mahdi Dehshibi | 1 works
 monica-tentori | Monica Tentori | 1 works
@@ -582,6 +589,7 @@ saliha-akbas | Saliha Akbas | 2 works
 samira-mattissen | Samira Mattissen | 1 works
 samory-houzangbe | Samory Houzangbe | 1 works
 samuel-bianchini | Samuel Bianchini | 1 works
+sandra-pauletto | Sandra Pauletto | 1 works
 sang-won-leigh | Sang-won Leigh | 3 works
 sanne-beijer | Sanne Beijer | 1 works
 sara-eriksson | Sara Eriksson | 4 works
@@ -633,6 +641,7 @@ suranga-nanayakkara | Suranga Nanayakkara | 1 works
 susan-kozel | Susan Kozel | 4 works
 susumu-tachi | Susumu Tachi | 1 works
 suzanne-dikker | Suzanne Dikker | 3 works
+sydney-hutchinson | Sydney Hutchinson | 1 works
 sylvia-janicki | Sylvia Janicki | 1 works
 synchron | Synchron | 1 works
 tabitha-peck | Tabitha C. Peck | 1 works
@@ -657,6 +666,7 @@ thomas-oxley | Thomas J. Oxley | 1 works
 thomas-thwaites | Thomas Thwaites | 1 works
 thorhildur-asgeirsdottir | Thórhildur Ásgeirsdóttir | 1 works
 tian-zhao | Tian Zhao | 1 works
+tim-etchells | Tim Etchells | 1 works
 tina-stromsted | Tina Stromsted | 1 works
 tom-calvert | Tom Calvert | 1 works
 tomas-oramus | Tomáš Oramus | 1 works
@@ -666,6 +676,7 @@ tony-shu | Tony Shu | 1 works
 tristan-braud | Tristan Braud | 1 works
 tu-weiming | Tu Weiming | 1 works
 umer-farooq | Umer Farooq | 2 works
+val-meneau | Val Meneau | 1 works
 valdemar-danry | Valdemar Danry | 1 works
 valeria-petkova | Valeria I. Petkova | 2 works
 valeria-regis | Valeria Regis | 1 works
@@ -730,6 +741,7 @@ yuting-xue | Yuting Xue | 1 works
 yves-candau | Yves Candau | 2 works
 zeami-motokiyo | Zeami Motokiyo | 1 works
 zhao-zhao | Zhao Zhao | 1 works
+zhibin-peng | Zhibin Peng | 1 works
 zhilong-yan | Zhilong Yan | 1 works
 zhuangzi | Zhuangzi | 2 works
 zhuying-li | Zhuying Li | 12 works

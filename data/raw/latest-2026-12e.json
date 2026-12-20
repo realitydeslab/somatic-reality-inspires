@@ -884,10 +884,10 @@
  "leads": [
   {
    "name": "Zhang, Pei, Lei, Zordan — YOUBLUE: an embodied robotic biofeedback system for interoceptive sensibility (IJHCI, Dec 2026)",
-   "why": "From Mirna Zordan's SUSTech group; DOI verified, but no abstract is indexed yet and the publisher page is bot-walled. Add once the abstract can be read.",
+   "why": "Abstract now indexed; added in latest-2026-12f as minghong-zhang--youblue.",
    "link": "https://doi.org/10.1080/10447318.2026.2776754",
    "found_via": "mirna-zordan",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "Berman, Shuper Engelhard, Federman — Therapeutic Processes in Dance/Movement Therapy for People with Parkinson's Disease (The Arts in Psychotherapy, Dec 2026)",
@@ -933,10 +933,10 @@
   },
   {
    "name": "PRESENCE 35 special issue — Immersed into the Metaverse: Ethnographies of Presence and Embodiment in Virtual Reality (eds. Erofeeva & Berliner)",
-   "why": "Completed on 18 Dec 2026; Brocq's article was added. Other articles to check: Berliner on how social VR users prepare immersion, Boellstorff on metaverse ethnography.",
+   "why": "Special issue checked: Krell (acculturated perception in VRChat), Berliner (preparing immersion) and Zheleva & Gabriels (presence-as-method) were added in latest-2026-12f; the other articles are about co-presence, onboarding and VR exposure therapy and were left out.",
    "link": "https://doi.org/10.1162/pres.e.481",
    "found_via": "jose-hopkins-brocq",
-   "status": "open"
+   "status": "duplicate"
   },
   {
    "name": "张沐辰《浮点/℃》 — 北京时代美术馆《源生·穿越》 (14 Dec 2026–9 May 2027)",
