@@ -53,6 +53,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate_orgs.py --all` | Check the Resources & Links records |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt` |
 | `python3 tools/seo_build.py` | Write the static catalogue and JSON-LD into `index.html`, `sitemap.xml` and `llms-full.txt` from `data/entries.json` (run by `build_data.py`; run it alone after editing `index.html` by hand) |
+| `python3 tools/indexnow.py` | Optional, after a publish is live: send the live sitemap's URLs to IndexNow (Bing, Yandex, Seznam, Naver) |
 | `python3 tools/make_share_image.py` | Redraw the share image `assets/og-image.png` and the icons |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
