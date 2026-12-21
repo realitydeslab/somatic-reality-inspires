@@ -4,12 +4,35 @@
 
 750 creators, 899 works (Foundations: Soma & Somaesthetics (81), Somatic Practices (70), Soma Design Methods (90), Somaesthetic Interaction Design (28), Augmented & Transhuman Soma (211), Affective Loops & Biodata (81), Movement, Dance & Somatic Art (114), Intimate, Feminist & Queer Soma (59), Health, Care & Wellbeing (42), Social & Collective Soma (42), Soma with Machines, AI & XR (81)), 751 with papers, 294 people, institutions & websites, updated 2026-12-20. Bilingual (English / Simplified Chinese).
 
+Built by Reality Design Lab (https://reality.design). How to cite: Reality Design Lab. Somatic Reality Inspire: a bilingual gallery of soma design. https://somatic.reality.design/ (updated 2026-12-20).
+
 ## Full catalog
 
 - [English catalog](https://somatic.reality.design/catalog.md): every field and sub-category with all works, then all creators
 - [Chinese catalog](https://somatic.reality.design/catalog.zh.md): 中文版完整目录
-- [Raw data (JSON)](https://somatic.reality.design/data/entries.json)
+- [llms-full.txt](https://somatic.reality.design/llms-full.txt): the English catalog as one plain-text file
+- [Raw data (JSON)](https://somatic.reality.design/data/entries.json): every work, creator and resource with all fields in both languages
+
+## Fields
+
+- [Foundations: Soma & Somaesthetics](https://somatic.reality.design/#field-foundations): The ideas under soma design: the body-mind as one living whole, felt from within, and the philosophy of cultivating it. (81 works)
+- [Somatic Practices](https://somatic.reality.design/#field-practices): The practices soma designers train in and borrow from: movement education, meditation, breath, martial and dance traditions that treat body and mind as one. (70 works)
+- [Soma Design Methods](https://somatic.reality.design/#field-methods): How to design from the body: first-person inquiry, estrangement, somatic training of the designer, bodystorming, material exploration, articulating felt experience. (90 works)
+- [Somaesthetic Interaction Design](https://somatic.reality.design/#field-somaesthetic): Interactive systems that help us feel our own body-mind more richly: soma mats, breathing lights, heat, shape-change, sound and garments. (28 works)
+- [Augmented & Transhuman Soma](https://somatic.reality.design/#field-augmented): Technology that extends the felt body: extra limbs, new senses, muscles moved by computers, brain–computer interfaces, cyborg art, and the transhuman and posthuman ideas behind them, read from the soma rather than from the machine. (211 works)
+- [Affective Loops & Biodata](https://somatic.reality.design/#field-affect): Emotion as a bodily, felt process: affective loops, biosignals as design material, interoception, and the ambiguity of body data. (81 works)
+- [Movement, Dance & Somatic Art](https://somatic.reality.design/#field-movement): The moving body in dance, performance, sport, play and art, and the computing built around it. (114 works)
+- [Intimate, Feminist & Queer Soma](https://somatic.reality.design/#field-intimate): Designing for bodies that design has ignored or made taboo: menstruation, pleasure, fertility, menopause, queer and trans bodies. (59 works)
+- [Health, Care & Wellbeing](https://somatic.reality.design/#field-care): Somatic approaches to pain, rehabilitation, stress and mental health, where feeling better starts from feeling more. (42 works)
+- [Social & Collective Soma](https://somatic.reality.design/#field-social): Intercorporeality: feeling each other's bodies through mediated touch, shared breath and heartbeat, and collective movement. (42 works)
+- [Soma with Machines, AI & XR](https://somatic.reality.design/#field-machines-xr): Soma design meets drones, robots, machine learning, virtual bodies and more-than-human others. (81 works)
 
 ## Website
 
-- [https://somatic.reality.design](https://somatic.reality.design): images and videos, paper links, filters by field, body sense, lens and type, starring and SKILL.md export
+- [https://somatic.reality.design](https://somatic.reality.design/): images and videos, paper links, filters by field, body sense, lens and type, starring and SKILL.md export. The page's HTML also carries a static list of every work (anchors #field-<id>, #w-<id>; #w=<id> opens a work in the app)
+
+## Optional
+
+- [Reality Design Lab](https://reality.design): the lab that builds this gallery
+- [Machinic Reality Inspire](https://machinic.reality.design): sibling gallery
+- [More than Human Inspire](https://more-than-human.reality.design): sibling gallery

@@ -29,6 +29,10 @@ You don't have a body, you are one. A bilingual (English / 中文) gallery of **
 - [`llms.txt`](llms.txt): index
 - [`catalog.md`](catalog.md) / [`catalog.zh.md`](catalog.zh.md): full catalog in English / Chinese
 - [`data/entries.json`](data/entries.json): raw data
+- [`llms-full.txt`](llms-full.txt): the English catalog as one plain-text file
+- The served `index.html` carries a static list of every work (about passage, how to cite, fields, sub-categories, works) and JSON-LD, so crawlers that do not run JavaScript see the whole catalogue; the app removes the static list when it starts. `robots.txt` welcomes search and AI crawlers; `sitemap.xml` lists the page.
+
+How to cite: Reality Design Lab. *Somatic Reality Inspire: a bilingual gallery of soma design*. https://somatic.reality.design/
 
 ## Maintain it with AI
 
@@ -48,6 +52,8 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 | `python3 tools/validate.py data/raw/<file>.json` (or `--all`) | Check a batch: bilingual fields, taxonomy ids (field, sub, modalities, lenses), duplicates |
 | `python3 tools/validate_orgs.py --all` | Check the Resources & Links records |
 | `python3 tools/build_data.py [--recheck]` | Merge batches, verify every link, write `data/entries.*`, catalogs and `llms.txt` |
+| `python3 tools/seo_build.py` | Write the static catalogue and JSON-LD into `index.html`, `sitemap.xml` and `llms-full.txt` from `data/entries.json` (run by `build_data.py`; run it alone after editing `index.html` by hand) |
+| `python3 tools/make_share_image.py` | Redraw the share image `assets/og-image.png` and the icons |
 | `python3 tools/audit_titles.py` | List same-title works across batches (possible duplicates) |
 | `tools/publish.sh "<message>"` | Validate all, rebuild, refuse on errors or unexpected removals, commit and push |
 

@@ -77,6 +77,13 @@
   /* ---------- state <-> URL hash ---------- */
   const set = (p, k) => new Set((p.get(k) || "").split(",").filter(Boolean));
   function readHash() {
+    // anchors of the static catalogue (#field-<id>, #sub-<field>-<sub>, #w-<id>) also deep-link into the app
+    const a = location.hash.match(/^#(field|sub|w)-(.+)$/);
+    if (a && a[1] === "w") history.replaceState(null, "", "#w=" + a[2]);
+    else if (a) {
+      const f = [...FIELDS].sort((x, y) => y.id.length - x.id.length).find((x) => a[2] === x.id || a[2].startsWith(x.id + "-"));
+      if (f) history.replaceState(null, "", "#view=" + f.id + (a[1] === "sub" && a[2] !== f.id ? "&sub=" + a[2].slice(f.id.length + 1) : ""));
+    }
     const p = new URLSearchParams(location.hash.slice(1));
     state.view = VIEWS.includes(p.get("view")) ? p.get("view") : "atlas";
     Object.assign(state, { q: p.get("q") || "", apps: set(p, "a"), discs: set(p, "d"), cols: set(p, "col"), fields: set(p, "f"), orgs: set(p, "o"), kinds: set(p, "k"), era: p.get("era") || "",
@@ -630,6 +637,7 @@
   });
 
   /* ---------- init ---------- */
+  document.getElementById("prerender")?.remove();  // static catalogue for crawlers and no-JS readers (tools/seo_build.py)
   applyStatic();
   const start = readHash();
   render();
