@@ -17,6 +17,7 @@ alexander-toet | Alexander Toet | 1 works
 alexandra-teixeira-riggs | Alexandra Teixeira Riggs | 1 works
 alexis-block | Alexis E. Block | 1 works
 alice-haynes | Alice Haynes | 2 works
+alice-vittoria | Alice Vittoria | 1 works
 allucquere-rosanne-stone | Allucquére Rosanne Stone | 1 works
 alva-noe | Alva Noë | 2 works
 alvaro-cassinelli | Alvaro Cassinelli | 1 works
@@ -146,6 +147,7 @@ dianya-mia-hua | Dianya Mia Hua | 1 works
 die-gute-fabrik | Die Gute Fabrik | 1 works
 diego-marin-bucio | Diego Marin-Bucio | 1 works
 dirk-loyens | Dirk Loyens | 1 works
+dmitry-testov | Dmitry Testov | 1 works
 doga-cavdir | Doga Cavdir | 1 works
 dogen | Dōgen Zenji | 2 works
 domenico-prattichizzo | Domenico Prattichizzo | 1 works
@@ -163,11 +165,13 @@ eberhard-graether | Eberhard Graether | 1 works
 edmund-husserl | Edmund Husserl | 1 works
 eduardo-kac | Eduardo Kac | 1 works
 edward-chang | Edward F. Chang | 1 works
+einat-shuper-engelhard | Einat Shuper Engelhard | 1 works
 ekat-osipova | Ekat Osipova | 1 works
 ekaterina-stepanova | Ekaterina R. Stepanova | 3 works
 eleanor-rosch | Eleanor Rosch | 1 works
 elena-marquez-segura | Elena Márquez Segura | 9 works
 eleni-economidou | Eleni Economidou | 1 works
+elizabeth-jane-walling | Elizabeth Jane Walling | 1 works
 elke-reinhuber | Elke Reinhuber | 1 works
 ellen-pearlman | Ellen Pearlman | 1 works
 elsa-gindler | Elsa Gindler | 1 works
@@ -272,6 +276,7 @@ janet-adler | Janet Adler | 1 works
 janghee-cho | Janghee Cho | 2 works
 jarmo-laaksolahti | Jarmo Laaksolahti | 1 works
 jas-brooks | Jas Brooks | 7 works
+jasmine-jamillah-mahmoud | Jasmine Jamillah Mahmoud | 1 works
 jasmine-lu | Jasmine Lu | 1 works
 jay-vidyarthi | Jay Vidyarthi | 1 works
 jean-costa | Jean Costa | 1 works
@@ -293,6 +298,7 @@ joe-marshall | Joe Marshall | 6 works
 johannes-kogel | Johannes Kögel | 1 works
 john-desnoyers-stewart | John Desnoyers-Stewart | 3 works
 john-dewey | John Dewey | 1 works
+john-elfers | John Elfers | 1 works
 john-mccarthy-hci | John McCarthy | 1 works
 john-veillette | John P. Veillette | 1 works
 jon-kabat-zinn | Jon Kabat-Zinn | 3 works
@@ -379,6 +385,7 @@ lone-koefoed-hansen | Lone Koefoed Hansen | 1 works
 lonnie-chien | Lonnie Chien | 1 works
 louise-grebel | Louise Grebel | 1 works
 louise-petersen-matjeka | Louise Petersen Matjeka | 1 works
+lucy-dowdall | Lucy Dowdall | 1 works
 lucy-mcrae | Lucy McRae | 2 works
 lulu-sweigard | Lulu Sweigard | 1 works
 lygia-clark | Lygia Clark | 5 works
@@ -402,7 +409,7 @@ margherita-pevere | Margherita Pevere | 1 works
 maria-concepcion-valdez-gastelum | María Concepción Valdez Gastelum | 1 works
 maria-del-carmen-lopez-saenz | María del Carmen López Sáenz | 1 works
 maria-fernanda-montoya | Maria F. Montoya | 8 works
-maria-molina-sanchez | Maria Molina-Sanchez | 1 works
+maria-molina-sanchez | Maria Molina-Sanchez | 2 works
 mariam-hassib | Mariam Hassib | 1 works
 marian-chace | Marian Chace | 1 works
 marianela-ciolfi-felice | Marianela Ciolfi Felice | 10 works
@@ -593,6 +600,7 @@ sandra-pauletto | Sandra Pauletto | 1 works
 sang-won-leigh | Sang-won Leigh | 3 works
 sanne-beijer | Sanne Beijer | 1 works
 sara-eriksson | Sara Eriksson | 4 works
+sarah-bloem | Sarah Bloem | 1 works
 sarah-fdili-alaoui | Sarah Fdili Alaoui | 13 works
 sarah-fox | Sarah Fox | 1 works
 sarah-garfinkel | Sarah Garfinkel | 1 works
@@ -649,7 +657,7 @@ taiga-suzuki | Taiga Suzuki | 1 works
 taisuke-murakami | Taisuke Murakami | 1 works
 takanori-shibata | Takanori Shibata | 1 works
 tamar-dublin | Tamar Dublin | 1 works
-tamar-makin | Tamar Makin | 4 works
+tamar-makin | Tamar Makin | 5 works
 tao-ye | Tao Ye | 1 works
 tarek-atoui | Tarek Atoui | 1 works
 taro-maeda | Taro Maeda | 1 works
@@ -675,6 +683,7 @@ toni-robertson | Toni Robertson | 5 works
 tony-shu | Tony Shu | 1 works
 tristan-braud | Tristan Braud | 1 works
 tu-weiming | Tu Weiming | 1 works
+ula-sickle | Ula Sickle | 1 works
 umer-farooq | Umer Farooq | 2 works
 val-meneau | Val Meneau | 1 works
 valdemar-danry | Valdemar Danry | 1 works
@@ -722,6 +731,7 @@ yi-je-ma | Yi Je-ma | 1 works
 yingtong-lu | Yingtong Lu | 1 works
 yiran-zhao | Yiran Zhao | 1 works
 yixun-li | Yixun Li | 2 works
+yiyun-li | Yiyun Li | 1 works
 yoav-luft | Yoav Luft | 5 works
 yohta-kitagawa | Yohta Kitagawa | 1 works
 yoichi-ochiai | Yoichi Ochiai | 1 works

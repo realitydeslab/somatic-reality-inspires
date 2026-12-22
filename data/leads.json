@@ -1448,14 +1448,6 @@
   "batch": "latest-2026-12c"
  },
  {
-  "name": "Alice Vittoria — 'Open Your Body': The Walking–Foraging Continuum in Bayaka Sensory Ecology (Ethnoscripts, Dec 2026)",
-  "why": "Walking as sensory pedagogy and an 'open' body among Bayaka foragers; anthropology, possible more-than-human / practices entry.",
-  "link": "https://doi.org/10.15460/jngsvw77",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026-12c"
- },
- {
   "name": "Leena Yahya Sonbuol — Arts-Based Phenomenological Practice: The Water in Me Protocol (Visual Arts Research, 2026)",
   "why": "Breaching experiments on lived body, place and identity; possible method entry.",
   "link": "https://doi.org/10.5406/21518009.52.2.05",
@@ -1760,6 +1752,38 @@
   "batch": "latest-2026-12f"
  },
  {
+  "name": "Ksenija Komazec — Movements in the Mundane: Exploring Bodily Movement through Participatory Design and Defamiliarisation (Mälardalen University thesis, dated 2027)",
+  "why": "Concept of mundane movement and two methods for noticing it; strong estrangement / methods fit. The DiVA page could not be opened from here; add once the record can be read.",
+  "link": "http://urn.kb.se/resolve?urn=urn:nbn:se:mdh:diva-79647",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Wang — Vital force in Chinese and Western aesthetics: comparing Qi in Wenxin Diaolong and Bergson’s Élan vital (Humanities and Social Sciences Communications, Dec 2026)",
+  "why": "Qi as aesthetic vitality; DOI verified, abstract not readable yet, check for a bodily angle.",
+  "link": "https://doi.org/10.1057/s41599-026-10133-7",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "He, Tu, Li, Zhang — Soundscape of urban communities through soundwalk and synaesthetic experience (The Design Journal, Dec 2026)",
+  "why": "Embodied, design-oriented soundwalk method; no abstract yet.",
+  "link": "https://doi.org/10.1080/14606925.2026.2777872",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
+  "name": "Shao, Hou, Liu — Triadic mediation in embodied mapping for sonic art education (Organised Sound, Dec 2026)",
+  "why": "Body–interface–sound in classrooms, Soundbeam and a museum; the body is mostly an input, borderline.",
+  "link": "https://doi.org/10.1017/s1355771826101757",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12g"
+ },
+ {
   "name": "Nina Davies — Image Syncers (2025; Prix Ars Electronica 2026 Interactive Art + Honorary Mention)",
   "why": "Dancers reproduce AI-generated movement by hand; first shown 2025 (Future Gallery, Western Front 2026), so outside the date window. Strong dance-tech candidate.",
   "link": "https://archive.aec.at/prix/319490/",
@@ -1811,14 +1835,6 @@
   "name": "Daito Manabe x ELEVENPLAY — +1+1+1+ (MUTEK.JP 2026)",
   "why": "Dance installation on body and technology boundaries; date and media not checked.",
   "link": "https://tokyo.mutek.org/en/artists/daito-manabe-x-elevenplay",
-  "found_via": "seed",
-  "status": "open",
-  "batch": "latest-2026q4-art"
- },
- {
-  "name": "Sarah Bloem — Between the Sensory and the Social: A Critical Phenomenology of Autistic Embodiment (Linköping University, Sept 2026)",
-  "why": "Doctoral thesis in critical phenomenology of autistic embodiment (Linköping, Zeiler milieu); DOI 10.3384/9789181186307 verified, abstract not retrieved (DiVA bot wall).",
-  "link": "https://doi.org/10.3384/9789181186307",
   "found_via": "seed",
   "status": "open",
   "batch": "latest-2026q4-art"

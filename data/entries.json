@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-22",
  "taxonomy": {
   "fields": [
    {
@@ -4093,7 +4093,7 @@
     "health"
    ],
    "discovered_via": "dani-clode",
-   "work_count": 4
+   "work_count": 5
   },
   {
    "id": "junichi-nabeshima",
@@ -10462,6 +10462,218 @@
    "work_count": 1
   },
   {
+   "id": "lucy-dowdall",
+   "links": {},
+   "connected_to": [
+    "dani-clode",
+    "maria-molina-sanchez",
+    "tamar-makin"
+   ],
+   "name": "Lucy Dowdall",
+   "kind": "person",
+   "role": "Researcher, Mind and Brain Institute, University of Cambridge",
+   "role_zh": "剑桥大学心智与脑研究所研究者",
+   "based": "Cambridge, UK",
+   "based_zh": "剑桥，英国",
+   "bio": "Neuroscientist in Tamar Makin's group who studies how the brain takes in touch from an extra robotic body part.",
+   "bio_zh": "Tamar Makin 团队的神经科学家，研究大脑如何接纳来自一个额外机器人身体部位的触觉。",
+   "why": "Shows that a worn device without touch sensors can still be felt through, because the skin it rests on does the sensing.",
+   "why_zh": "说明一件没有触觉传感器的穿戴装置仍然可以被“透过它去感受”，因为感受的是它所贴着的皮肤。",
+   "disciplines": [
+    "health",
+    "engineering"
+   ],
+   "discovered_via": "tamar-makin",
+   "work_count": 1
+  },
+  {
+   "id": "ula-sickle",
+   "links": {
+    "site": "https://www.ulasickle.com/"
+   },
+   "connected_to": [],
+   "name": "Ula Sickle",
+   "kind": "person",
+   "role": "Choreographer and performer; PhD researcher at KU Leuven and LUCA School of Arts",
+   "role_zh": "编舞家、表演者；鲁汶大学与 LUCA 艺术学院博士研究者",
+   "based": "Brussels, BE",
+   "based_zh": "布鲁塞尔，比利时",
+   "bio": "Canadian-Polish choreographer who works between contemporary dance, visual art and music.",
+   "bio_zh": "加拿大／波兰裔编舞家，工作于当代舞、视觉艺术与音乐之间。",
+   "why": "Treats the musicality and materiality of the body as choreographic matter.",
+   "why_zh": "把身体的音乐性与物质性当作编舞的材料。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "elizabeth-jane-walling",
+   "links": {},
+   "connected_to": [],
+   "name": "Elizabeth Jane Walling",
+   "kind": "person",
+   "role": "Researcher, Norwegian University of Science and Technology (NTNU)",
+   "role_zh": "挪威科技大学研究者",
+   "based": "Norway",
+   "based_zh": "挪威",
+   "bio": "Researcher who works with artists and filmmakers on places of treatment and the experience of being in treatment abroad.",
+   "bio_zh": "与艺术家和电影人合作，研究疗养场所以及在国外接受治疗的经验。",
+   "why": "Uses shared time in a hydrotherapy pool as a way of doing research with the body.",
+   "why_zh": "把在水疗池中共处的时间当作用身体做研究的方式。",
+   "disciplines": [
+    "art",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jasmine-jamillah-mahmoud",
+   "links": {},
+   "connected_to": [],
+   "name": "Jasmine Jamillah Mahmoud",
+   "kind": "person",
+   "role": "Performance scholar, University of Washington",
+   "role_zh": "华盛顿大学表演研究学者",
+   "based": "Seattle, US",
+   "based_zh": "西雅图，美国",
+   "bio": "Performance scholar who combines ethnography, interviews and Black feminist theory.",
+   "bio_zh": "表演研究学者，结合民族志、访谈与黑人女性主义理论。",
+   "why": "Describes how a changed audience posture, lying down, floating or bathing, changes what a performance can do to the senses.",
+   "why_zh": "说明观众姿态的改变（躺下、漂浮、泡在浴缸里）如何改变一场表演对感官的作用。",
+   "disciplines": [
+    "dance",
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yiyun-li",
+   "links": {},
+   "connected_to": [],
+   "name": "Yiyun Li",
+   "kind": "person",
+   "role": "Dance researcher, University of Plymouth",
+   "role_zh": "普利茅斯大学舞蹈研究者",
+   "based": "Plymouth, UK",
+   "based_zh": "普利茅斯，英国",
+   "bio": "Dance researcher who works with site-specific improvisation, screendance and ethnography.",
+   "bio_zh": "舞蹈研究者，从事特定场域即兴、影像舞蹈与民族志。",
+   "why": "Lets an unstable boat teach the dancing body, and treats that learning as ethnographic knowledge.",
+   "why_zh": "让一条不稳的船来教导起舞的身体，并把这种学习当作民族志知识。",
+   "disciplines": [
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "john-elfers",
+   "links": {},
+   "connected_to": [],
+   "name": "John Elfers",
+   "kind": "person",
+   "role": "Researcher, Sofia University",
+   "role_zh": "索菲亚大学（美国加州）研究者",
+   "based": "California, US",
+   "based_zh": "加利福尼亚，美国",
+   "bio": "Transpersonal psychology researcher who works with Patty Hlava on the felt experience of transcendence.",
+   "bio_zh": "超个人心理学研究者，与 Patty Hlava 合作研究超越体验的身体感受。",
+   "why": "Turns interviews about awe, gratitude and compassion into a way to ask about transcendence as something bodily.",
+   "why_zh": "把关于敬畏、感恩与慈悲的访谈，变成一种把“超越”当作身体经验来询问的方法。",
+   "disciplines": [
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "alice-vittoria",
+   "links": {},
+   "connected_to": [],
+   "name": "Alice Vittoria",
+   "kind": "person",
+   "role": "Anthropologist, Vrije Universiteit Brussel",
+   "role_zh": "布鲁塞尔自由大学人类学家",
+   "based": "Brussels, BE",
+   "based_zh": "布鲁塞尔，比利时",
+   "bio": "Anthropologist who does fieldwork with Bayaka foragers in the northern Republic of the Congo.",
+   "bio_zh": "人类学家，在刚果共和国北部与巴亚卡采集者一起做田野工作。",
+   "why": "Describes walking as a sensory training in which the body is learned as something open.",
+   "why_zh": "把行走描述为一种感官训练，人在其中学会让身体“打开”。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "einat-shuper-engelhard",
+   "links": {},
+   "connected_to": [],
+   "name": "Einat Shuper Engelhard",
+   "kind": "person",
+   "role": "Senior lecturer and head of the MA in Dance/Movement Therapy, University of Haifa",
+   "role_zh": "海法大学高级讲师、舞动治疗硕士项目负责人",
+   "based": "Haifa, IL",
+   "based_zh": "海法，以色列",
+   "bio": "Dance/movement therapist and psychotherapist who studies movement in close relationships.",
+   "bio_zh": "舞动治疗师与心理治疗师，研究亲密关系中的动作。",
+   "why": "Reads the bond between parent and child in how they move together.",
+   "why_zh": "从亲子一起动的方式中读出他们之间的联结。",
+   "disciplines": [
+    "somatics",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "dmitry-testov",
+   "links": {},
+   "connected_to": [],
+   "name": "Dmitry Testov",
+   "kind": "person",
+   "role": "Researcher, Institute of Philosophy, Russian Academy of Sciences",
+   "role_zh": "俄罗斯科学院哲学研究所研究者",
+   "based": "Moscow, RU",
+   "based_zh": "莫斯科，俄罗斯",
+   "bio": "Philosopher who writes on Valery Podoroga's analytical anthropology.",
+   "bio_zh": "哲学家，研究 Valery Podoroga 的分析人类学。",
+   "why": "Connects defamiliarisation in literature to the loss of motor intentionality in Merleau-Ponty.",
+   "why_zh": "把文学中的陌生化与梅洛-庞蒂笔下运动意向性的丧失联系起来。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "sarah-bloem",
+   "links": {},
+   "connected_to": [],
+   "name": "Sarah Bloem",
+   "kind": "person",
+   "role": "Researcher in critical phenomenology; PhD, Linköping University",
+   "role_zh": "批判现象学研究者；林雪平大学博士",
+   "based": "Linköping, SE",
+   "based_zh": "林雪平，瑞典",
+   "bio": "Researcher who studies autistic sensory experience with diaries, interviews and phenomenology.",
+   "bio_zh": "以日记、访谈与现象学研究自闭症者感官经验的研究者。",
+   "why": "Puts the sensing, moving autistic body at the centre, including its joy.",
+   "why_zh": "把能感受、会移动的自闭症身体放在中心，也包括它的喜悦。",
+   "disciplines": [
+    "philosophy",
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "shin-hanagata",
    "links": {
     "site": "https://www.shinhanagata.com/en"
@@ -12636,7 +12848,7 @@
     "health"
    ],
    "discovered_via": "tamar-makin",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "mithil-guruvugari",
@@ -19251,6 +19463,62 @@
    ]
   },
   {
+   "id": "elizabeth-jane-walling--bazen-basseng-iv",
+   "creator_ids": [
+    "elizabeth-jane-walling"
+   ],
+   "title": "Bazen/Basseng IV",
+   "year": 2026,
+   "field": "care",
+   "sub": "pain-rehab",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "whole-soma",
+    "heat"
+   ],
+   "lenses": [
+    "first-person",
+    "care-healing",
+    "intercorporeality"
+   ],
+   "kind": "artwork",
+   "description": "Four researchers and artists met daily in the hydrotherapy pool of a rehabilitation institute in Igalo, Montenegro. Their audiovisual exposition combines artistic work with reflection on their own bodies and positions, asking how being in treatment abroad shapes a sense of space and belonging.",
+   "description_zh": "四位研究者与艺术家每天在黑山伊加洛一家康复机构的水疗池里相聚。这份视听展陈把艺术创作与对自身身体和立场的反思结合起来，追问在国外接受治疗如何塑造人对空间与归属的感受。",
+   "idea_en": "A treatment pool is also a social and felt space: entering the water together lets researchers study care from inside it.",
+   "idea_zh": "治疗用的水池也是一个社会的、被感受的空间：一起下水，让研究者从照护的内部去研究照护。",
+   "method": "Artistic research by Elizabeth Jane Walling, Anna Ulrikke Andersen, Therese Næss Diesen and Trond Lossius, based on shared pool sessions in May 2026 and published with audiovisual material on the Research Catalogue.",
+   "method_zh": "Elizabeth Jane Walling、Anna Ulrikke Andersen、Therese Næss Diesen 与 Trond Lossius 的艺术研究，基于 2026 年 5 月共同的水池经历，连同视听材料发表于 Research Catalogue。",
+   "keywords": [
+    "hydrotherapy",
+    "artistic research",
+    "Igalo",
+    "rehabilitation",
+    "water",
+    "belonging"
+   ],
+   "source_url": "https://www.researchcatalogue.net/view/4845113/4845114",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.22501/rc.4845113",
+    "doi": "10.22501/rc.4845113",
+    "arxiv": "",
+    "venue": "Research Catalogue, Dec 2026 (first published in Landing 4)",
+    "title": "Bazen/Basseng IV"
+   },
+   "images": [
+    "https://www.researchcatalogue.net/view/4845113/4845114/thumb"
+   ],
+   "video": {},
+   "title_zh": "水池 IV",
+   "disciplines": [
+    "art",
+    "health"
+   ]
+  },
+  {
    "id": "felix-krell--becoming-a-social-vr-user",
    "creator_ids": [
     "felix-krell"
@@ -19404,6 +19672,58 @@
    "title_zh": "在血肉与机构之间：分娩中具身主体性的拓扑",
    "disciplines": [
     "health"
+   ]
+  },
+  {
+   "id": "sarah-bloem--between-the-sensory-and-the-social",
+   "creator_ids": [
+    "sarah-bloem"
+   ],
+   "title": "Between the Sensory and the Social: A Critical Phenomenology of Autistic Embodiment",
+   "year": 2026,
+   "field": "care",
+   "sub": "neuro-motor",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma",
+    "pain-interoception"
+   ],
+   "lenses": [
+    "first-person",
+    "body-politics"
+   ],
+   "kind": "publication",
+   "description": "A doctoral dissertation on autistic embodiment, based on diaries and interviews with fifteen autistic adults in the Netherlands. It describes sensory overload and barely noticed signals, and also sensory joy and the community that can grow from it.",
+   "description_zh": "一篇关于自闭症具身经验的博士论文，基于荷兰十五位自闭症成年人的日记与访谈。它描述感官的过载与几乎察觉不到的信号，也描述感官的喜悦，以及由此可能生长出的共同体。",
+   "idea_en": "Sensory wellbeing is part of social wellbeing: how a body takes in a room shapes how it can be with others.",
+   "idea_zh": "感官上的安适是社会安适的一部分：身体如何接收一个空间，决定了它能怎样与他人相处。",
+   "method": "Diary-interview study with fifteen autistic adults, analysed in dialogue with critical phenomenology.",
+   "method_zh": "对十五位自闭症成年人的日记—访谈研究，并与批判现象学对话进行分析。",
+   "keywords": [
+    "autism",
+    "critical phenomenology",
+    "sensory experience",
+    "diary-interview",
+    "neurodiversity"
+   ],
+   "source_url": "https://doi.org/10.3384/9789181186307",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.3384/9789181186307",
+    "doi": "10.3384/9789181186307",
+    "arxiv": "",
+    "venue": "Linköping University (doctoral dissertation), 2026",
+    "title": "Between the Sensory and the Social: A Critical Phenomenology of Autistic Embodiment"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "感官与社会之间：自闭症具身的批判现象学",
+   "disciplines": [
+    "health",
+    "philosophy"
    ]
   },
   {
@@ -20163,6 +20483,64 @@
    ]
   },
   {
+   "id": "ula-sickle--clay-bodies",
+   "creator_ids": [
+    "ula-sickle"
+   ],
+   "title": "Clay Bodies",
+   "year": 2026,
+   "field": "movement",
+   "sub": "performance",
+   "also": [],
+   "modalities": [
+    "touch",
+    "voice-sound",
+    "movement"
+   ],
+   "lenses": [
+    "movement-expression",
+    "more-than-human"
+   ],
+   "kind": "performance",
+   "description": "Four performers knead, strike, wear and break raw clay and fired ceramic, and these gestures produce the movement, sound and music of the piece. Loosely based on the myth of Pandora and her earthen jar, it takes place after the rupture, when what was released cannot be taken back.",
+   "description_zh": "四位表演者揉捏、敲击、穿戴并打碎生陶土与烧制的陶器，作品的动作、声音与音乐都由这些手势产生。它取材于潘多拉与陶罐的神话，发生在破裂之后：被释放出来的已无法收回。",
+   "idea_en": "When a material resists, rings and breaks in the hands, gesture and sound become one event: the material shapes the body that shapes it.",
+   "idea_zh": "当一种材料在手中抵抗、鸣响、碎裂时，手势与声音成为同一件事：身体塑造材料，材料也塑造身体。",
+   "method": "Live performance with raw clay, playable and wearable ceramic objects by Maika Garnica, voice, and sound and light design by Ofer Smilansky.",
+   "method_zh": "现场表演，使用生陶土、Maika Garnica 制作的陶瓷物件与人声，声音与灯光设计为 Ofer Smilansky。",
+   "keywords": [
+    "clay",
+    "ceramics",
+    "choreography",
+    "Pandora",
+    "voice",
+    "Maika Garnica"
+   ],
+   "source_url": "https://www.ulasickle.com/performances/clay_bodies/58/",
+   "code_url": "",
+   "exhibited": [
+    "December Dance, Concertgebouw Bruges (premiere, 5 Dec 2026)",
+    "Playground Festival, M Leuven (study, Nov 2026)"
+   ],
+   "images": [
+    "https://www.ulasickle.com/medias/reduced_1/projects/Clay_Bodies_-_Bart_Grietens-41.jpg",
+    "https://www.ulasickle.com/medias/reduced_1/projects/CLAY_BODIES_c_ULA_SICKLE_M_LEUVEN_DSC05995.JPG"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1138544875",
+    "platform": "vimeo",
+    "id": "1138544875",
+    "thumbnail": "https://i.vimeocdn.com/video/2084908848-69c4bf62ccc3abe7369e114efa4368742a9f6ad2a7be56c8214b01046b40fffa-d?f=webp&region=us",
+    "embeddable": true
+   },
+   "paper": {},
+   "title_zh": "陶土之身",
+   "disciplines": [
+    "art",
+    "dance"
+   ]
+  },
+  {
    "id": "lisa-raphals--invention-of-the-body-china-greece",
    "creator_ids": [
     "lisa-raphals"
@@ -20428,6 +20806,60 @@
    "disciplines": [
     "design",
     "hci"
+   ]
+  },
+  {
+   "id": "einat-shuper-engelhard--dance-and-movement-in-parental-therapy",
+   "creator_ids": [
+    "einat-shuper-engelhard"
+   ],
+   "title": "Dance and Movement in Parental Therapy: Embodied Assessment and Intervention",
+   "year": 2026,
+   "field": "practices",
+   "sub": "somatic-therapy",
+   "also": [
+    "care"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "care-healing"
+   ],
+   "kind": "publication",
+   "description": "A book by Einat Shuper Engelhard and Maya Vulcan on working with parents through the body, from infancy to adolescence. It covers body-aware parenting, shared movement between parent and child, neurodivergent family life and a movement-oriented intake guide.",
+   "description_zh": "Einat Shuper Engelhard 与 Maya Vulcan 合著，讨论如何通过身体与父母工作，从婴儿期一直到青春期。内容包括有身体觉察的养育、亲子共同的动作、神经多样性家庭的生活，以及一份以动作为导向的初次访谈指南。",
+   "idea_en": "A relationship can be assessed and changed in shared movement, before anyone puts it into words.",
+   "idea_zh": "在有人把它说成话之前，一段关系就可以在共同的动作中被觉察，也被改变。",
+   "method": "Combines dance/movement therapy with psychoanalytic and developmental theory, using clinical examples and guided movement interventions.",
+   "method_zh": "把舞动治疗与精神分析理论、发展理论结合起来，辅以临床案例与引导式的动作干预。",
+   "keywords": [
+    "dance/movement therapy",
+    "parenting",
+    "dyadic movement",
+    "Maya Vulcan",
+    "embodied assessment"
+   ],
+   "source_url": "https://www.routledge.com/Dance-and-Movement-in-Parental-Therapy-Embodied-Assessment-and-Intervention/Engelhard-Vulcan/p/book/9781041198741",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.4324/9781003713883",
+    "doi": "10.4324/9781003713883",
+    "arxiv": "",
+    "venue": "Routledge, Dec 2026",
+    "title": "Dance and Movement in Parental Therapy"
+   },
+   "images": [
+    "https://images.routledge.com/common/jackets/crclarge/978104119/9781041198741.jpg"
+   ],
+   "video": {},
+   "title_zh": "亲职治疗中的舞蹈与动作：具身评估与干预",
+   "disciplines": [
+    "health",
+    "somatics"
    ]
   },
   {
@@ -20978,6 +21410,64 @@
    ]
   },
   {
+   "id": "lucy-dowdall--sensory-representation-artificial-body-part",
+   "creator_ids": [
+    "lucy-dowdall",
+    "maria-molina-sanchez",
+    "tamar-makin"
+   ],
+   "title": "Developing a sensory representation of an artificial body part",
+   "year": 2026,
+   "field": "augmented",
+   "sub": "extra-limbs",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "extra-body",
+    "touch",
+    "vibration"
+   ],
+   "lenses": [
+    "extended-body",
+    "touching-back"
+   ],
+   "kind": "paper",
+   "description": "People wearing the Third Thumb, a 3D-printed robotic digit with no touch sensors, could tell materials and textures apart through it while blindfolded, almost from the start. Brain scans showed a distinct representation of the extra digit, which became more similar to the biological fingers after seven days of training.",
+   "description_zh": "参与者戴上“第三拇指”（一根 3D 打印、没有任何触觉传感器的机器人手指），蒙着眼睛，几乎一开始就能透过它分辨材料与纹理。脑成像显示这根额外手指有自己独立的表征；训练七天之后，这一表征变得更接近生物手指。",
+   "idea_en": "A body extension can be felt without adding any sensors: contact between device and skin already carries touch, so the place where a wearable meets the body is itself a design material.",
+   "idea_zh": "身体的延伸不必添加传感器也能被感受到：装置与皮肤的接触本身就传递触觉，因此穿戴物与身体相接的地方就是一种设计材料。",
+   "method": "Psychophysics tasks on softness, texture and vibration timing felt through the device, and fMRI with representational similarity analysis before and after seven days of training.",
+   "method_zh": "通过装置进行软硬、纹理与振动时序的心理物理任务，并在七天训练前后做功能磁共振成像与表征相似性分析。",
+   "keywords": [
+    "Third Thumb",
+    "supernumerary digit",
+    "somatosensory cortex",
+    "fMRI",
+    "motor augmentation",
+    "body representation"
+   ],
+   "source_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-026-79436-2",
+    "doi": "10.1038/s41467-026-79436-2",
+    "arxiv": "",
+    "venue": "Nature Communications, Dec 2026",
+    "title": "Developing a sensory representation of an artificial body part"
+   },
+   "images": [
+    "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-79436-2/MediaObjects/41467_2026_79436_Fig1_HTML.png"
+   ],
+   "video": {},
+   "title_zh": "为人造身体部位形成感觉表征",
+   "disciplines": [
+    "engineering",
+    "health"
+   ]
+  },
+  {
    "id": "julia-sebastien--drifting-embodiment",
    "creator_ids": [
     "julia-sebastien",
@@ -21521,6 +22011,60 @@
    "disciplines": [
     "engineering",
     "hci"
+   ]
+  },
+  {
+   "id": "jasmine-jamillah-mahmoud--enveloped-performances",
+   "creator_ids": [
+    "jasmine-jamillah-mahmoud"
+   ],
+   "title": "Enveloped Performances: On Critical Adjacency and the (Post)Pandemic Aesthetics of Being Held",
+   "year": 2026,
+   "field": "movement",
+   "sub": "performance",
+   "also": [
+    "social"
+   ],
+   "modalities": [
+    "posture-balance",
+    "touch",
+    "whole-soma"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "body-politics"
+   ],
+   "kind": "paper",
+   "description": "An essay on performances that surround their audience: dancers moving above spectators who lie on their backs in The Other Shore by zoe | juniper, and Ray Young's Bodies, set in a swimming pool, and Thirst Trap, for one's own bathtub. It asks what these enveloped works did in and on the body after the isolation of the pandemic.",
+   "description_zh": "一篇关于“包裹观众”的表演的文章：在 zoe | juniper 的 The Other Shore 中，舞者在仰卧的观众上方起舞；Ray Young 的 Bodies 发生在游泳池里，Thirst Trap 则在观众自家的浴缸中进行。文章追问，在疫情的隔离之后，这些作品在身体之中、身体之上做了什么。",
+   "idea_en": "Posture is a design decision: lying down, floating or being cocooned shifts how close others feel and what the senses are ready to take in.",
+   "idea_zh": "姿态是一种设计决定：躺下、漂浮或被包裹，会改变他人给人的远近之感，也改变感官准备好接收什么。",
+   "method": "Performance ethnography, documentation, interviews with the artists and analysis of reviews; proposes the concepts mythic sensing, critical adjacency and COVID aesthetics.",
+   "method_zh": "表演民族志、作品文献、对艺术家的访谈与评论分析；提出“神话式感知”“批判性邻近”与“新冠美学”等概念。",
+   "keywords": [
+    "immersive performance",
+    "zoe | juniper",
+    "Ray Young",
+    "audience posture",
+    "being held",
+    "critical adjacency"
+   ],
+   "source_url": "https://performancematters-thejournal.com/index.php/pm/article/view/622",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://performancematters-thejournal.com/index.php/pm/article/view/622",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Performance Matters, Dec 2026",
+    "title": "Enveloped Performances: On Critical Adjacency and the (Post)Pandemic Aesthetics of Being Held"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "被包裹的表演：论批判性的邻近与（后）疫情时代“被托住”的美学",
+   "disciplines": [
+    "dance",
+    "philosophy"
    ]
   },
   {
@@ -27623,6 +28167,58 @@
    ]
   },
   {
+   "id": "dmitry-testov--the-defamiliarized-body",
+   "creator_ids": [
+    "dmitry-testov"
+   ],
+   "title": "The Defamiliarized Body. Valery Podoroga’s Embodied Reading and the Schneider Case",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "phenomenology",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "estrangement",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "An essay on the Russian philosopher Valery Podoroga, who read texts with the body. It finds two modes in his method, bodily mimesis and its suspension through defamiliarisation, and uses Merleau-Ponty's case of Schneider, whose motor intentionality was impaired, to explain the step from one to the other.",
+   "description_zh": "一篇关于俄罗斯哲学家 Valery Podoroga 的文章，他用身体来阅读文本。作者在他的方法中辨认出两种模式：身体性的模仿，以及通过陌生化使这种模仿悬置；并借梅洛-庞蒂讨论过的运动意向性受损的施奈德病例，解释从前者到后者的转变。",
+   "idea_en": "Going along with a movement and being estranged from it are two sides of one bodily method, which speaks directly to estrangement in soma design.",
+   "idea_zh": "顺随一个动作与对它感到陌生，是同一种身体方法的两面；这与身体设计中的“陌生化”直接相通。",
+   "method": "Conceptual analysis of Podoroga's texts from an enactivist perspective and through Merleau-Ponty's phenomenology.",
+   "method_zh": "从生成认知的视角并借助梅洛-庞蒂的现象学，对 Podoroga 的文本做概念分析。",
+   "keywords": [
+    "Valery Podoroga",
+    "defamiliarisation",
+    "Merleau-Ponty",
+    "Schneider case",
+    "mimesis",
+    "enactivism"
+   ],
+   "source_url": "https://doi.org/10.25136/2409-8728.2026.12.83963",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.25136/2409-8728.2026.12.83963",
+    "doi": "10.25136/2409-8728.2026.12.83963",
+    "arxiv": "",
+    "venue": "Философская мысль (Philosophical Thought), Dec 2026",
+    "title": "The Defamiliarized Body. Valery Podoroga’s Embodied Reading and the Schneider Case"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "陌生化的身体：波多罗加的具身阅读与施奈德病例",
+   "disciplines": [
+    "philosophy"
+   ]
+  },
+  {
    "id": "zhibin-peng--embodied-mind-in-chan-buddhism",
    "creator_ids": [
     "zhibin-peng"
@@ -29536,6 +30132,59 @@
    ]
   },
   {
+   "id": "yiyun-li--with-the-boat",
+   "creator_ids": [
+    "yiyun-li"
+   ],
+   "title": "With the Boat (2025): A Practice-Based Reflection on Site-Specific Screendance and Embodied Ethnography",
+   "year": 2026,
+   "field": "movement",
+   "sub": "somatic-art",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "posture-balance",
+    "movement"
+   ],
+   "lenses": [
+    "more-than-human",
+    "attunement",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "A reflection on With the Boat (2025), a screendance made in a Tanka maritime community in Hainan, China. Improvising on the water, the dancer adapts to gravity, tight space and changing rhythms, and the film carries that bodily knowledge into image and time.",
+   "description_zh": "对影像舞蹈《With the Boat》（2025）的反思，作品创作于中国海南的疍家海上社区。舞者在水上即兴，适应重力、狭小的空间与变化的节奏，影片再把这种身体知识带入影像与时间之中。",
+   "idea_en": "Unstable ground is a teacher: improvising with a moving environment brings out knowledge of a place that words and archives do not hold.",
+   "idea_zh": "不稳的地面是一位老师：与流动的环境一起即兴，会引出语言与档案留不住的地方知识。",
+   "method": "Practice as research that combines fieldwork, eco-somatic improvisation and screendance-making.",
+   "method_zh": "以实践为研究，结合田野工作、生态身体即兴与影像舞蹈创作。",
+   "keywords": [
+    "screendance",
+    "eco-somatic improvisation",
+    "Tanka",
+    "疍家",
+    "Hainan",
+    "dance ethnography"
+   ],
+   "source_url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24690",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24690",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Corpo Grafías 14(14), Dec 2026",
+    "title": "With the Boat (2025): A Practice-Based Reflection on Site-Specific Screendance and Embodied Ethnography"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "《与船》（2025）：特定场域影像舞蹈与具身民族志的实践反思",
+   "disciplines": [
+    "dance"
+   ]
+  },
+  {
    "id": "jiaxin-he--within-and-beyond-form",
    "creator_ids": [
     "jiaxin-he"
@@ -29692,6 +30341,59 @@
    "images": [],
    "also": [],
    "title_zh": "增强：作为赛博格的生与死",
+   "disciplines": [
+    "philosophy"
+   ]
+  },
+  {
+   "id": "alice-vittoria--open-your-body",
+   "creator_ids": [
+    "alice-vittoria"
+   ],
+   "title": "‘Open Your Body’: The Walking–Foraging Continuum in Bayaka Sensory Ecology",
+   "year": 2026,
+   "field": "practices",
+   "sub": "movement-education",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma",
+    "voice-sound"
+   ],
+   "lenses": [
+    "attunement",
+    "more-than-human"
+   ],
+   "kind": "paper",
+   "description": "An ethnography of how Bayaka people in the northern Republic of the Congo learn to move through the forest with an \"open\" body. Walking and foraging train attention to sounds, scents, tracks and textures, so that moving is itself a way of knowing the place.",
+   "description_zh": "一项民族志研究，描述刚果共和国北部的巴亚卡人如何学会以“打开的”身体在森林中行走。行走与采集训练人去留意声音、气味、足迹与质地，移动本身就是认识一个地方的方式。",
+   "idea_en": "Bodily openness is a skill learned by moving with others in a living place, not a private state found by turning inward.",
+   "idea_zh": "身体的开放是一种技能，在一个有生命的地方与他人一起移动而习得，而不是向内寻得的私人状态。",
+   "method": "Ethnographic fieldwork in the Likouala department, read through sensory ecology and Tim Ingold's account of affordances.",
+   "method_zh": "在利夸拉省进行的民族志田野工作，借助感官生态学与 Tim Ingold 对可供性的论述来解读。",
+   "keywords": [
+    "walking",
+    "foraging",
+    "Bayaka",
+    "sensory ecology",
+    "affordances",
+    "Tim Ingold"
+   ],
+   "source_url": "https://doi.org/10.15460/jngsvw77",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.15460/jngsvw77",
+    "doi": "10.15460/jngsvw77",
+    "arxiv": "",
+    "venue": "Ethnoscripts, Dec 2026",
+    "title": "‘Open Your Body’: The Walking–Foraging Continuum in Bayaka Sensory Ecology"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "“打开你的身体”：巴亚卡感官生态中的行走与采集",
    "disciplines": [
     "philosophy"
    ]
@@ -33948,6 +34650,58 @@
    "disciplines": [
     "art",
     "hci"
+   ]
+  },
+  {
+   "id": "john-elfers--embodied-transcendence-scale",
+   "creator_ids": [
+    "john-elfers"
+   ],
+   "title": "The Embodied Transcendence Scale",
+   "year": 2025,
+   "field": "methods",
+   "sub": "articulation",
+   "also": [
+    "practices"
+   ],
+   "modalities": [
+    "whole-soma",
+    "pain-interoception"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "first-person"
+   ],
+   "kind": "method",
+   "description": "A 20-item questionnaire on how transcendence is felt and lived in the body. Its items come from interviews about awe, gratitude and compassion, and scores were positively related to interoception, compassion and ego-dissolution.",
+   "description_zh": "一份 20 题的问卷，询问超越体验如何在身体中被感受、被经历。题目来自关于敬畏、感恩与慈悲的访谈；得分与内感受、慈悲和自我消融呈正相关。",
+   "idea_en": "Even the experiences called spiritual have a bodily texture that people can be asked about, which gives designers of awe and contemplation a vocabulary beyond \"immersive\".",
+   "idea_zh": "即使被称为“灵性”的体验也有可以询问的身体质地；这为设计敬畏与静观体验的人提供了“沉浸”之外的词汇。",
+   "method": "Interviews produced 77 items; a survey with exploratory factor analysis (N = 408) reduced them to four factors and 20 items, tested by confirmatory factor analysis (N = 358).",
+   "method_zh": "访谈得到 77 个题目；经问卷与探索性因素分析（N = 408）缩减为四个因素、20 题，再以验证性因素分析（N = 358）检验。",
+   "keywords": [
+    "transcendence",
+    "awe",
+    "gratitude",
+    "compassion",
+    "psychometrics",
+    "Patty Hlava"
+   ],
+   "source_url": "https://doi.org/10.24972/ijts.2025.44.2.1",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.24972/ijts.2025.44.2.1",
+    "doi": "10.24972/ijts.2025.44.2.1",
+    "arxiv": "",
+    "venue": "International Journal of Transpersonal Studies 44(2)",
+    "title": "Transcending Through the Body: The Embodied Transcendence Scale"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "具身超越量表",
+   "disciplines": [
+    "health"
    ]
   },
   {
@@ -75563,6 +76317,27 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12-22",
+   "date": "2026-12-22",
+   "title": "22 December 2026: feeling through a robotic thumb, clay that sounds, a pool in Igalo, the open body",
+   "title_zh": "2026 年 12 月 22 日：透过机器人拇指去感受、会发声的陶土、伊加洛的水池与打开的身体",
+   "summary": "Ten new works. A Cambridge study in Nature Communications shows that people can feel materials through the Third Thumb, a robotic digit with no touch sensors, and that the brain brings it closer to the biological fingers after a week. On stage and in water: Ula Sickle's Clay Bodies, premiered in Bruges on 5 December; Bazen/Basseng IV, artistic research from a hydrotherapy pool in Montenegro; an essay on performances that envelop their audience; and With the Boat, a screendance from a Tanka community in Hainan. Also the Embodied Transcendence Scale, walking with an open body among the Bayaka, a book on dance and movement in parental therapy, Valery Podoroga's defamiliarised body, and a dissertation on autistic embodiment.",
+   "summary_zh": "十项新作品。剑桥大学发表于 Nature Communications 的研究表明，人能透过没有触觉传感器的机器人手指“第三拇指”感受材料，一周之后，大脑让它更接近生物手指。舞台上与水中：Ula Sickle 的《Clay Bodies》（12 月 5 日在布鲁日首演）；来自黑山一处水疗池的艺术研究 Bazen/Basseng IV；一篇讨论“包裹观众”的表演的文章；以及拍摄于海南疍家社区的影像舞蹈《With the Boat》。此外还有具身超越量表、巴亚卡人以“打开的身体”行走的民族志、一本关于亲职治疗中舞蹈与动作的书、Valery Podoroga 的陌生化身体，以及一篇关于自闭症具身经验的博士论文。",
+   "works": [
+    "elizabeth-jane-walling--bazen-basseng-iv",
+    "sarah-bloem--between-the-sensory-and-the-social",
+    "ula-sickle--clay-bodies",
+    "einat-shuper-engelhard--dance-and-movement-in-parental-therapy",
+    "lucy-dowdall--sensory-representation-artificial-body-part",
+    "jasmine-jamillah-mahmoud--enveloped-performances",
+    "dmitry-testov--the-defamiliarized-body",
+    "yiyun-li--with-the-boat",
+    "alice-vittoria--open-your-body",
+    "john-elfers--embodied-transcendence-scale"
+   ],
+   "media": []
+  },
   {
    "id": "2026-12-20",
    "date": "2026-12-20",

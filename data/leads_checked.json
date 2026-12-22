@@ -304,6 +304,14 @@
   "batch": "latest-2026-12"
  },
  {
+  "name": "Alice Vittoria — 'Open Your Body': The Walking–Foraging Continuum in Bayaka Sensory Ecology (Ethnoscripts, Dec 2026)",
+  "why": "Walking as sensory pedagogy and an 'open' body among Bayaka foragers; anthropology, possible more-than-human / practices entry.",
+  "link": "https://doi.org/10.15460/jngsvw77",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026-12c"
+ },
+ {
   "name": "Park et al. — Whirling Wishes: a paper-and-breath installation for hospital waiting spaces (SIGGRAPH Asia 2026 Posters)",
   "why": "Abstract now read: handwritten messages become breath-driven virtual pinwheels in a hospital waiting area; breath is only an input and visitors hardly noticed the wind feedback.",
   "link": "https://doi.org/10.1145/3829333.3847895",
@@ -342,6 +350,14 @@
   "found_via": "jose-hopkins-brocq",
   "status": "duplicate",
   "batch": "latest-2026-12e"
+ },
+ {
+  "name": "Sarah Bloem — Between the Sensory and the Social: A Critical Phenomenology of Autistic Embodiment (Linköping University, Sept 2026)",
+  "why": "Doctoral thesis in critical phenomenology of autistic embodiment (Linköping, Zeiler milieu); DOI 10.3384/9789181186307 verified, abstract not retrieved (DiVA bot wall). Added as a work by latest-2026-12g.",
+  "link": "https://doi.org/10.3384/9789181186307",
+  "found_via": "seed",
+  "status": "duplicate",
+  "batch": "latest-2026q4-art"
  },
  {
   "name": "Mark W. Scala & Nora N. Khan (eds.) — Shimmer: Artists Dream a Posthuman World (MIT Press, Aug 2026)",

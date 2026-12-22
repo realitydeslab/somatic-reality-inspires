@@ -17435,5 +17435,107 @@
   "ok": true,
   "type": "image",
   "content_type": "image/jpeg"
+ },
+ "img:https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-79436-2/MediaObjects/41467_2026_79436_Fig1_HTML.png": {
+  "url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-79436-2/MediaObjects/41467_2026_79436_Fig1_HTML.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1038/s41467-026-79436-2": {
+  "doi": "10.1038/s41467-026-79436-2",
+  "ok": true,
+  "type": "doi",
+  "title": "Developing a sensory representation of an artificial body part",
+  "year": 2026,
+  "venue": "Nature Communications",
+  "url": "https://doi.org/10.1038/s41467-026-79436-2"
+ },
+ "video:vimeo:1138544875": {
+  "url": "https://vimeo.com/1138544875",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1138544875",
+  "embeddable": true,
+  "title": "Clay Bodies (Work-in-Progress)",
+  "thumbnail": "https://i.vimeocdn.com/video/2084908848-69c4bf62ccc3abe7369e114efa4368742a9f6ad2a7be56c8214b01046b40fffa-d?f=webp&region=us"
+ },
+ "img:https://www.ulasickle.com/medias/reduced_1/projects/Clay_Bodies_-_Bart_Grietens-41.jpg": {
+  "url": "https://www.ulasickle.com/medias/reduced_1/projects/Clay_Bodies_-_Bart_Grietens-41.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.ulasickle.com/medias/reduced_1/projects/CLAY_BODIES_c_ULA_SICKLE_M_LEUVEN_DSC05995.JPG": {
+  "url": "https://www.ulasickle.com/medias/reduced_1/projects/CLAY_BODIES_c_ULA_SICKLE_M_LEUVEN_DSC05995.JPG",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://www.researchcatalogue.net/view/4845113/4845114/thumb": {
+  "url": "https://www.researchcatalogue.net/view/4845113/4845114/thumb",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.22501/rc.4845113": {
+  "doi": "10.22501/rc.4845113",
+  "ok": true,
+  "type": "doi",
+  "title": "Bazen/Basseng IV",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.22501/rc.4845113"
+ },
+ "doi:10.24972/ijts.2025.44.2.1": {
+  "doi": "10.24972/ijts.2025.44.2.1",
+  "ok": true,
+  "type": "doi",
+  "title": "Transcending Through the Body: The Embodied Transcendence Scale",
+  "year": 2025,
+  "venue": "International Journal of Transpersonal Studies",
+  "url": "https://doi.org/10.24972/ijts.2025.44.2.1"
+ },
+ "doi:10.15460/jngsvw77": {
+  "doi": "10.15460/jngsvw77",
+  "ok": true,
+  "type": "doi",
+  "title": "‘Open Your Body’: The Walking–Foraging Continuum in Bayaka Sensory Ecology",
+  "year": 2026,
+  "venue": "Ethnoscripts",
+  "url": "https://doi.org/10.15460/jngsvw77"
+ },
+ "img:https://images.routledge.com/common/jackets/crclarge/978104119/9781041198741.jpg": {
+  "url": "https://images.routledge.com/common/jackets/crclarge/978104119/9781041198741.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.4324/9781003713883": {
+  "doi": "10.4324/9781003713883",
+  "ok": true,
+  "type": "doi",
+  "title": "Dance and Movement in Parental Therapy",
+  "year": 2026,
+  "venue": "",
+  "url": "https://doi.org/10.4324/9781003713883"
+ },
+ "doi:10.25136/2409-8728.2026.12.83963": {
+  "doi": "10.25136/2409-8728.2026.12.83963",
+  "ok": true,
+  "type": "doi",
+  "title": "The Defamiliarized Body. Valery Podoroga’s Embodied Reading and the Schneider Case",
+  "year": 2026,
+  "venue": "Философская мысль",
+  "url": "https://doi.org/10.25136/2409-8728.2026.12.83963"
+ },
+ "doi:10.3384/9789181186307": {
+  "doi": "10.3384/9789181186307",
+  "ok": true,
+  "type": "doi",
+  "title": "Between the Sensory and the Social : A Critical Phenomenology of Autistic Embodiment",
+  "year": 2026,
+  "venue": "Linköping Studies in Arts and Sciences",
+  "url": "https://doi.org/10.3384/9789181186307"
  }
 }
