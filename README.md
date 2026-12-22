@@ -7,6 +7,7 @@ You don't have a body, you are one. A bilingual (English / 中文) gallery of **
 ## What's inside
 
 - **Atlas**: the eleven fields and their sub-categories, the fourteen lenses, and collections.
+- **Highlights**: 47 hand-picked key works, practices and texts in six groups, each with one line on why it matters.
 - **Eleven fields**, each grouped by sub-category:
   - Foundations: somaesthetics, phenomenology of the lived body, embodied & enactive mind, body-mind oneness in East Asian thought, embodied interaction theory.
   - Somatic Practices: movement education (Feldenkrais, Alexander, BMC, Laban), qi / tai chi / yoga / zen, meditation & breath, somatic dance & improvisation, somatic therapy.
@@ -70,6 +71,7 @@ Open this folder in [Claude Code](https://claude.com/claude-code) and run:
 |---|---|
 | `data/taxonomy.json` | Fields and sub-categories, body modalities, lenses, work types, collections, disciplines, resource types |
 | `data/raw/*.json` | Research batches: creators, works, leads |
+| `data/highlights.json` | Hand-picked works for the Highlights tab, with a bilingual one-line reason each |
 | `data/orgs/*.json` | Resources & Links: people, institutions and websites |
 | `data/title_zh/*.json` | Chinese titles of works |
 | `data/collections/*.json` | Extra members of a collection (lists of work ids); `defs/` adds collections |

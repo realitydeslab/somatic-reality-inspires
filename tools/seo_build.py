@@ -107,6 +107,16 @@ def prerender(data: dict) -> str:
     for f in fields:
         out.append(f'<li><a href="#field-{e(f["id"])}">{e(f["en"])}</a> <span lang="zh-CN">{e(f["zh"])}</span></li>')
     out.append("</ul></nav>")
+    hl, by_id = data.get("highlights") or {}, {w["id"]: w for w in data["works"]}
+    if hl.get("items"):
+        out.append('<section id="highlights"><h2><a href="#view=highlights">Highlights</a> <span lang="zh-CN">精选</span></h2>')
+        for g in hl["groups"]:
+            out.append(f'<h3>{e(g["en"])} <span lang="zh-CN">{e(g["zh"])}</span></h3><ul>')
+            for i in (x for x in hl["items"] if x["group"] == g["id"]):
+                w = by_id[i["id"]]
+                out.append(f'<li><a href="#w={e(w["id"])}">{e(w["title"])}</a>, {e(", ".join(_names(w, creators)))}. {e(i["en"])} <span lang="zh-CN">{e(i["zh"])}</span></li>')
+            out.append("</ul>")
+        out.append("</section>")
     for f in fields:
         fw = [w for w in data["works"] if w["field"] == f["id"]]
         out.append(f'<section id="field-{e(f["id"])}"><h2>{e(f["en"])} <span lang="zh-CN">{e(f["zh"])}</span></h2><p>{e(f.get("desc_en", ""))}</p>')

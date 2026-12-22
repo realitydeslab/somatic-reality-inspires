@@ -1,0 +1,377 @@
+{
+ "groups": [
+  {
+   "id": "art",
+   "en": "Art you feel from the inside",
+   "zh": "从身体内部感受的艺术",
+   "desc_en": "Works completed by a breath, a heartbeat or someone dancing in them.",
+   "desc_zh": "由一次呼吸、一声心跳或一个起舞的人来完成的作品。"
+  },
+  {
+   "id": "roots",
+   "en": "Where the idea comes from",
+   "zh": "想法从哪里来",
+   "desc_en": "The texts that let us say the body thinks, from the Zhuangzi to enactivism.",
+   "desc_zh": "让我们得以说“身体会思考”的文本，从《庄子》到生成论。"
+  },
+  {
+   "id": "design",
+   "en": "Soma design at its clearest",
+   "zh": "最能说明身体设计的作品",
+   "desc_en": "Start with the book, then see what it looks like as light, heat, cloth and a drone.",
+   "desc_zh": "先读那本书，再看它如何变成光、热、织物与一架无人机。"
+  },
+  {
+   "id": "practice",
+   "en": "Practices to try yourself",
+   "zh": "可以亲身去试的修习",
+   "desc_en": "Ways of training attention that no screen can stand in for. Several of them feed directly into soma design.",
+   "desc_zh": "屏幕无法代替的注意力训练，其中几种直接滋养了身体设计。"
+  },
+  {
+   "id": "extended",
+   "en": "Where does the body end?",
+   "zh": "身体到哪里为止？",
+   "desc_en": "Extra limbs, borrowed senses and hands that are not yours, but feel as if they were.",
+   "desc_zh": "多出来的肢体、借来的感官，以及不属于你、却像是你的手。"
+  },
+  {
+   "id": "whose",
+   "en": "Whose body, and who cares for it",
+   "zh": "谁的身体，由谁照料",
+   "desc_en": "Bodies that bleed, ache, tremble and age, and works that begin from them instead of an average user.",
+   "desc_zh": "会流血、会疼痛、会颤抖、会老去的身体，以及从它们而非“平均用户”出发的作品。"
+  }
+ ],
+ "items": [
+  {
+   "id": "rafael-lozano-hemmer--pulse-room",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "Hold the sensor and a bulb takes your heartbeat, then passes it into a room of hundreds of strangers' pulses.",
+   "zh": "握住传感器，一盏灯便接过你的心跳，再把它送进数百个陌生人的脉搏之中。"
+  },
+  {
+   "id": "helio-oiticica--parangole",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "A cape that is not a work until someone dances in it.",
+   "zh": "一件披风，有人穿着它起舞，才成为作品。"
+  },
+  {
+   "id": "lygia-clark--breathe-with-me",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "A rubber tube by the ear that breathes in your hands. Almost nothing, and enough.",
+   "zh": "一段在你手中、在你耳边呼吸的橡胶管。几乎什么都没有，却已足够。"
+  },
+  {
+   "id": "char-davies--osmose",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "In 1995, a virtual world steered by breath: breathe in to rise, breathe out to sink.",
+   "zh": "1995 年，一个用呼吸航行的虚拟世界：吸气上升，呼气下沉。"
+  },
+  {
+   "id": "christian-boltanski--les-archives-du-coeur",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "An island in Japan that keeps the heartbeats of people from around the world, and will record yours.",
+   "zh": "日本的一座小岛，保存着世界各地的人的心跳，也可以录下你的。"
+  },
+  {
+   "id": "kazuo-ohno--admiring-la-argentina",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "In his seventies, Ohno danced a dancer he had seen fifty years before. Memory kept in a body.",
+   "zh": "七十多岁的大野一雄，舞出他半个世纪前见过的一位舞者。记忆就存放在身体里。"
+  },
+  {
+   "id": "lin-hwai-min--moon-water",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "Tai chi and Bach, on a stage slowly filling with water. You see breath move through trained bodies.",
+   "zh": "太极与巴赫，舞台上渐渐漫起水来。你看见气息在受过修炼的身体里流动。"
+  },
+  {
+   "id": "yoko-ono--cut-piece",
+   "group": "art",
+   "added": "2026-12-22",
+   "en": "She sits still; you hold the scissors. Few works make an audience feel its own hands so sharply.",
+   "zh": "她静止不动，剪刀在你手里。很少有作品让观众如此清楚地感到自己的手。"
+  },
+  {
+   "id": "zhuangzi--cook-ding",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "A butcher whose knife stays sharp for nineteen years because he feels for the gaps. Still the best story about skill that lives in the body.",
+   "zh": "庖丁的刀用了十九年仍然锋利，因为他顺着缝隙去感受。关于住在身体里的技艺，这仍是最好的故事。"
+  },
+  {
+   "id": "maurice-merleau-ponty--phenomenology-of-perception",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "The book behind this gallery's first line: I do not have a body, I am my body.",
+   "zh": "本库开篇那句话的来处：我不是拥有一个身体，我就是我的身体。"
+  },
+  {
+   "id": "francisco-varela--the-embodied-mind",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "It put cognitive science and Buddhist mindfulness in one book, and gave us the word “enaction”.",
+   "zh": "它把认知科学与佛教正念放进同一本书，并提出了“生成”（enaction）一词。"
+  },
+  {
+   "id": "yuasa-yasuo--the-body",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "Body-mind unity is not where you start; it is what practice achieves. Yuasa turns the Western question around.",
+   "zh": "身心一如不是起点，而是修行的成就。汤浅泰雄把西方的提问方式倒了过来。"
+  },
+  {
+   "id": "iris-marion-young--throwing-like-a-girl",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "Why do girls throw with only the arm? Young finds social norms inside the smallest movement.",
+   "zh": "为什么女孩丢球只用手臂？Young 在最小的动作里看见了社会规范。"
+  },
+  {
+   "id": "richard-shusterman--body-consciousness",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "The case for paying attention to how you move and feel: the philosophy that soma design took up.",
+   "zh": "为什么值得留意自己如何运动与感受：身体设计所接过的哲学。"
+  },
+  {
+   "id": "drew-leder--the-absent-body",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "We mostly notice the body when it hurts. Leder explains why, and what that has done to philosophy.",
+   "zh": "我们往往在疼痛时才注意到身体。Leder 解释了原因，以及这如何影响了哲学。"
+  },
+  {
+   "id": "maxine-sheets-johnstone--the-primacy-of-movement",
+   "group": "roots",
+   "added": "2026-12-22",
+   "en": "We move before we speak, and learn who we are by moving. A dancer's insight made into philosophy.",
+   "zh": "我们先会动，后会说，并在运动中认识自己。来自舞蹈的洞见成了哲学。"
+  },
+  {
+   "id": "kristina-hook--designing-with-the-body",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "The book that defines the field: the designer's own trained body is the first design tool.",
+   "zh": "为这个领域下定义的书：设计师受过训练的身体，就是第一件设计工具。"
+  },
+  {
+   "id": "anna-stahl--breathing-light",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "A lamp that dims with your breath. It asks nothing of you, and you notice you are breathing.",
+   "zh": "一盏随你呼吸明暗的灯。它什么也不要求，你却注意到自己在呼吸。"
+  },
+  {
+   "id": "martin-jonsson--soma-mat",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "Warmth appears under the part of the body a voice names. Heat as a way of pointing attention, not a signal.",
+   "zh": "声音说到哪个部位，哪里便暖起来。热不是讯号，而是把注意力引过去的方式。"
+  },
+  {
+   "id": "thecla-schiphorst--soft-n",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "Soft objects that answer to being held, from the work that brought somaesthetics into HCI.",
+   "zh": "被抱住就会回应的柔软物件；把身体美学带进人机交互的，正是这项工作。"
+  },
+  {
+   "id": "joseph-la-delfa--drone-chi",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "A drone you do not steer: you move slowly together, and feel its air on your hands.",
+   "zh": "一架不用操控的无人机：你和它一起缓缓移动，手上能感到它的气流。"
+  },
+  {
+   "id": "vasiliki-tsaknaki--breathing-shell",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "A sensor that presses back, so that being measured becomes something you can feel.",
+   "zh": "会反过来按压身体的传感器：被测量，也成了一种可以感受的事。"
+  },
+  {
+   "id": "ozgun-kilic-afsar--corsetto",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "A robotic garment that lets an audience feel a singer's body moving against their own.",
+   "zh": "一件机器人衣装，让观众在自己身上感到歌者身体的起伏。"
+  },
+  {
+   "id": "lian-loke--moving-and-making-strange",
+   "group": "design",
+   "added": "2026-12-22",
+   "en": "The method in one line: make a familiar movement strange, and you can feel it again.",
+   "zh": "一句话说清方法：让熟悉的动作变得陌生，你就能重新感受到它。"
+  },
+  {
+   "id": "moshe-feldenkrais--feldenkrais-method",
+   "group": "practice",
+   "added": "2026-12-22",
+   "en": "Tiny, slow movements on the floor that reorganise the whole self. Höök's team does these lessons before designing.",
+   "zh": "躺在地上做微小而缓慢的动作，整个人随之重新组织。Höök 的团队在设计之前先上这些课。"
+  },
+  {
+   "id": "tatsumi-hijikata--ankoku-butoh",
+   "group": "practice",
+   "added": "2026-12-22",
+   "en": "Become an insect, become ash: a dance made from inner images instead of steps.",
+   "zh": "变成虫，变成灰：从内在意象而不是舞步出发的舞蹈。"
+  },
+  {
+   "id": "steve-paxton--contact-improvisation",
+   "group": "practice",
+   "added": "2026-12-22",
+   "en": "Two bodies share one rolling point of touch and decide together, faster than thought.",
+   "zh": "两个身体共享一个滚动的接触点，一起做决定，比念头更快。"
+  },
+  {
+   "id": "pauline-oliveros--deep-listening",
+   "group": "practice",
+   "added": "2026-12-22",
+   "en": "Hearing happens to you; listening is something the whole body learns to do.",
+   "zh": "“听见”是自然发生的，“聆听”却要整个身体去学。"
+  },
+  {
+   "id": "wang-xiangzhai--zhan-zhuang",
+   "group": "practice",
+   "added": "2026-12-22",
+   "en": "Stand still for many minutes and find out how much is moving.",
+   "zh": "静静站上许多分钟，才知道身体里有多少东西在动。"
+  },
+  {
+   "id": "bonnie-bainbridge-cohen--body-mind-centering",
+   "group": "practice",
+   "added": "2026-12-22",
+   "en": "What does it feel like to move from your organs, your fluids, your bones? Each has a mind of its own.",
+   "zh": "从内脏、体液、骨骼出发去动，是什么感觉？每一种组织都有自己的“心”。"
+  },
+  {
+   "id": "ohad-naharin--gaga",
+   "group": "practice",
+   "added": "2026-12-22",
+   "en": "An hour of moving without mirrors, listening to sensation before telling the body what to do.",
+   "zh": "一小时不照镜子的舞动：先倾听感觉，再告诉身体做什么。"
+  },
+  {
+   "id": "stelarc--third-hand",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "Stelarc learned to write with three hands. An extra limb has to be practised, not just attached.",
+   "zh": "Stelarc 学会了用三只手写字。多出来的肢体不是装上就行，得练。"
+  },
+  {
+   "id": "moon-ribas--seismic-sense",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "Earthquakes anywhere on Earth shook her feet, and she danced them as they came.",
+   "zh": "地球上任何一处地震都会让她的脚震动，她便随之起舞。"
+  },
+  {
+   "id": "paul-bach-y-rita--tactile-vision-substitution",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "Blind people learned to see with their backs, once they could move the camera themselves.",
+   "zh": "盲人学会了用背去“看”，前提是摄像头由他们自己来移动。"
+  },
+  {
+   "id": "matthew-botvinick--rubber-hand-illusion",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "A brush, a rubber hand and a few minutes: that is how loosely we own our bodies.",
+   "zh": "一支刷子、一只橡胶手、几分钟时间：我们对身体的拥有感就是这么松动。"
+  },
+  {
+   "id": "donna-haraway--cyborg-manifesto",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "The cyborg as a feminist figure: technology is already in our flesh, so take responsibility for it.",
+   "zh": "作为女性主义形象的赛博格：技术早已进入血肉，那就为它负起责任。"
+  },
+  {
+   "id": "pedro-lopes--ad-infinitum",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "A machine cuffs your arm and makes you crank its energy. You feel exactly who is using whom.",
+   "zh": "机器铐住你的手臂，让你替它摇出能量。谁在使用谁，你身上最清楚。"
+  },
+  {
+   "id": "dani-clode--third-thumb",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "An extra thumb moved by your toes. It asks what prosthetics could be if nothing needed replacing.",
+   "zh": "一根由脚趾控制的额外拇指。它追问：如果没有什么需要替代，义体还能是什么？"
+  },
+  {
+   "id": "beanotherlab--machine-to-be-another",
+   "group": "extended",
+   "added": "2026-12-22",
+   "en": "Two people swap points of view and move as one, until each seems to be in the other's body.",
+   "zh": "两个人交换视角、同步移动，直到仿佛身在对方的身体里。"
+  },
+  {
+   "id": "sputniko--menstruation-machine",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "A metal belt that gives anyone five days of bleeding and cramps, delivered as a pop video.",
+   "zh": "一条金属腰带，让任何人体验五天的流血与痉挛，并拍成了一支流行音乐录像。"
+  },
+  {
+   "id": "aimee-mullins--twelve-pairs-of-legs",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "Twelve pairs of legs, twelve ways to stand in the world. Prosthetics as a choice, not a repair.",
+   "zh": "十二双腿，十二种立足于世界的方式。义体是选择，不只是修复。"
+  },
+  {
+   "id": "mark-morris-dance-group--dance-for-pd",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "People with Parkinson's come to class as dancers, and music frees movements that effort cannot.",
+   "zh": "帕金森患者以舞者的身份来上课，音乐带出了用力也做不到的动作。"
+  },
+  {
+   "id": "laura-forlano--data-rituals-disabled-cyborg-body",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "Life with an insulin pump, told from inside: the real cyborg is tired and woken by alarms.",
+   "zh": "从内部讲述与胰岛素泵共处的生活：真实的赛博格很疲惫，还会被警报吵醒。"
+  },
+  {
+   "id": "nadia-campo-woytuk--curious-cycles",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "Look at your own blood, touch it, get curious. A quiet answer to a lifetime of taught disgust.",
+   "zh": "去看、去触摸自己的经血，生出好奇。这是对长久以来被教会的厌恶的安静回答。"
+  },
+  {
+   "id": "anna-stahl--pelvic-chair",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "A seat that breathes under muscles most of us were never taught to feel.",
+   "zh": "一把会在身下轻轻起伏的椅子，触到大多数人从未学过如何感受的肌肉。"
+  },
+  {
+   "id": "jan-hulsegge--snoezelen",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "A room of light, scent and texture that asks nothing of the person inside it.",
+   "zh": "一间充满光、气味与质地的房间，对里面的人什么也不要求。"
+  },
+  {
+   "id": "takanori-shibata--paro",
+   "group": "whose",
+   "added": "2026-12-22",
+   "en": "A robot seal made to be held. It comforts people with dementia, and leaves us asking what comfort is.",
+   "zh": "一只为被抱着而做的机器海豹。它安抚失智的人，也让我们追问什么是安慰。"
+  }
+ ]
+}

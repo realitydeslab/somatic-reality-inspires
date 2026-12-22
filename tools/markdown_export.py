@@ -132,6 +132,7 @@ def llms_txt(data: dict) -> str:
         f"- [English catalog]({SITE}/catalog.md): every field and sub-category with all works, then all creators",
         f"- [Chinese catalog]({SITE}/catalog.zh.md): 中文版完整目录",
         f"- [llms-full.txt]({SITE}/llms-full.txt): the English catalog as one plain-text file",
+        f"- [Highlights]({SITE}/#view=highlights): hand-picked key works, practices and texts, each with one line on why it matters ([JSON]({SITE}/data/highlights.json))",
         f"- [Raw data (JSON)]({SITE}/data/entries.json): every work, creator and resource with all fields in both languages",
         "",
         "## Fields",

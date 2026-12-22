@@ -447,3 +447,13 @@ html[lang="zh-CN"] .title { font-size: clamp(28px, 8vw, 124px); letter-spacing: 
 .prerender ul { padding-left: 18px; }
 .prerender li { margin: 6px 0; }
 .prerender a { color: var(--accent-text); }
+
+/* Highlights: a card with one line on why it matters (it replaces the card's idea text) */
+.hl { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.hl .card__idea { display: none; }
+.hl__why { border-left: 2px solid var(--accent); font-size: 14px; line-height: 1.5; margin: 0; padding-left: 10px; }
+.strip .hl { flex: 0 0 min(240px, 70vw); scroll-snap-align: start; }
+.strip .hl .cardwrap { flex: none; }
+.hlatlas { margin-bottom: 32px; }
+.hlatlas .scat__head { flex-wrap: wrap; }
+#highlightList .scat { scroll-margin-top: 72px; padding-bottom: 32px; }

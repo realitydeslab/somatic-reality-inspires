@@ -11,6 +11,7 @@ Built by Reality Design Lab (https://reality.design). How to cite: Reality Desig
 - [English catalog](https://somatic.reality.design/catalog.md): every field and sub-category with all works, then all creators
 - [Chinese catalog](https://somatic.reality.design/catalog.zh.md): 中文版完整目录
 - [llms-full.txt](https://somatic.reality.design/llms-full.txt): the English catalog as one plain-text file
+- [Highlights](https://somatic.reality.design/#view=highlights): hand-picked key works, practices and texts, each with one line on why it matters ([JSON](https://somatic.reality.design/data/highlights.json))
 - [Raw data (JSON)](https://somatic.reality.design/data/entries.json): every work, creator and resource with all fields in both languages
 
 ## Fields
