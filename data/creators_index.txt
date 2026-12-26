@@ -227,6 +227,7 @@ han-shi | Han Shi | 1 works
 hannah-pelikan | Hannah Pelikan | 1 works
 hanne-de-jaegher | Hanne De Jaegher | 1 works
 hans-moravec | Hans Moravec | 1 works
+harshadha-balasubramanian | Harshadha Balasubramanian | 1 works
 hee-ran-lee | Hee-Ran Lee | 1 works
 heidi-biggs | Heidi R. Biggs | 1 works
 helen-payne | Helen Payne | 1 works
@@ -280,6 +281,7 @@ jasmine-jamillah-mahmoud | Jasmine Jamillah Mahmoud | 1 works
 jasmine-lu | Jasmine Lu | 1 works
 jay-vidyarthi | Jay Vidyarthi | 1 works
 jean-costa | Jean Costa | 1 works
+jeannette-ginslov | Jeannette Ginslov | 1 works
 jeffrey-bardzell | Jeffrey Bardzell | 4 works
 jeremy-frey | Jérémy Frey | 2 works
 jerome-bel | Jérôme Bel | 1 works
@@ -414,6 +416,7 @@ mariam-hassib | Mariam Hassib | 1 works
 marian-chace | Marian Chace | 1 works
 marianela-ciolfi-felice | Marianela Ciolfi Felice | 10 works
 marianna-obrist | Marianna Obrist | 3 works
+marie-adamova | Marie Adamová | 1 works
 marie-louise-juul-sondergaard | Marie Louise Juul Søndergaard | 6 works
 mariko-mori | Mariko Mori | 1 works
 marina-abramovic | Marina Abramović | 2 works
@@ -437,6 +440,7 @@ mary-starks-whitehouse | Mary Starks Whitehouse | 1 works
 masahiko-inami | Masahiko Inami | 6 works
 masaki-batoh | Masaki Batoh | 1 works
 masaki-matsubara | Masaki Matsubara | 1 works
+mat-dalgleish | Mat Dalgleish | 1 works
 matthew-botvinick | Matthew Botvinick | 1 works
 matthew-willsey | Matthew S. Willsey | 1 works
 matthias-oostrik | Matthias Oostrik | 3 works
@@ -471,6 +475,7 @@ miriam-kyselo | Miriam Kyselo | 1 works
 mirjana-prpa | Mirjana Prpa | 3 works
 mirna-zordan | Mirna Zordan | 3 works
 mithil-guruvugari | Mithil Guruvugari | 1 works
+mochamad-ilham | Mochamad Ilham | 1 works
 mohammad-mahdi-dehshibi | Mohammad Mahdi Dehshibi | 1 works
 monica-tentori | Monica Tentori | 1 works
 moon-ribas | Moon Ribas | 1 works
@@ -491,6 +496,7 @@ naomi-sanderovsky | Naomi Sanderovsky | 1 works
 narcis-pares | Narcís Parés | 1 works
 natasha-kovacevic | Natasha Kovacevic | 1 works
 natasha-vita-more | Natasha Vita-More | 2 works
+nathalie-s-fari | Nathalie S. Fari | 1 works
 nathan-kline | Nathan S. Kline | 1 works
 nathan-semertzidis | Nathan Semertzidis | 13 works
 neha-kumar | Neha Kumar | 3 works
@@ -510,6 +516,7 @@ nishida-kitaro | Nishida Kitarō | 1 works
 noguchi-haruchika | Noguchi Haruchika | 1 works
 noguchi-michizo | Noguchi Michizō | 1 works
 noura-howell | Noura Howell | 9 works
+nurhadianty-rahayu | Nurhadianty Rahayu | 1 works
 odile-fillod | Odile Fillod | 1 works
 oguz-buruk | Oğuz 'Oz' Buruk | 4 works
 ohad-naharin | Ohad Naharin | 1 works
@@ -547,6 +554,7 @@ peter-meijer | Peter B. L. Meijer | 1 works
 peter-wright | Peter Wright | 1 works
 petr-slovak | Petr Slovák | 3 works
 petra-gemeinboeck | Petra Gemeinboeck | 1 works
+petra-kuppers | Petra Kuppers | 1 works
 petra-sundstrom | Petra Sundström | 1 works
 philipp-schmidt-boddy | Philipp Schmidt-Boddy | 1 works
 philippe-pasquier | Philippe Pasquier | 1 works
@@ -706,7 +714,7 @@ wayne-mcgregor | Wayne McGregor | 2 works
 wei-lan | Wei Lan | 1 works
 weijen-chen | Weijen Chen | 1 works
 wesly-menard | Wesly S. Menard | 1 works
-whitefeather-hunter | WhiteFeather Hunter | 1 works
+whitefeather-hunter | WhiteFeather Hunter | 2 works
 william-forsythe | William Forsythe | 2 works
 william-steptoe | William Steptoe | 1 works
 winslow-porter | Winslow Porter | 1 works

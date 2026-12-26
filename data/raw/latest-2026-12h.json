@@ -1,0 +1,659 @@
+{
+ "batch": "latest-2026-12h",
+ "creators": [
+  {
+   "id": "mochamad-ilham",
+   "name": "Mochamad Ilham",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Universitas Jember",
+   "role_zh": "任抹大学研究者",
+   "based": "Jember, ID",
+   "based_zh": "任抹，印度尼西亚",
+   "bio": "Researcher at Universitas Jember in East Java who studies the Seblang ritual through dance ethnography.",
+   "bio_zh": "东爪哇任抹大学的研究者，以舞蹈民族志研究 Seblang 仪式。",
+   "why": "Argues, with Nurhadianty Rahayu, that somatic knowledge can be communal and ancestral, not only individual and reflective.",
+   "why_zh": "与 Nurhadianty Rahayu 一起主张：身体知识可以是社群的、来自祖先的，而不只是个人的、反思的。",
+   "disciplines": [
+    "dance",
+    "somatics"
+   ],
+   "links": {},
+   "connected_to": [
+    "nurhadianty-rahayu"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nurhadianty-rahayu",
+   "name": "Nurhadianty Rahayu",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Universitas Jember",
+   "role_zh": "任抹大学研究者",
+   "based": "Jember, ID",
+   "based_zh": "任抹，印度尼西亚",
+   "bio": "Researcher at Universitas Jember and co-author of the study of Seblang as an Indigenous somatic practice.",
+   "bio_zh": "任抹大学研究者，“Seblang 作为原住民身体修习”研究的合著者。",
+   "why": "Co-develops ritual somatics, a framework that widens somatics beyond its Euro-American foundations.",
+   "why_zh": "共同提出“仪式身心学”，把身心学拓展到欧美根基之外。",
+   "disciplines": [
+    "dance",
+    "somatics"
+   ],
+   "links": {},
+   "connected_to": [
+    "mochamad-ilham"
+   ],
+   "discovered_via": "mochamad-ilham"
+  },
+  {
+   "id": "marie-adamova",
+   "name": "Marie Adamová",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Academy of Performing Arts in Prague (AMU)",
+   "role_zh": "布拉格表演艺术学院（AMU）研究者",
+   "based": "Prague, CZ",
+   "based_zh": "布拉格，捷克",
+   "bio": "Writes on performer training and developmental kinesiology at the Academy of Performing Arts in Prague.",
+   "bio_zh": "在布拉格表演艺术学院研究表演者训练与发展运动学。",
+   "why": "Brings the Prague school of developmental kinesiology into somatics, in dialogue with Body-Mind Centering.",
+   "why_zh": "把布拉格学派的发展运动学带入身心学，并与身心平衡技法（BMC）对话。",
+   "disciplines": [
+    "dance",
+    "somatics"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jeannette-ginslov",
+   "name": "Jeannette Ginslov",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Dance and media artist, researcher, Blekinge Institute of Technology",
+   "role_zh": "舞蹈与媒体艺术家、布莱金厄理工学院研究者",
+   "based": "Karlskrona, SE",
+   "based_zh": "卡尔斯克鲁纳，瑞典",
+   "bio": "Artist-researcher in screendance, augmented and virtual reality, whose doctoral project Deep Flow (2021) joined dance, biosensors and lived experience.",
+   "bio_zh": "从事影像舞蹈、增强现实与虚拟现实的艺术家兼研究者，博士项目 Deep Flow（2021）把舞蹈、生物传感器与亲身经验结合起来。",
+   "why": "Has followed since 2008 how somatic experience travels between dancing bodies, archives and screens.",
+   "why_zh": "自 2008 年以来，持续追踪身体经验如何在舞动的身体、档案与屏幕之间传递。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "links": {
+    "site": "https://www.jginslov.com/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "petra-kuppers",
+   "name": "Petra Kuppers",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Community performance artist, disability culture activist and professor, University of Michigan",
+   "role_zh": "社区表演艺术家、残障文化行动者、密歇根大学教授",
+   "based": "Ann Arbor, US",
+   "based_zh": "安娜堡，美国",
+   "bio": "Disability culture artist and scholar who leads the online sessions Starship Somatics and the virtual reality project Planting Disabled Futures.",
+   "bio_zh": "残障文化艺术家与学者，主持线上课程 Starship Somatics 与虚拟现实项目 Planting Disabled Futures。",
+   "why": "Builds somatics from disabled people's embodied ways of knowing, with access as part of the aesthetic.",
+   "why_zh": "从残障者的身体认知方式出发建构身心学，让无障碍成为美学的一部分。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "links": {
+    "site": "https://sites.google.com/view/petrakuppers/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "nathalie-s-fari",
+   "name": "Nathalie S. Fari",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Performance artist and researcher, University of Gothenburg",
+   "role_zh": "行为艺术家、哥德堡大学研究者",
+   "based": "Gothenburg, SE",
+   "based_zh": "哥德堡，瑞典",
+   "bio": "Performance artist, born in São Paulo, who runs the Body Mapping Lab, a programme of site-responsive embodied research.",
+   "bio_zh": "出生于圣保罗的行为艺术家，主持回应场地的具身研究项目 Body Mapping Lab。",
+   "why": "Turns body mapping from a drawing exercise into a way of sensing a place together.",
+   "why_zh": "把身体地图从一种绘画练习，变成一起感受一个地方的方法。",
+   "disciplines": [
+    "art",
+    "somatics"
+   ],
+   "links": {
+    "site": "https://www.bodymappinglab.com"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "mat-dalgleish",
+   "name": "Mat Dalgleish",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist-designer and Senior Lecturer in Game Audio and Technical Design, University of Staffordshire",
+   "role_zh": "艺术家、设计师，斯塔福德郡大学游戏音频与技术设计高级讲师",
+   "based": "Birmingham, UK",
+   "based_zh": "伯明翰，英国",
+   "bio": "Researcher, artist-designer and congenitally one-handed musician who works on audiovisual technology and accessibility.",
+   "bio_zh": "研究者、艺术家与设计师，先天单手的音乐人，工作围绕视听技术与无障碍展开。",
+   "why": "Uses the artist's own leg-length discrepancy as the starting point for simulated movement.",
+   "why_zh": "以艺术家自己的双腿长度差异作为模拟运动的出发点。",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "links": {
+    "site": "https://matd.space",
+    "github": "https://github.com/maetyu-d"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "harshadha-balasubramanian",
+   "name": "Harshadha Balasubramanian",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Anthropologist, Royal College of Art",
+   "role_zh": "人类学家，皇家艺术学院",
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "bio": "Anthropologist who researches the labour of making immersive media accessible, including long fieldwork with blind artists working in virtual reality.",
+   "bio_zh": "人类学家，研究让沉浸式媒体变得无障碍所需的劳动，曾与从事虚拟现实创作的盲人艺术家长期进行田野工作。",
+   "why": "Shows whose body virtual reality takes for granted, starting from the moments of entering and leaving it.",
+   "why_zh": "从进入与离开虚拟现实的时刻入手，揭示它默认的是谁的身体。",
+   "disciplines": [
+    "philosophy",
+    "hci"
+   ],
+   "links": {
+    "site": "https://www.rca.ac.uk/more/staff/harshadha-balasubramanian/"
+   },
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "mochamad-ilham--seblang-ritual-somatics",
+   "creator_ids": [
+    "mochamad-ilham",
+    "nurhadianty-rahayu"
+   ],
+   "title": "Embodying the ancestors: Seblang ritual and Indigenous somatic practice in Banyuwangi",
+   "year": 2026,
+   "field": "practices",
+   "sub": "dance-improvisation",
+   "also": [
+    "foundations",
+    "social"
+   ],
+   "modalities": [
+    "whole-soma",
+    "movement"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "body-politics"
+   ],
+   "kind": "paper",
+   "description": "A dance ethnography of Seblang, a trance ritual of Banyuwangi in East Java, read as an Indigenous somatic practice. The dancer's bodily knowledge is described as communal and spiritual, carried by relations with ancestors, music and the people taking part.",
+   "description_zh": "一项关于 Seblang 的舞蹈民族志。Seblang 是东爪哇外南梦的一种入神仪式，文章把它解读为原住民的身体修习：舞者的身体知识是社群的、精神性的，由祖先、音乐与在场众人的关系共同承载。",
+   "idea_en": "Feeling from within need not be private: a soma can be tuned by a community, its music and its dead.",
+   "idea_zh": "从内部感受不一定是私人的事：一个身体可以由社群、音乐与逝去的祖先共同调谐。",
+   "method": "Participant observation, interviews and movement analysis between 2023 and 2025, brought into dialogue with somatic and ritual theory to propose 'ritual somatics'.",
+   "method_zh": "2023 至 2025 年间的参与观察、访谈与动作分析，并与身心学和仪式理论对话，提出“仪式身心学”。",
+   "keywords": [
+    "Seblang",
+    "Banyuwangi",
+    "ritual somatics",
+    "trance",
+    "Indigenous somatics",
+    "dance ethnography"
+   ],
+   "source_url": "https://doi.org/10.1386/jdsp_00179_1",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Seblang_Olehsari.jpg/1280px-Seblang_Olehsari.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7f/Seblang_Bakungan_Banyuwangi.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00179_1",
+    "doi": "10.1386/jdsp_00179_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices (2026)",
+    "title": "Embodying the ancestors: Seblang ritual and Indigenous somatic practice in Banyuwangi"
+   }
+  },
+  {
+   "id": "marie-adamova--neuromuscular-load-performer-training",
+   "creator_ids": [
+    "marie-adamova"
+   ],
+   "title": "Neuromuscular load and performer training: Developmental kinesiology as a Czech contribution to somatic practice",
+   "year": 2026,
+   "field": "practices",
+   "sub": "movement-education",
+   "also": [
+    "care"
+   ],
+   "modalities": [
+    "muscle",
+    "posture-balance",
+    "movement"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "care-healing"
+   ],
+   "kind": "paper",
+   "description": "Performers carry both their own emotions and the ones they enact, and the article asks what this double load leaves in the muscles over a career. It presents developmental kinesiology, from the Prague school, as a somatic discipline through which that load can be felt and regulated.",
+   "description_zh": "表演者同时承载自己的情绪与所扮演的情绪，这篇文章追问：这种双重负荷在整个职业生涯中会在肌肉里留下什么。它把源自布拉格学派的发展运动学呈现为一门身心学科，让这种负荷可以被感受、被调节。",
+   "idea_en": "An acted emotion is still an emotion for the muscles, so training a performer includes learning to sense what a role leaves behind.",
+   "idea_zh": "对肌肉来说，演出来的情绪仍然是情绪；因此训练表演者，也包括学会察觉一个角色留下了什么。",
+   "method": "Conceptual article that places the Prague Myoskeletal School in dialogue with somatic scholarship, especially Body-Mind Centering.",
+   "method_zh": "理论文章，让布拉格肌骨学派与身心学研究（尤其是身心平衡技法 BMC）展开对话。",
+   "keywords": [
+    "developmental kinesiology",
+    "Prague Myoskeletal School",
+    "Body-Mind Centering",
+    "performer training",
+    "emotion"
+   ],
+   "source_url": "https://doi.org/10.1386/jdsp_00178_1",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00178_1",
+    "doi": "10.1386/jdsp_00178_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices (2026)",
+    "title": "Neuromuscular load and performer training: Developmental kinesiology as a Czech contribution to somatic practice"
+   }
+  },
+  {
+   "id": "jeannette-ginslov--through-the-body-beyond-the-screen",
+   "creator_ids": [
+    "jeannette-ginslov"
+   ],
+   "title": "Through the Body, Beyond the Screen: Drawing Us Together in MR Encounters",
+   "year": 2026,
+   "field": "movement",
+   "sub": "dance-tech",
+   "also": [
+    "machines-xr",
+    "social"
+   ],
+   "modalities": [
+    "movement",
+    "light-vision",
+    "touch"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "movement-expression",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "Jeannette Ginslov looks back over five mixed reality projects, from the augmented reality installation P(AR)ticipate (2014) to FLOWVR (2026). In FLOWVR, dance artists share a virtual drawing space: they scan their bodies, close their eyes inside the headset and draw from what they feel, then answer each other's lines by moving.",
+   "description_zh": "Jeannette Ginslov 回顾了自己的五个混合现实项目，从增强现实装置 P(AR)ticipate（2014）到 FLOWVR（2026）。在 FLOWVR 中，舞者共处一个虚拟绘画空间：先做身体扫描，在头显里闭上眼睛，依照身体的感觉作画，再用动作回应彼此的线条。",
+   "idea_en": "In VR a drawn line can be a trace of sensation that someone else walks into and answers with their own body.",
+   "idea_zh": "在虚拟现实里，一条画出的线可以是感觉的痕迹，另一个人能走进去，并用自己的身体作答。",
+   "method": "Artistic research across five projects; FLOWVR uses the multiplayer version of Open Brush with practices of attention, notation, the imaginal, embodied conversation and erasure.",
+   "method_zh": "横跨五个项目的艺术研究；FLOWVR 使用多人版 Open Brush，练习包括注意、记谱、想象、具身对话与擦除。",
+   "keywords": [
+    "FLOWVR",
+    "P(AR)ticipate",
+    "CATALYSTS: Somatic Resonance",
+    "Deep Focus in VR",
+    "VR drawing",
+    "Open Brush",
+    "screendance"
+   ],
+   "source_url": "https://www.lmaleidykla.lt/ojs/index.php/menotyra/article/view/7346",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://www.jginslov.com/uploads/2/1/9/5/21959466/8293152.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.6001/menotyra.2026.33.2.5",
+    "doi": "10.6001/menotyra.2026.33.2.5",
+    "arxiv": "",
+    "venue": "Menotyra 33(2), 2026",
+    "title": "Through the Body, Beyond the Screen: Drawing Us Together in MR Encounters"
+   }
+  },
+  {
+   "id": "petra-kuppers--starship-somatics-planting-disabled-futures",
+   "creator_ids": [
+    "petra-kuppers"
+   ],
+   "title": "Sounding New Worlds in Starship Somatics and Planting Disabled Futures: Listening and Immersion in Meditative Environments",
+   "year": 2026,
+   "field": "movement",
+   "sub": "somatic-art",
+   "also": [
+    "machines-xr",
+    "practices"
+   ],
+   "modalities": [
+    "voice-sound",
+    "whole-soma",
+    "light-vision"
+   ],
+   "lenses": [
+    "body-politics",
+    "attunement",
+    "more-than-human"
+   ],
+   "kind": "paper",
+   "description": "Petra Kuppers writes about sound in two projects: Starship Somatics, free weekly online dream journeys that began in the COVID-19 lockdown, and Planting Disabled Futures, a virtual tree world whose portals open onto videos and audio journeys made by disabled people with plants. Visitors can also take an audio-led path and find their way by echolocation pings.",
+   "description_zh": "Petra Kuppers 书写两个项目中的声音：Starship Somatics 是始于新冠封控期间、每周免费举行的线上梦之旅；Planting Disabled Futures 是一个虚拟的树的世界，其中的传送门通向残障者与植物共同创作的影像和声音旅程。参与者也可以选择以声音为主的路径，靠回声定位般的声响寻路。",
+   "idea_en": "Access can be a sensory composition: offer different ways in, and do not expect everyone to feel the same thing.",
+   "idea_zh": "无障碍可以是一种感官的编排：提供不同的进入方式，也不期待每个人感受到同样的东西。",
+   "method": "Arts-based research with ambient sound, improvised movement, writing and drawing; the VR world was designed with 3D artist Daniel Vincenz and subtitles all spoken word.",
+   "method_zh": "以艺术为本的研究，运用氛围声、即兴动作、书写与绘画；虚拟世界与 3D 艺术家 Daniel Vincenz 共同设计，所有语音都配有字幕。",
+   "keywords": [
+    "Starship Somatics",
+    "Planting Disabled Futures",
+    "disability culture",
+    "ambient sound",
+    "crip",
+    "virtual reality",
+    "access"
+   ],
+   "source_url": "https://www.criticalimprov.com/index.php/csieci/article/view/8882",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://just-tech.ssrc.org/wp-content/uploads/2025/03/IMG_5909-1000x750.jpg",
+    "https://just-tech.ssrc.org/wp-content/uploads/2025/03/flythrough-screen-shot-PDF-1024x569.png"
+   ],
+   "video": {
+    "url": "https://vimeo.com/1197543782"
+   },
+   "paper": {
+    "url": "https://doi.org/10.21083/csieci.v17i2.8882",
+    "doi": "10.21083/csieci.v17i2.8882",
+    "arxiv": "",
+    "venue": "Critical Studies in Improvisation 17(2), 2026",
+    "title": "Sounding New Worlds in Starship Somatics and Planting Disabled Futures: Listening and Immersion in Meditative Environments"
+   }
+  },
+  {
+   "id": "nathalie-s-fari--bodies-in-place",
+   "creator_ids": [
+    "nathalie-s-fari"
+   ],
+   "title": "Bodies in Place: From Mapping to Material Traces",
+   "year": 2026,
+   "field": "methods",
+   "sub": "material-exploration",
+   "also": [
+    "movement",
+    "social"
+   ],
+   "modalities": [
+    "touch",
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "attunement",
+    "intercorporeality"
+   ],
+   "kind": "method",
+   "description": "A week-long Body Mapping Lab with the artist collective Tonturisten in the German ceramics town of Höhr-Grenzhausen. Participants sensed and mapped the place with their bodies and with clay, then built a collective clay ground at the town's annual clay market that kept the marks of gestures and encounters.",
+   "description_zh": "在德国陶瓷小镇赫尔-格伦茨豪森，与艺术团体 Tonturisten 合作的为期一周的 Body Mapping Lab。参与者用身体和陶土感受并描绘这个地方，随后在小镇一年一度的陶土市集上共同铺出一片陶土地面，留下动作与相遇的痕迹。",
+   "idea_en": "Body mapping does not have to end on paper: a soft material can record how a group of bodies met a place.",
+   "idea_zh": "身体地图不必止于纸面：一种柔软的材料，可以记录一群身体如何与一个地方相遇。",
+   "method": "Fieldwork reflection on a one-week lab at the Institute for Ceramic and Glass Art, combining spatial mapping, embodied inquiry, documentation and a public intervention.",
+   "method_zh": "对在陶瓷与玻璃艺术学院（IKKG）举办的一周工作坊的田野反思，结合空间描绘、具身探究、记录与公共介入。",
+   "keywords": [
+    "Body Mapping Lab",
+    "clay",
+    "site-specific",
+    "Tonturisten",
+    "pedagogy",
+    "material traces"
+   ],
+   "source_url": "https://www.bodymappinglab.com",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1080/15411796.2026.2721971",
+    "doi": "10.1080/15411796.2026.2721971",
+    "arxiv": "",
+    "venue": "Teaching Artist Journal (2026)",
+    "title": "Bodies in Place: From Mapping to Material Traces"
+   }
+  },
+  {
+   "id": "mat-dalgleish--limp-freq",
+   "creator_ids": [
+    "mat-dalgleish"
+   ],
+   "title": "limp.freq",
+   "year": 2025,
+   "field": "machines-xr",
+   "sub": "ai-ml",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "posture-balance",
+    "light-vision"
+   ],
+   "lenses": [
+    "body-politics",
+    "first-person",
+    "estrangement"
+   ],
+   "kind": "artwork",
+   "description": "Browser-based simulations in which two kinds of bot leave trails as they move. Orange bots are symmetrical and efficient; green bots carry an asymmetry drawn from the artist's own leg-length discrepancy, so they tire, wander and avoid difficult ground, and end up mapping parts of the world the others miss.",
+   "description_zh": "一组在浏览器中运行的模拟，两种机器人边移动边留下轨迹。橙色机器人对称而高效；绿色机器人带有取自艺术家自身双腿长度差异的不对称，会疲倦、会绕行、会避开难走的地面，却因此描绘出橙色机器人错过的地方。",
+   "idea_en": "A limp is a way of knowing the ground: what an algorithm calls inefficiency can be a richer map.",
+   "idea_zh": "跛行也是一种认识地面的方式：算法所说的低效，可能是一张更丰富的地图。",
+   "method": "Generative simulations and still images made from their trails, with bots inspired by cybernetics and Grey Walter's 1949 tortoises; the 2026 Leonardo article reflects on the work.",
+   "method_zh": "生成式模拟与由其轨迹产生的静态图像，机器人的设计受控制论与 Grey Walter 1949 年的“乌龟”启发；2026 年的 Leonardo 文章对作品作了反思。",
+   "keywords": [
+    "limp.freq",
+    "leg-length discrepancy",
+    "disability",
+    "cybernetics",
+    "Modulor",
+    "CripTech",
+    "generative art"
+   ],
+   "source_url": "https://leonardo.info/criptech/slow-ai/limp-freq",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [
+    "Slow AI, Leonardo CripTech AI Lab (virtual exhibition, 2025)"
+   ],
+   "images": [
+    "https://leonardo.info/d10/sites/default/files/styles/wide/public/2025-11/limp-freq-1.jpg?itok=u_iZOLvc",
+    "https://leonardo.info/d10/sites/default/files/styles/wide/public/inline-images/leonardo.info_slow-ai_limp-freq_simulation-3.png?itok=nYqOVIaq"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1162/leon.a.2805",
+    "doi": "10.1162/leon.a.2805",
+    "arxiv": "",
+    "venue": "Leonardo (2026)",
+    "title": "limp.freq: Rerouting Cybernetic Space Through Disability"
+   }
+  },
+  {
+   "id": "harshadha-balasubramanian--anti-ableist-ethnography-vr",
+   "creator_ids": [
+    "harshadha-balasubramanian"
+   ],
+   "title": "Towards an Anti-Ableist Ethnography of Virtual Reality: Reconceptualizing Onboarding and Offboarding Practices in Location-Based Experiences",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "xr-virtual-body",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "whole-soma",
+    "new-senses"
+   ],
+   "lenses": [
+    "body-politics",
+    "estrangement"
+   ],
+   "kind": "paper",
+   "description": "The paper looks at onboarding and offboarding in location-based virtual reality: the moments when a visitor is helped into an experience and out of it again. It treats them as places where assumptions about which bodies can be immersed come to the surface.",
+   "description_zh": "这篇论文关注线下虚拟现实体验中的“进入”与“离开”环节，也就是工作人员协助观众进入体验、再从中出来的时刻，并把它们看作显露“谁的身体可以沉浸”这一预设的地方。",
+   "idea_en": "Immersion is never seamless; the work of getting a body in and out of a headset shows whom the design had in mind.",
+   "idea_zh": "沉浸从来不是无缝的；让一个身体进入和离开头显所花的功夫，显示出设计心里想的是谁。",
+   "method": "Critical reading of scholarship on onboarding and offboarding through Critical Disability Studies and Critical XR Studies.",
+   "method_zh": "以批判残障研究与批判扩展现实研究为视角，对关于“进入”与“离开”环节的已有研究进行批判性解读。",
+   "keywords": [
+    "ableism",
+    "onboarding",
+    "offboarding",
+    "immersion",
+    "critical disability studies",
+    "ethnography"
+   ],
+   "source_url": "https://doi.org/10.1162/pres.a.450",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1162/pres.a.450",
+    "doi": "10.1162/pres.a.450",
+    "arxiv": "",
+    "venue": "PRESENCE: Virtual and Augmented Reality (2026)",
+    "title": "Towards an Anti-Ableist Ethnography of Virtual Reality: Reconceptualizing Onboarding and Offboarding Practices in Location-Based Experiences"
+   }
+  },
+  {
+   "id": "whitefeather-hunter--finding-the-clitoris-in-the-lab",
+   "creator_ids": [
+    "whitefeather-hunter"
+   ],
+   "title": "Finding the clitoris in the lab: witchcraft, pleasure, corruption, and technoscience",
+   "year": 2026,
+   "field": "intimate",
+   "sub": "pleasure",
+   "also": [
+    "augmented"
+   ],
+   "modalities": [
+    "intimate-body",
+    "touch"
+   ],
+   "lenses": [
+    "body-politics",
+    "pleasure-play"
+   ],
+   "kind": "paper",
+   "description": "Writing from a practice between feminist witchcraft and bioart, WhiteFeather Hunter argues that biotechnology has erased two things: feminine and queer erotic pleasure, and the people whose embodied knowledge made other kinds of inquiry possible. Menstrual fluid and pleasure are treated as disruptive technologies in the lab.",
+   "description_zh": "WhiteFeather Hunter 从女性主义巫术与生物艺术之间的实践出发，指出生物技术抹去了两样东西：女性与酷儿的情欲愉悦，以及那些以身体知识开启另类探究的人。在这里，经血与愉悦被当作实验室里具有扰动力的技术。",
+   "idea_en": "Wetness, sensation and pleasure are ways of knowing; a lab that screens them out also decides whose body counts.",
+   "idea_zh": "湿润、感觉与愉悦都是认识的方式；把它们排除在外的实验室，也在决定谁的身体算数。",
+   "method": "Practice-based essay that traces the pattern from witchcraft histories and early alchemy to present-day technoscience.",
+   "method_zh": "以实践为基础的文章，从巫术史与早期炼金术一路追溯到当代技术科学。",
+   "keywords": [
+    "bioart",
+    "feminist witchcraft",
+    "menstrual fluid",
+    "clitoris",
+    "authorship",
+    "technoscience"
+   ],
+   "source_url": "https://doi.org/10.1080/09589236.2026.2783368",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1080/09589236.2026.2783368",
+    "doi": "10.1080/09589236.2026.2783368",
+    "arxiv": "",
+    "venue": "Journal of Gender Studies (2026)",
+    "title": "Finding the clitoris in the lab: witchcraft, pleasure, corruption, and technoscience"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "Li, Lu, Liu et al. — Somnium: Sleep–Emotion Co-Regulation Through Wearable Music Neurofeedback (IJHCI, Dec 2026)",
+   "why": "Eight-week home trial of adaptive bedtime music for anxiety-related insomnia; clinical outcomes, little on felt experience.",
+   "link": "https://doi.org/10.1080/10447318.2026.2774663",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Hannah Taylor — Unruly Periods: Reproductive Temporalities and the Rhetorics of Menstruation (Penn State University Press)",
+   "why": "Menstrual education, product design and digital health read through time, queer and disability perspectives. DOI registered in December 2026; release date not verified. Add when published.",
+   "link": "https://doi.org/10.5325/b.20279944",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Sancho-Andrés, Rosa Napal, Chao Fernández — Experiential Ontology of Musicality of Movement Approach (International Journal of Instruction)",
+   "why": "Phenomenological study of Virág Dezsö's movement training for musicians; one interview. Look for Dezsö's own material on the method.",
+   "link": "https://doi.org/10.29333/iji.2027.20117a",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Dirk Marivoet — An organisational grammar of embodied participation (Body, Movement and Dance in Psychotherapy, Dec 2026)",
+   "why": "Eight dynamics for describing embodied organisation in dance movement psychotherapy; conceptual, tied to a trademarked framework.",
+   "link": "https://doi.org/10.1080/17432979.2026.2777442",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Bonev & Erkut — Pose Poet (alphaXiv, Dec 2026)",
+   "why": "Body posture drives generated poetry; body mostly as input, small exploratory study.",
+   "link": "https://doi.org/10.83249/jszp-wb92",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Larocque, Zimmermann, Sirost, Andrieu — Cosmic sport: a holistic paradigm from body ecology (Sport, Ethics and Philosophy, Dec 2026)",
+   "why": "Introduction to a special issue on sport as attunement with elements and other beings; check the eight articles for somatic ones.",
+   "link": "https://doi.org/10.1080/17511321.2026.2780289",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Anne Eva Kristina Isaksson — Between Bodies: Autobiographical Film and Counter-Temporality (PhD, University of East London, 2026)",
+   "why": "Experimental autobiographical films (Waterways, Breathless, Between Bodies) that register lived experience through the body; film media not checked.",
+   "link": "https://doi.org/10.15123/b4vp-3j69",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Gili Hammer — Disability as Method and Lived Experience in the Performing Arts (Oxford University Press, Dec 2026)",
+   "why": "Annotated bibliography on bodymind difference as method in dance and performance; a reading list rather than a work.",
+   "link": "https://doi.org/10.1093/9780197858318.003.0024",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

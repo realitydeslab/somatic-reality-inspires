@@ -17537,5 +17537,128 @@
   "year": 2026,
   "venue": "Linköping Studies in Arts and Sciences",
   "url": "https://doi.org/10.3384/9789181186307"
+ },
+ "img:https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Seblang_Olehsari.jpg/1280px-Seblang_Olehsari.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Seblang_Olehsari.jpg/1280px-Seblang_Olehsari.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://upload.wikimedia.org/wikipedia/commons/7/7f/Seblang_Bakungan_Banyuwangi.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Seblang_Bakungan_Banyuwangi.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.1386/jdsp_00179_1": {
+  "doi": "10.1386/jdsp_00179_1",
+  "ok": true,
+  "type": "doi",
+  "title": "Embodying the ancestors: Seblang ritual and Indigenous somatic practice in Banyuwangi",
+  "year": 2026,
+  "venue": "Journal of Dance &amp; Somatic Practices",
+  "url": "https://doi.org/10.1386/jdsp_00179_1"
+ },
+ "doi:10.1386/jdsp_00178_1": {
+  "doi": "10.1386/jdsp_00178_1",
+  "ok": true,
+  "type": "doi",
+  "title": "Neuromuscular load and performer training: Developmental kinesiology as a Czech contribution to somatic practice",
+  "year": 2026,
+  "venue": "Journal of Dance &amp; Somatic Practices",
+  "url": "https://doi.org/10.1386/jdsp_00178_1"
+ },
+ "img:https://www.jginslov.com/uploads/2/1/9/5/21959466/8293152.jpg": {
+  "url": "https://www.jginslov.com/uploads/2/1/9/5/21959466/8293152.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.6001/menotyra.2026.33.2.5": {
+  "doi": "10.6001/menotyra.2026.33.2.5",
+  "ok": true,
+  "type": "doi",
+  "title": "Through the Body, Beyond the Screen: Drawing Us Together in MR Encounters",
+  "year": 2026,
+  "venue": "Menotyra",
+  "url": "https://doi.org/10.6001/menotyra.2026.33.2.5"
+ },
+ "video:vimeo:1197543782": {
+  "url": "https://vimeo.com/1197543782",
+  "ok": true,
+  "platform": "vimeo",
+  "id": "1197543782",
+  "embeddable": true,
+  "title": "Planting Disabled Futures sample reel with two portals",
+  "thumbnail": "https://i.vimeocdn.com/video/2163914214-b1c1652280f8dd4eccb6591b24a87d281a4c8b8f891c3e1e425e281e53d50488-d?f=webp&region=us"
+ },
+ "img:https://just-tech.ssrc.org/wp-content/uploads/2025/03/IMG_5909-1000x750.jpg": {
+  "url": "https://just-tech.ssrc.org/wp-content/uploads/2025/03/IMG_5909-1000x750.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://just-tech.ssrc.org/wp-content/uploads/2025/03/flythrough-screen-shot-PDF-1024x569.png": {
+  "url": "https://just-tech.ssrc.org/wp-content/uploads/2025/03/flythrough-screen-shot-PDF-1024x569.png",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.21083/csieci.v17i2.8882": {
+  "doi": "10.21083/csieci.v17i2.8882",
+  "ok": true,
+  "type": "doi",
+  "title": "Sounding New Worlds in Starship Somatics and Planting Disabled Futures: Listening and Immersion in Meditative Environments",
+  "year": 2026,
+  "venue": "Critical Studies in Improvisation / Études critiques en improvisation",
+  "url": "https://doi.org/10.21083/csieci.v17i2.8882"
+ },
+ "doi:10.1080/15411796.2026.2721971": {
+  "doi": "10.1080/15411796.2026.2721971",
+  "ok": true,
+  "type": "doi",
+  "title": "Bodies in Place: From Mapping to Material Traces",
+  "year": 2026,
+  "venue": "Teaching Artist Journal",
+  "url": "https://doi.org/10.1080/15411796.2026.2721971"
+ },
+ "img:https://leonardo.info/d10/sites/default/files/styles/wide/public/2025-11/limp-freq-1.jpg?itok=u_iZOLvc": {
+  "url": "https://leonardo.info/d10/sites/default/files/styles/wide/public/2025-11/limp-freq-1.jpg?itok=u_iZOLvc",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "img:https://leonardo.info/d10/sites/default/files/styles/wide/public/inline-images/leonardo.info_slow-ai_limp-freq_simulation-3.png?itok=nYqOVIaq": {
+  "url": "https://leonardo.info/d10/sites/default/files/styles/wide/public/inline-images/leonardo.info_slow-ai_limp-freq_simulation-3.png?itok=nYqOVIaq",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ "doi:10.1162/leon.a.2805": {
+  "doi": "10.1162/leon.a.2805",
+  "ok": true,
+  "type": "doi",
+  "title": "limp.freq\n                    : Rerouting Cybernetic Space Through Disability",
+  "year": 2026,
+  "venue": "Leonardo",
+  "url": "https://doi.org/10.1162/leon.a.2805"
+ },
+ "doi:10.1162/pres.a.450": {
+  "doi": "10.1162/pres.a.450",
+  "ok": true,
+  "type": "doi",
+  "title": "Towards an Anti-Ableist Ethnography of Virtual Reality: Reconceptualizing Onboarding and Offboarding Practices in Location-Based Experiences",
+  "year": 2026,
+  "venue": "PRESENCE: Virtual and Augmented Reality",
+  "url": "https://doi.org/10.1162/pres.a.450"
+ },
+ "doi:10.1080/09589236.2026.2783368": {
+  "doi": "10.1080/09589236.2026.2783368",
+  "ok": true,
+  "type": "doi",
+  "title": "Finding the clitoris in the lab: witchcraft, pleasure, corruption, and technoscience",
+  "year": 2026,
+  "venue": "Journal of Gender Studies",
+  "url": "https://doi.org/10.1080/09589236.2026.2783368"
  }
 }
