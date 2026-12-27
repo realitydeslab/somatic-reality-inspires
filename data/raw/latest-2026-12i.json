@@ -1,0 +1,963 @@
+{
+ "batch": "latest-2026-12i",
+ "creators": [
+  {
+   "id": "anna-anderegg",
+   "name": "Anna Anderegg",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Choreographer",
+   "role_zh": "编舞家",
+   "based": "Biel/Bienne, CH",
+   "based_zh": "比尔，瑞士",
+   "bio": "Swiss choreographer whose performances move between dance, video, sound and architecture-like settings.",
+   "bio_zh": "瑞士编舞家，作品游走于舞蹈、影像、声音与空间装置之间。",
+   "why": "Stages the body as a habitat shared with microbes, fungi and cells, together with scientists.",
+   "why_zh": "与科学家合作，把身体搬上舞台，呈现为与微生物、真菌和细胞共享的栖息地。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "emanuela-corti",
+   "name": "Emanuela Corti",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Designer and researcher, Industrial Design Department, Xi'an Jiaotong-Liverpool University",
+   "role_zh": "西交利物浦大学工业设计系设计师、研究者",
+   "based": "Suzhou, CN",
+   "based_zh": "苏州，中国",
+   "bio": "Designer working on wearables and interactive textiles at Xi'an Jiaotong-Liverpool University.",
+   "bio_zh": "西交利物浦大学的设计师，从事可穿戴与交互纺织品设计。",
+   "why": "Co-designed a vest that returns a drawn body map to the wearer as pressure.",
+   "why_zh": "参与设计了一件背心，把画出来的身体地图以压力的形式还给穿着者。",
+   "disciplines": [
+    "design"
+   ],
+   "links": {},
+   "connected_to": [
+    "martijn-ten-bhomer"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "martijn-ten-bhomer",
+   "name": "Martijn ten Bhömer",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Design researcher, University of Macau",
+   "role_zh": "澳门大学设计研究者",
+   "based": "Macau, CN",
+   "based_zh": "澳门，中国",
+   "bio": "Design researcher known for smart textiles and close-to-body interaction.",
+   "bio_zh": "以智能纺织品与贴身交互研究著称的设计研究者。",
+   "why": "Works on garments that act on the body as well as sense it.",
+   "why_zh": "研究既能感知身体、也能作用于身体的衣物。",
+   "disciplines": [
+    "design",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [
+    "emanuela-corti"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yin-chang",
+   "name": "Yin Chang",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Designer and researcher, Shanghai Jian Qiao University",
+   "role_zh": "上海建桥大学设计师、研究者",
+   "based": "Shanghai, CN",
+   "based_zh": "上海，中国",
+   "bio": "Designer of interactive jewellery that simulates bodily conditions.",
+   "bio_zh": "设计能模拟身体状况的交互首饰。",
+   "why": "Uses wearable simulation to let others feel a stigmatised condition.",
+   "why_zh": "用可穿戴模拟让他人感受一种被污名化的身体状况。",
+   "disciplines": [
+    "design"
+   ],
+   "links": {},
+   "connected_to": [
+    "mengyao-guo"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "anastasia-nikolova",
+   "name": "Anastasia Nikolova",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Designer, The Hong Kong University of Science and Technology (Guangzhou)",
+   "role_zh": "香港科技大学（广州）设计师",
+   "based": "Guangzhou, CN",
+   "based_zh": "广州，中国",
+   "bio": "Designer who makes and wears expressive soft wearables.",
+   "bio_zh": "亲手制作并穿着表现性软性可穿戴作品的设计师。",
+   "why": "Wears the body's anatomy outside as a design inquiry.",
+   "why_zh": "把身体的解剖结构穿在外面，作为一种设计探究。",
+   "disciplines": [
+    "design"
+   ],
+   "links": {},
+   "connected_to": [
+    "margaret-minsky"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "margaret-minsky",
+   "name": "Margaret Minsky",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, The Hong Kong University of Science and Technology (Guangzhou)",
+   "role_zh": "香港科技大学（广州）研究者",
+   "based": "Guangzhou, CN",
+   "based_zh": "广州，中国",
+   "bio": "Researcher known for early work on computational haptics, now working on wearables and embodied interaction.",
+   "bio_zh": "以早期计算触觉研究著称，现从事可穿戴与具身交互研究。",
+   "why": "Links the history of haptics with present-day soft wearables.",
+   "why_zh": "把触觉技术的历史与当下的软性可穿戴连接起来。",
+   "disciplines": [
+    "hci",
+    "engineering"
+   ],
+   "links": {},
+   "connected_to": [
+    "anastasia-nikolova"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "grace-grothaus",
+   "name": "Grace Grothaus",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and researcher, York University",
+   "role_zh": "约克大学艺术家、研究者",
+   "based": "Toronto, CA",
+   "based_zh": "多伦多，加拿大",
+   "bio": "Artist who builds wearables and installations about environmental sensing; leads We Are Air Aware.",
+   "bio_zh": "创作环境感知主题可穿戴与装置的艺术家，主持 We Are Air Aware 项目。",
+   "why": "Puts air pollution on the chest, in the rhythm of breathing.",
+   "why_zh": "把空气污染以呼吸的节奏呈现在胸前。",
+   "disciplines": [
+    "art",
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "maya-idil-soylu",
+   "name": "Maya İdil Soylu",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Designer, Bilkent University",
+   "role_zh": "毕尔肯大学设计师",
+   "based": "Ankara, TR",
+   "based_zh": "安卡拉，土耳其",
+   "bio": "Designer at Bilkent University who makes sensing jewellery.",
+   "bio_zh": "毕尔肯大学的设计师，制作具有传感功能的首饰。",
+   "why": "Senses the face without claiming to read emotion from it.",
+   "why_zh": "感知面部，却不声称能从中读出情绪。",
+   "disciplines": [
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yixuan-wang-nankai",
+   "name": "Yixuan Wang",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, College of Software, Nankai University",
+   "role_zh": "南开大学软件学院研究者",
+   "based": "Tianjin, CN",
+   "based_zh": "天津，中国",
+   "bio": "Researcher at Nankai University working on interactive tools for expressing pain.",
+   "bio_zh": "南开大学研究者，研究帮助表达疼痛的交互工具。",
+   "why": "Treats menstrual pain as something to author, not to score.",
+   "why_zh": "把经期疼痛当作可以书写的经验，而不是一个分数。",
+   "disciplines": [
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "yuan-feng",
+   "name": "Yuan Feng",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Designer, China Academy of Art",
+   "role_zh": "中国美术学院设计师",
+   "based": "Hangzhou, CN",
+   "based_zh": "杭州，中国",
+   "bio": "Designer at the China Academy of Art working with breath and extended reality.",
+   "bio_zh": "中国美术学院的设计师，以呼吸与扩展现实进行创作。",
+   "why": "Makes seeing a virtual space depend on breathing out.",
+   "why_zh": "让看见虚拟空间这件事取决于呼气。",
+   "disciplines": [
+    "design",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tongxin-sun",
+   "name": "Tongxin Sun",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, The Future Laboratory, Tsinghua University",
+   "role_zh": "清华大学未来实验室研究者",
+   "based": "Beijing, CN",
+   "based_zh": "北京，中国",
+   "bio": "Researcher at Tsinghua University designing musical and tangible experiences with older adults.",
+   "bio_zh": "清华大学研究者，与老年人共同设计音乐与实体交互体验。",
+   "why": "Treats older people as musicians rather than listeners.",
+   "why_zh": "把老年人当作演奏者，而不只是听众。",
+   "disciplines": [
+    "design",
+    "hci"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "chang-shu",
+   "name": "Chang Shu",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Creative Computing Institute, University of the Arts London",
+   "role_zh": "伦敦艺术大学创意计算学院研究者",
+   "based": "London, GB",
+   "based_zh": "伦敦，英国",
+   "bio": "Researcher who brings theatre exercises into the design of robot movement.",
+   "bio_zh": "把戏剧练习带入机器人动作设计的研究者。",
+   "why": "Gives robot designers without dance training a bodily way in.",
+   "why_zh": "为没有舞蹈训练的机器人设计师提供一条身体的入口。",
+   "disciplines": [
+    "hci",
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "laurah-klepinger",
+   "name": "Laurah E. Klepinger",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Scholar, Utica University",
+   "role_zh": "尤蒂卡大学学者",
+   "based": "Utica, US",
+   "based_zh": "尤蒂卡，美国",
+   "bio": "Scholar of yoga, gender and embodiment.",
+   "bio_zh": "研究瑜伽、性别与具身的学者。",
+   "why": "Reads a decade of critical yoga studies for how bodies resist and repair.",
+   "why_zh": "从十年的批判瑜伽研究中解读身体如何抵抗与修复。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [
+    "chloe-diamond-lenow"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "chloe-diamond-lenow",
+   "name": "Chloe Diamond-Lenow",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Scholar, SUNY Oneonta",
+   "role_zh": "纽约州立大学奥尼昂塔分校学者",
+   "based": "Oneonta, US",
+   "based_zh": "奥尼昂塔，美国",
+   "bio": "Feminist and queer studies scholar.",
+   "bio_zh": "女性主义与酷儿研究学者。",
+   "why": "Brings queer reparative reading to embodied practice.",
+   "why_zh": "把酷儿的修复性阅读带入具身修习。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [
+    "laurah-klepinger"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "karolina-zyniewicz",
+   "name": "Karolina Żyniewicz",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and researcher",
+   "role_zh": "艺术家、研究者",
+   "based": "Berlin, DE",
+   "based_zh": "柏林，德国",
+   "bio": "Artist and researcher who works in biology laboratories, often with the artist's own body as material.",
+   "bio_zh": "在生物实验室中创作的艺术家与研究者，常以自己的身体为材料。",
+   "why": "Follows cells taken from the artist's body from flesh to data and back.",
+   "why_zh": "追踪取自艺术家身体的细胞，从血肉到数据，再回到身体。",
+   "disciplines": [
+    "art",
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "anna-anderegg--porous-matter",
+   "creator_ids": [
+    "anna-anderegg"
+   ],
+   "title": "POROUS MATTER",
+   "year": 2025,
+   "field": "machines-xr",
+   "sub": "more-than-human",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "whole-soma",
+    "movement",
+    "light-vision"
+   ],
+   "lenses": [
+    "more-than-human",
+    "estrangement",
+    "movement-expression"
+   ],
+   "kind": "performance",
+   "description": "An immersive dance performance that treats the body as an ecosystem of microbes, fungi and cell colonies. Four performers move among mirrors, screens and sound; their images multiply, fragment and shift between solid and fluid while visitors walk around the space.",
+   "description_zh": "一场沉浸式舞蹈表演，把身体看作由微生物、真菌与细胞群落组成的生态系统。四位表演者在镜子、屏幕与声音之间移动，身影不断增殖、碎裂，在固态与流态之间摆荡；观众可以在空间里自由走动。",
+   "idea_en": "The body you feel as one is already a crowd, and dance can make that company perceptible.",
+   "idea_zh": "你感觉为“一个”的身体，其实早已是一群生命；舞蹈能让这些同伴变得可感。",
+   "method": "Choreography developed with University of Zurich researchers, staged with video, mirrors, sound design by Marco Barotti and a walk-around setting.",
+   "method_zh": "与苏黎世大学的研究者共同发展编舞，结合影像、镜面、Marco Barotti 的声音设计与可走动的观演空间。",
+   "keywords": [
+    "microbiome",
+    "dance",
+    "more-than-human",
+    "mirrors",
+    "art and science"
+   ],
+   "source_url": "https://theaterspektakel.ch/en/program26/production/anna-anderegg-porous-matter",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [
+    "Kunsthaus Biel, December 2025 (premiere)",
+    "Zürcher Theater Spektakel, August 2026",
+    "Science Gallery Bengaluru, December 2026",
+    "Serendipity Arts Festival, December 2026"
+   ],
+   "images": [
+    "https://theaterspektakel.ch/fileadmin/user_upload/Festival_2026/Bilder_Programmzeitung/Hauptprogramm__Pourous_Matter__B236mm__o_ansetzen.jpg"
+   ]
+  },
+  {
+   "id": "emanuela-corti--artclue",
+   "creator_ids": [
+    "emanuela-corti",
+    "martijn-ten-bhomer"
+   ],
+   "title": "ArtClue: A Pneumatic Wearable for Embodied Art Therapy",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "actuation",
+   "also": [
+    "methods",
+    "care"
+   ],
+   "modalities": [
+    "touch",
+    "shape-change",
+    "pain-interoception"
+   ],
+   "lenses": [
+    "touching-back",
+    "first-person",
+    "care-healing"
+   ],
+   "kind": "prototype",
+   "description": "You tell a chat agent how your body feels, draw the sensation on a body outline, and a soft inflatable vest answers with pressure on the shoulder or lower back you just mapped. Soreness, itch and pain each have their own pattern, and the brush colour sets its rhythm.",
+   "description_zh": "你先向对话代理描述身体的感受，再把它画在人形轮廓上；一件柔软的充气背心随即在你刚刚标出的肩部或下背部施加压力。酸、痒、痛各有不同的充气模式，画笔颜色则决定节奏。",
+   "idea_en": "A body map need not stay on paper: hand the drawn feeling back as touch, and attention returns to where it came from.",
+   "idea_zh": "身体地图不必停留在纸上：把画出的感受以触碰还给身体，注意力便回到它出发的地方。",
+   "method": "Web body-mapping canvas, a large language model that sorts descriptions into three sensations, and six groups of TPU airbags in a vest; presented as an experimental probe without a therapeutic claim.",
+   "method_zh": "由网页身体地图画布、把描述归为三类感觉的大语言模型，以及背心中的六组 TPU 气囊组成；作者将其定位为实验性探针，不宣称疗效。",
+   "keywords": [
+    "body mapping",
+    "pneumatic vest",
+    "interoception",
+    "art therapy",
+    "LLM"
+   ],
+   "source_url": "https://doi.org/10.1145/3798063.3838831",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3838831",
+    "doi": "10.1145/3798063.3838831",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "ArtClue: A Pneumatic Wearable for Embodied Art Therapy"
+   }
+  },
+  {
+   "id": "yin-chang--swear-plus",
+   "creator_ids": [
+    "yin-chang",
+    "mengyao-guo"
+   ],
+   "title": "SWEAR+: Sensing Wearable for Emotional Affective Response - Embodied Empathy for Hyperhidrosis through Bioinspired Multimodal Interaction",
+   "year": 2026,
+   "field": "care",
+   "sub": "stress-mental-health",
+   "also": [
+    "social"
+   ],
+   "modalities": [
+    "heat",
+    "skin-arousal"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "affective-loop",
+    "care-healing"
+   ],
+   "kind": "prototype",
+   "description": "A piece of wearable jewellery that lets people without hyperhidrosis feel something of living with excessive sweating. As it recognises the wearer's emotion, a heat-responsive fluid actuator produces the physical sensation of sweating.",
+   "description_zh": "一件可穿戴首饰，让没有多汗症的人体会到过度出汗的生活。它识别穿着者的情绪，并由热响应的流体装置产生出汗般的身体感觉。",
+   "idea_en": "Some conditions are misunderstood because others have never felt them; a simulation on the skin can open that conversation.",
+   "idea_zh": "有些状况之所以被误解，是因为旁人从未感受过；皮肤上的模拟可以打开这场对话。",
+   "method": "Real-time emotion recognition coupled to a thermally responsive fluidic actuator; tried by six people: patients, their close acquaintances and people new to the condition.",
+   "method_zh": "把实时情绪识别与热响应流体执行器相连；由六人试用，包括患者、患者的亲近者以及不了解该病的人。",
+   "keywords": [
+    "hyperhidrosis",
+    "jewellery",
+    "empathy",
+    "sweat",
+    "thermal actuation"
+   ],
+   "source_url": "https://doi.org/10.1145/3798063.3837265",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3837265",
+    "doi": "10.1145/3798063.3837265",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "SWEAR+: Sensing Wearable for Emotional Affective Response - Embodied Empathy for Hyperhidrosis through Bioinspired Multimodal Interaction"
+   }
+  },
+  {
+   "id": "anastasia-nikolova--the-visible-invisible",
+   "creator_ids": [
+    "anastasia-nikolova",
+    "margaret-minsky"
+   ],
+   "title": "The Visible Invisible: A PPG-Informed Soft Wearable for Expressive Body-Signal Display",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "garments",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "heartbeat",
+    "breath",
+    "light-vision"
+   ],
+   "lenses": [
+    "body-data",
+    "first-person",
+    "estrangement"
+   ],
+   "kind": "prototype",
+   "description": "A garment that turns the body inside out: dense anatomical embroidery, 3D-printed ribs and spine, and red and blue lights under the fabric that move like oxygenated blood. The designer wears it, and a finger sensor lets the pulse signal time the light.",
+   "description_zh": "一件把身体“由内翻到外”的衣物：密集的解剖刺绣、3D 打印的肋骨与脊柱，以及织物下像含氧血液一样流动的红蓝灯光。设计师亲自穿着它，指尖传感器让脉搏信号决定灯光的节拍。",
+   "idea_en": "Showing the body's inside can be expression rather than readout: an anatomical picture that keeps your time.",
+   "idea_zh": "展示身体内部可以是表达，而不是读数：一幅跟随你节拍的解剖图。",
+   "method": "Finger-worn PPG sensor and wrist-worn microcontroller; changes in the signal act as a breath-related cue for LED patterns beneath embroidered fabric. Reflected on through fabrication and a demo fair.",
+   "method_zh": "指戴式 PPG 传感器与腕戴微控制器；信号变化作为与呼吸相关的提示，驱动刺绣织物下的 LED 图案。作者通过制作过程与一次校内展示活动进行反思。",
+   "keywords": [
+    "PPG",
+    "embroidery",
+    "anatomy",
+    "wearable",
+    "LED"
+   ],
+   "source_url": "https://doi.org/10.1145/3798063.3839216",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3839216",
+    "doi": "10.1145/3798063.3839216",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "The Visible Invisible: A PPG-Informed Soft Wearable for Expressive Body-Signal Display"
+   }
+  },
+  {
+   "id": "grace-grothaus--atmospheres-01",
+   "creator_ids": [
+    "grace-grothaus"
+   ],
+   "title": "AtmoSpheres 01",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "garments",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "breath",
+    "light-vision"
+   ],
+   "lenses": [
+    "more-than-human",
+    "extended-body",
+    "body-politics"
+   ],
+   "kind": "artwork",
+   "description": "A garment with illuminated lungs on the chest that breathe with the city's air. In clean air they pulse slowly in green; near heavy black carbon pollution they gasp quickly in purple.",
+   "description_zh": "一件胸前带有发光双肺的衣物，与城市的空气一同呼吸。空气洁净时，它以绿色缓缓起伏；靠近严重的黑碳污染时，则变成紫色的急促喘息。",
+   "idea_en": "Air quality is a number until it breathes; worn on the chest, the city's air is seen as part of the body.",
+   "idea_zh": "空气质量在开始“呼吸”之前只是一个数字；穿在胸前，城市的空气便被看作身体的一部分。",
+   "method": "An optical particulate sensor drives flexible LED strips in 3D-printed fabric, with colour and pulse speed mapped to air quality thresholds; built for daylight and outdoor wear.",
+   "method_zh": "光学颗粒物传感器驱动 3D 打印织物中的柔性 LED 灯带，颜色与脉动速度对应空气质量阈值；适合日光下的户外穿着。",
+   "keywords": [
+    "air pollution",
+    "black carbon",
+    "lungs",
+    "smart garment",
+    "civic sensing"
+   ],
+   "source_url": "https://www.yorku.ca/yfile/2026/09/11/york-led-project-makes-invisible-pollution-visible/",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://www.yorku.ca/yfile/wp-content/uploads/sites/889/2025/04/Close-up-MyAirWear-prototype-1024x683.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3838823",
+    "doi": "10.1145/3798063.3838823",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "AtmoSpheres 01 Smart Garment: Breath as Interface for Understanding Urban Air Quality"
+   }
+  },
+  {
+   "id": "maya-idil-soylu--the-unsaid",
+   "creator_ids": [
+    "maya-idil-soylu"
+   ],
+   "title": "The Unsaid: Toward Embodied Perception Through Capacitive Face Jewelry",
+   "year": 2026,
+   "field": "affect",
+   "sub": "body-data",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "muscle",
+    "light-vision"
+   ],
+   "lenses": [
+    "body-data",
+    "attunement",
+    "estrangement"
+   ],
+   "kind": "prototype",
+   "description": "Face jewellery worn like a pair of glasses, touching the brow and cheeks at four points. As the face moves, mostly without the wearer noticing, the piece shows that activity as a shifting field of colour on an abstract head.",
+   "description_zh": "一件像眼镜一样佩戴的面部首饰，在眉部与脸颊有四个接触点。面部的活动大多不为佩戴者察觉，作品把它呈现为一个抽象头像上不断变化的色彩。",
+   "idea_en": "Your face is always doing something; you can be shown that movement without being told what you feel.",
+   "idea_zh": "你的脸一直在动；让你看见这些动作，并不需要告诉你“你在感受什么”。",
+   "method": "3D-printed frame with four conductive contacts that register capacitive change; the piece deliberately makes no emotion inference.",
+   "method_zh": "3D 打印框架上的四个导电触点记录电容变化；作品刻意不做情绪推断。",
+   "keywords": [
+    "face",
+    "jewellery",
+    "capacitive sensing",
+    "facial movement",
+    "affective computing critique"
+   ],
+   "source_url": "https://doi.org/10.1145/3798063.3838837",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3838837",
+    "doi": "10.1145/3798063.3838837",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "The Unsaid: Toward Embodied Perception Through Capacitive Face Jewelry"
+   }
+  },
+  {
+   "id": "yixuan-wang-nankai--painscape",
+   "creator_ids": [
+    "yixuan-wang-nankai"
+   ],
+   "title": "PainScape: Embodied Visual Expression and Semantic Translation System for Menstrual Pain",
+   "year": 2026,
+   "field": "intimate",
+   "sub": "menstruation",
+   "also": [
+    "methods",
+    "care"
+   ],
+   "modalities": [
+    "pain-interoception",
+    "intimate-body",
+    "touch"
+   ],
+   "lenses": [
+    "first-person",
+    "body-politics",
+    "care-healing"
+   ],
+   "kind": "prototype",
+   "description": "People paint their menstrual pain by touch, using moving brushes built on five bodily metaphors. The system then drafts explanations of the painting for different listeners, which the person can edit, regenerate or reject.",
+   "description_zh": "使用者用手指画出自己的经期疼痛，动态画笔来自五种身体隐喻。系统随后为不同的听者起草对这幅画的说明，使用者可以修改、重新生成或拒绝。",
+   "idea_en": "Pain resists a number from one to ten; let the person author it once, then help carry it to others.",
+   "idea_zh": "疼痛难以化约为一到十的数字；让人亲手表达一次，再帮忙把它带给别人。",
+   "method": "Metaphors drawn from 6,800 social media posts and a survey of 140 people; generative brushes and a language model for drafts; studied with 41 participants, with medical trainees noting the risk of invented clinical details.",
+   "method_zh": "隐喻取自 6,800 条社交媒体帖子与 140 人的问卷；结合生成式画笔与撰写草稿的语言模型；41 人参与研究，医学生指出了虚构临床细节的风险。",
+   "keywords": [
+    "menstrual pain",
+    "drawing",
+    "metaphor",
+    "generative brushes",
+    "LLM"
+   ],
+   "source_url": "https://doi.org/10.1145/3798063.3837212",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3837212",
+    "doi": "10.1145/3798063.3837212",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "PainScape: Embodied Visual Expression and Semantic Translation System for Menstrual Pain"
+   }
+  },
+  {
+   "id": "yuan-feng--light-by-breath",
+   "creator_ids": [
+    "yuan-feng"
+   ],
+   "title": "Light by Breath: Breath-Driven Visibility Maintenance for Embodied Presence in Reconstructed XR Spaces",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "breath",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "breath",
+    "light-vision"
+   ],
+   "lenses": [
+    "extended-body",
+    "attunement"
+   ],
+   "kind": "prototype",
+   "description": "In a dark virtual corridor made from a 3D scan, you see only as long as you breathe out. Each exhalation into a mouthpiece lights nearby particles; when the breath ends, the space fades.",
+   "description_zh": "在一条由三维扫描重建的黑暗虚拟走廊里，只有呼气时你才看得见。每一次对着吹嘴的呼气都会照亮附近的粒子；气息一停，空间便暗下去。",
+   "idea_en": "When seeing costs breath, you move more slowly and notice the body that does the looking.",
+   "idea_zh": "当“看见”需要付出气息，你会走得更慢，也会注意到那个正在观看的身体。",
+   "method": "3D-printed respiratory interface with pressure sensing and volumetric light in Unity; 12 participants reported more presence, more physical demand and slower navigation than with a controller.",
+   "method_zh": "带压力传感的 3D 打印呼吸装置，配合 Unity 体积光；12 名参与者报告其临场感与体力消耗都高于手柄，行走也更慢。",
+   "keywords": [
+    "exhalation",
+    "XR",
+    "point cloud",
+    "somaesthetic input",
+    "presence"
+   ],
+   "source_url": "https://doi.org/10.1145/3798063.3839128",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3839128",
+    "doi": "10.1145/3798063.3839128",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "Light by Breath: Breath-Driven Visibility Maintenance for Embodied Presence in Reconstructed XR Spaces"
+   }
+  },
+  {
+   "id": "tongxin-sun--sound-island",
+   "creator_ids": [
+    "tongxin-sun"
+   ],
+   "title": "Sound Island",
+   "year": 2026,
+   "field": "care",
+   "sub": "ageing-care",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "breath",
+    "voice-sound",
+    "touch"
+   ],
+   "lenses": [
+    "attunement",
+    "care-healing",
+    "pleasure-play"
+   ],
+   "kind": "prototype",
+   "description": "Older residents of a care community make music in virtual reality by breathing into an electronic conch. They begin by listening to music tied to their own memories, then play with their breath, with no right or wrong way to do it.",
+   "description_zh": "养老社区里的老人对着一只电子海螺呼吸，在虚拟现实中奏出音乐。体验从聆听与自身记忆相连的音乐开始，再过渡到用气息演奏，没有对错之分。",
+   "idea_en": "Breath is an instrument nearly everyone still has; give it no wrong notes and an older listener becomes a player.",
+   "idea_zh": "气息是几乎人人仍拥有的乐器；不设错音，年长的听众便成了演奏者。",
+   "method": "Participatory design at a continuing care retirement community; a tangible conch, staged phases and a 'safe room' between physical and virtual space; expert evaluation and a pilot with residents, music therapists and staff.",
+   "method_zh": "在持续照料退休社区进行参与式设计；以实体海螺、分阶段体验以及现实与虚拟之间的“安全房间”构成；经专家评估，并与住民、音乐治疗师和工作人员试用。",
+   "keywords": [
+    "older adults",
+    "music therapy",
+    "conch",
+    "breath",
+    "virtual reality"
+   ],
+   "source_url": "https://doi.org/10.1145/3798063.3837139",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3798063.3837139",
+    "doi": "10.1145/3798063.3837139",
+    "arxiv": "",
+    "venue": "UbiComp/ISWC 2026 Companion",
+    "title": "Designing a Breath-Driven Tangible VR System Based on Music Therapy with Older Adults and Stakeholders in CCRC"
+   }
+  },
+  {
+   "id": "chang-shu--felt-experience-to-robotic-design",
+   "creator_ids": [
+    "chang-shu"
+   ],
+   "title": "From Felt Experience to Robotic Design: Embodied Techniques for Expressive Movement and Shape",
+   "year": 2026,
+   "field": "methods",
+   "sub": "embodied-ideation",
+   "also": [
+    "machines-xr"
+   ],
+   "modalities": [
+    "movement",
+    "posture-balance",
+    "extra-body"
+   ],
+   "lenses": [
+    "estrangement",
+    "movement-expression",
+    "first-person"
+   ],
+   "kind": "method",
+   "description": "A method for designing how non-humanlike robots move, starting from the designer's own body. Playful exercises from Augusto Boal's theatre loosen habitual movement, then wearable extensions and casings let designers feel what it is to move as another shape.",
+   "description_zh": "一种从设计师自己的身体出发、为非人形机器人设计动作的方法。先用 Augusto Boal 戏剧中的游戏练习松动惯常的动作，再穿上身体延伸物与包裹物，感受以另一种形体移动是怎样的。",
+   "idea_en": "Before giving a box a feeling, unlearn your own habits of moving and spend some time as a box.",
+   "idea_zh": "在赋予一个盒子情感之前，先卸下自己惯常的动作，当一会儿盒子。",
+   "method": "De-mechanisation exercises plus a wearable body-extension toolkit, tested in a workshop on an expressive two-cuboid robot and analysed with interpretative phenomenological analysis.",
+   "method_zh": "“去机械化”练习加可穿戴身体延伸工具包，在一个双立方体表情机器人的工作坊中测试，并以解释现象学分析进行研究。",
+   "keywords": [
+    "Augusto Boal",
+    "de-mechanisation",
+    "Theatre of the Oppressed",
+    "robot movement",
+    "body extension"
+   ],
+   "source_url": "https://doi.org/10.1145/3800645.3812918",
+   "code_url": "",
+   "collections": [
+    "dis"
+   ],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1145/3800645.3812918",
+    "doi": "10.1145/3800645.3812918",
+    "arxiv": "",
+    "venue": "DIS 2026",
+    "title": "From Felt Experience to Robotic Design: Embodied Techniques for Expressive Movement and Shape"
+   }
+  },
+  {
+   "id": "laurah-klepinger--embodied-repair",
+   "creator_ids": [
+    "laurah-klepinger",
+    "chloe-diamond-lenow"
+   ],
+   "title": "Embodiment as Resistance in Critical Yoga Studies: An Embodied Reparative Decade in Review",
+   "year": 2026,
+   "field": "practices",
+   "sub": "east-asian-practices",
+   "also": [
+    "intimate",
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-politics",
+    "care-healing"
+   ],
+   "kind": "paper",
+   "description": "A feminist, decolonial and queer review of ten years of critical yoga studies. The authors read the field through Eve Sedgwick's reparative reading and propose 'embodied repair', in which knowing is itself a bodily practice.",
+   "description_zh": "从女性主义、去殖民与酷儿视角回顾十年的批判瑜伽研究。作者借用 Eve Sedgwick 的修复性阅读，提出“具身修复”：认识本身就是一种身体修习。",
+   "idea_en": "A practice such as yoga can discipline the body or help it resist; which one depends on the work done with it.",
+   "idea_zh": "像瑜伽这样的修习，既可能规训身体，也可能帮助它抵抗；走向哪一边，取决于人们如何去做。",
+   "method": "Literature review of Race and Yoga and related scholarship, written as a reparative rather than fault-finding reading.",
+   "method_zh": "对《Race and Yoga》及相关研究的文献回顾，以修复而非挑错的方式阅读。",
+   "keywords": [
+    "yoga",
+    "decolonial",
+    "reparative reading",
+    "Eve Sedgwick",
+    "embodied repair"
+   ],
+   "source_url": "https://doi.org/10.5070/i9.68558",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.5070/i9.68558",
+    "doi": "10.5070/i9.68558",
+    "arxiv": "",
+    "venue": "Critical Yoga Studies (2026)",
+    "title": "Embodiment as Resistance in Critical Yoga Studies: An Embodied Reparative Decade in Review"
+   }
+  },
+  {
+   "id": "karolina-zyniewicz--body-as-matter",
+   "creator_ids": [
+    "karolina-zyniewicz"
+   ],
+   "title": "The Body as Matter in Art and Science: An Autoethnography of Transmattering",
+   "year": 2026,
+   "field": "methods",
+   "sub": "first-person",
+   "also": [
+    "movement",
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person",
+    "more-than-human",
+    "estrangement"
+   ],
+   "kind": "publication",
+   "description": "An artist's account of using the body as subject and material in biology laboratories, including the project safe suicide, for which immune cells were isolated from the artist's own blood. The book names the passage between matter, meaning and language 'transmattering'.",
+   "description_zh": "一位艺术家在生物实验室里以自己的身体为主题与材料的自述，其中包括作品 safe suicide：从艺术家自己的血液中分离免疫细胞。书中把物质、意义与语言之间的转化称为“transmattering”。",
+   "idea_en": "When part of you lives in a dish, first person stops at no clear edge.",
+   "idea_zh": "当你的一部分活在培养皿里，“第一人称”便没有了清晰的边界。",
+   "method": "Autoethnography of laboratory art practice; a December 2026 essay in Mosaic, 'From the body to data and back', continues the account.",
+   "method_zh": "对实验室艺术实践的自我民族志；2026 年 12 月发表于 Mosaic 的文章《From the body to data and back》延续了这一叙述。",
+   "keywords": [
+    "autoethnography",
+    "bioart",
+    "transmattering",
+    "safe suicide",
+    "laboratory"
+   ],
+   "source_url": "https://doi.org/10.1007/978-3-032-13665-7",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "images": [
+    "https://www.pismowidok.org/assets/cache/images/issues/2022/32/zyniewicz/safe-suicide-i-photo-pawel-jozwiak-1200x630-32d.jpg"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1007/978-3-032-13665-7",
+    "doi": "10.1007/978-3-032-13665-7",
+    "arxiv": "",
+    "venue": "Palgrave Macmillan, 2026",
+    "title": "The Body as Matter in Art and Science: An Autoethnography of Transmattering"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "Vilde Aaslid — Listening Through Dance: Embodied Aesthetics in U.S. Hardingfele Practice (Musikk og Tradisjon 40, Dec 2026)",
+   "why": "Fiddlers who dance develop a kinaesthetic way of listening that can be cultivated; musicology more than soma design.",
+   "link": "https://doi.org/10.52145/mot.v40i.2605",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Meng et al. — Bodily Coupling Intelligibility (UbiComp/ISWC 2026 Companion)",
+   "why": "Interviews with 27 gay men on control, exit and risk in intimate on-body devices; safety framing, felt experience secondary.",
+   "link": "https://doi.org/10.1145/3798063.3837175",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "BioLid — Calm in Minutes: smart eye mask for biofeedback-guided breathing (UbiComp/ISWC 2026 Companion)",
+   "why": "Closed-eye light and sound follow heart rate variability in short breaks; author names not indexed.",
+   "link": "https://doi.org/10.1145/3798063.3838826",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Li, Zhou, Liang et al. — Designing with Plush Touch (UbiComp/ISWC 2026 Companion)",
+   "why": "Embroidered plush skins that sense stroking and patting; touch mostly as input.",
+   "link": "https://doi.org/10.1145/3798063.3838833",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "SlideIn — Touch before Talk (UbiComp/ISWC 2026 Companion)",
+   "why": "Proposes Felt Transition, a small physical ritual before older adults talk about feelings; Wizard of Oz study with five people.",
+   "link": "https://doi.org/10.1145/3798063.3837224",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Mingei as a philosophy of ordinary care (Philosophy, Ethics, and Humanities in Medicine, Dec 2026)",
+   "why": "Yanagi Soetsu's folk-craft thought read for embodiment and handwork in family medicine; medical ethics framing.",
+   "link": "https://doi.org/10.1186/s13010-026-00248-9",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Shu, Herr et al. — Neuromuscular revision and embodiment of a bionic knee (Science Translational Medicine, 23 Dec 2026)",
+   "why": "Two participants report more proprioception and embodiment after surgical revision; sibling of the Osseointegrated Mechanoneural Prosthesis already in the gallery.",
+   "link": "https://doi.org/10.1126/scitranslmed.aed4502",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}

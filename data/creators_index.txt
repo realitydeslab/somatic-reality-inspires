@@ -33,6 +33,7 @@ amy-huggard | Amy Huggard | 1 works
 ana-carolina-navarro | Ana Carolina Navarro | 1 works
 ana-paiva | Ana Paiva | 1 works
 ana-tajadura-jimenez | Ana Tajadura-Jiménez | 12 works
+anastasia-nikolova | Anastasia Nikolova | 1 works
 andrea-stevenson-won | Andrea Stevenson Won | 2 works
 andreia-valente | Andreia Valente | 1 works
 andres-lucero | Andrés Lucero | 1 works
@@ -40,6 +41,7 @@ andy-clark | Andy Clark | 2 works
 aneesha-singh | Aneesha Singh | 3 works
 angela-chang | Angela Chang | 1 works
 ann-cvetkovich | Ann Cvetkovich | 1 works
+anna-anderegg | Anna Anderegg | 1 works
 anna-eaglin | Anna Eaglin | 1 works
 anna-halprin | Anna Halprin | 1 works
 anna-stahl | Anna Ståhl | 18 works
@@ -96,6 +98,7 @@ catherine-dignazio | Catherine D'Ignazio | 1 works
 cathy-treadaway | Cathy Treadaway | 1 works
 celine-offerman | Céline Offerman | 1 works
 chan-qiu | Chan Qiu | 1 works
+chang-shu | Chang Shu | 1 works
 chaolu-wang | Chaolu Wang | 1 works
 char-davies | Char Davies | 2 works
 charles-windlin | Charles Windlin | 1 works
@@ -104,6 +107,7 @@ charlotte-triebus | Charlotte Triebus | 1 works
 cheng-man-ching | Cheng Man-ch'ing | 1 works
 chia-an-fan | Chia-An Fan | 1 works
 chinese-health-qigong-association | Chinese Health Qigong Association | 1 works
+chloe-diamond-lenow | Chloe Diamond-Lenow | 1 works
 chris-elsden | Chris Elsden | 1 works
 chris-woebken | Chris Woebken | 1 works
 christian-boltanski | Christian Boltanski | 1 works
@@ -175,6 +179,7 @@ elizabeth-jane-walling | Elizabeth Jane Walling | 1 works
 elke-reinhuber | Elke Reinhuber | 1 works
 ellen-pearlman | Ellen Pearlman | 1 works
 elsa-gindler | Elsa Gindler | 1 works
+emanuela-corti | Emanuela Corti | 1 works
 emi-tamaki | Emi Tamaki | 1 works
 emilie-conrad | Emilie Conrad | 1 works
 erin-gee | Erin Gee | 1 works
@@ -217,6 +222,7 @@ giovanna-colombetti | Giovanna Colombetti | 1 works
 giulio-jacucci | Giulio Jacucci | 1 works
 goncalo-abreu-e-santos | Gonçalo Abreu e Santos | 1 works
 gopinaath-kannabiran | Gopinaath Kannabiran | 1 works
+grace-grothaus | Grace Grothaus | 1 works
 gregoire-courtine | Grégoire Courtine | 1 works
 grisha-coleman | Grisha Coleman | 1 works
 guangrui-fan | Guangrui Fan | 1 works
@@ -334,6 +340,7 @@ kai-kunze | Kai Kunze | 5 works
 karen-anne-cochrane | Karen Anne Cochrane | 2 works
 kareth-schaffer | Kareth Schaffer | 1 works
 karin-bogdanova | Karin Bogdanova | 1 works
+karolina-zyniewicz | Karolina Żyniewicz | 1 works
 kate-marsh | Kate Marsh | 1 works
 kate-truitt | Kate Truitt | 1 works
 katherine-isbister | Katherine Isbister | 8 works
@@ -369,6 +376,7 @@ lancel-maat | Lancel & Maat | 2 works
 laura-devendorf | Laura Devendorf | 1 works
 laura-forlano | Laura Forlano | 1 works
 laura-mojica | Laura Mojica | 1 works
+laurah-klepinger | Laurah E. Klepinger | 1 works
 laurence-kirmayer | Laurence J. Kirmayer | 1 works
 lee-bul | Lee Bul | 1 works
 leigh-hochberg | Leigh R. Hochberg | 2 works
@@ -407,6 +415,7 @@ marceli-antunez-roca | Marcel·lí Antúnez Roca | 1 works
 marcelo-wanderley | Marcelo M. Wanderley | 1 works
 marco-donnarumma | Marco Donnarumma | 4 works
 marco-gillies | Marco Gillies | 3 works
+margaret-minsky | Margaret Minsky | 1 works
 margherita-pevere | Margherita Pevere | 1 works
 maria-concepcion-valdez-gastelum | María Concepción Valdez Gastelum | 1 works
 maria-del-carmen-lopez-saenz | María del Carmen López Sáenz | 1 works
@@ -432,6 +441,7 @@ marshmallow-laser-feast | Marshmallow Laser Feast | 3 works
 marta-matamala-gomez | Marta Matamala-Gomez | 1 works
 marta-pyvovarenko | Marta Pyvovarenko | 1 works
 marte-roel-lesur | Marte Roel Lesur | 1 works
+martijn-ten-bhomer | Martijn ten Bhömer | 1 works
 martin-hachet | Martin Hachet | 1 works
 martin-jonsson | Martin Jonsson | 3 works
 martin-pleiss | Martin Pleiß | 1 works
@@ -448,12 +458,13 @@ maurice-merleau-ponty | Maurice Merleau-Ponty | 2 works
 max-more | Max More | 1 works
 max-rheiner | Max Rheiner | 1 works
 maxine-sheets-johnstone | Maxine Sheets-Johnstone | 1 works
+maya-idil-soylu | Maya İdil Soylu | 1 works
 mehmet-aydin-baytas | Mehmet Aydın Baytaş | 2 works
 mel-slater | Mel Slater | 7 works
 melike-sahinol | Melike Şahinol | 1 works
 mencius | Mencius | 1 works
 mengxi-liu | Mengxi Liu | 1 works
-mengyao-guo | Mengyao Guo | 1 works
+mengyao-guo | Mengyao Guo | 2 works
 merce-cunningham | Merce Cunningham | 1 works
 mhd-yamen-saraiji | MHD Yamen Saraiji | 2 works
 mia-huong-nguyen | Mia Huong Nguyen | 1 works
@@ -687,6 +698,7 @@ tina-stromsted | Tina Stromsted | 1 works
 tom-calvert | Tom Calvert | 1 works
 tomas-oramus | Tomáš Oramus | 1 works
 tomoya-sasaki | Tomoya Sasaki | 3 works
+tongxin-sun | Tongxin Sun | 1 works
 toni-robertson | Toni Robertson | 5 works
 tony-shu | Tony Shu | 1 works
 tristan-braud | Tristan Braud | 1 works
@@ -736,8 +748,10 @@ yash-mehta | Yash Dhanpal Mehta | 2 works
 yatande-whitney-hunter | yaTande Whitney V. Hunter | 1 works
 yeup-hur | Yeup Hur | 1 works
 yi-je-ma | Yi Je-ma | 1 works
+yin-chang | Yin Chang | 1 works
 yingtong-lu | Yingtong Lu | 1 works
 yiran-zhao | Yiran Zhao | 1 works
+yixuan-wang-nankai | Yixuan Wang | 1 works
 yixun-li | Yixun Li | 2 works
 yiyun-li | Yiyun Li | 1 works
 yoav-luft | Yoav Luft | 5 works
@@ -747,6 +761,7 @@ yoko-ono | Yoko Ono | 1 works
 yolande-strengers | Yolande Strengers | 1 works
 yoon-kyung-shon | Yoon Kyung Shon | 1 works
 yorghos-voutos | Yorghos Voutos | 1 works
+yuan-feng | Yuan Feng | 1 works
 yuasa-yasuo | Yuasa Yasuo | 2 works
 yudai-tanaka | Yudai Tanaka | 8 works
 yuehui-long | Yuehui Long | 1 works

@@ -1848,6 +1848,62 @@
   "batch": "latest-2026-12h"
  },
  {
+  "name": "Vilde Aaslid — Listening Through Dance: Embodied Aesthetics in U.S. Hardingfele Practice (Musikk og Tradisjon 40, Dec 2026)",
+  "why": "Fiddlers who dance develop a kinaesthetic way of listening that can be cultivated; musicology more than soma design.",
+  "link": "https://doi.org/10.52145/mot.v40i.2605",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Meng et al. — Bodily Coupling Intelligibility (UbiComp/ISWC 2026 Companion)",
+  "why": "Interviews with 27 gay men on control, exit and risk in intimate on-body devices; safety framing, felt experience secondary.",
+  "link": "https://doi.org/10.1145/3798063.3837175",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "BioLid — Calm in Minutes: smart eye mask for biofeedback-guided breathing (UbiComp/ISWC 2026 Companion)",
+  "why": "Closed-eye light and sound follow heart rate variability in short breaks; author names not indexed.",
+  "link": "https://doi.org/10.1145/3798063.3838826",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Li, Zhou, Liang et al. — Designing with Plush Touch (UbiComp/ISWC 2026 Companion)",
+  "why": "Embroidered plush skins that sense stroking and patting; touch mostly as input.",
+  "link": "https://doi.org/10.1145/3798063.3838833",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "SlideIn — Touch before Talk (UbiComp/ISWC 2026 Companion)",
+  "why": "Proposes Felt Transition, a small physical ritual before older adults talk about feelings; Wizard of Oz study with five people.",
+  "link": "https://doi.org/10.1145/3798063.3837224",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Mingei as a philosophy of ordinary care (Philosophy, Ethics, and Humanities in Medicine, Dec 2026)",
+  "why": "Yanagi Soetsu's folk-craft thought read for embodiment and handwork in family medicine; medical ethics framing.",
+  "link": "https://doi.org/10.1186/s13010-026-00248-9",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
+  "name": "Shu, Herr et al. — Neuromuscular revision and embodiment of a bionic knee (Science Translational Medicine, 23 Dec 2026)",
+  "why": "Two participants report more proprioception and embodiment after surgical revision; sibling of the Osseointegrated Mechanoneural Prosthesis already in the gallery.",
+  "link": "https://doi.org/10.1126/scitranslmed.aed4502",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12i"
+ },
+ {
   "name": "Nina Davies — Image Syncers (2025; Prix Ars Electronica 2026 Interactive Art + Honorary Mention)",
   "why": "Dancers reproduce AI-generated movement by hand; first shown 2025 (Future Gallery, Western Front 2026), so outside the date window. Strong dance-tech candidate.",
   "link": "https://archive.aec.at/prix/319490/",

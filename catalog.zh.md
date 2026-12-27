@@ -2,7 +2,7 @@
 
 以 Kristina Höök 一脉为中心的身体设计（soma design）与身体美学交互设计目录：把身与心当作同一个从内部被感受的身体的研究原型、设计方法、身体修习、艺术作品、表演与理论。领域包括：奠基（身体美学、现象学、东亚身心思想）、身体修习、身体设计方法、身体美学交互设计、增强与超人类的身体、情感回路与生物数据、运动与身体艺术、亲密与女性主义身体设计、健康与照护、社会身体，以及身体与机器、AI 与扩展现实。由 Reality Design Lab 整理，作为设计师、研究者、艺术家和学生的灵感库。每件作品都列出核心想法、实现方式，以及论文、视频和图片链接。
 
-https://somatic.reality.design · 2026-12-26 · 768 位创作者 · 917 件作品
+https://somatic.reality.design · 2026-12-27 · 783 位创作者 · 929 件作品
 
 ## AI 助手应如何使用这个文件
 
@@ -1054,6 +1054,15 @@ Feldenkrais、亚历山大技巧、身心平衡技法（BMC）、Laban/Bartenief
 - 论文: https://doi.org/10.54337/ojs.jos.v11i2.10830 (The Journal of Somaesthetics 11(2))
 - 项目主页: https://journals.aau.dk/index.php/JOS/article/view/10830
 
+#### 批判瑜伽研究中作为抵抗的具身：十年具身修复回顾（Embodiment as Resistance in Critical Yoga Studies: An Embodied Reparative Decade in Review） — Laurah E. Klepinger, Chloe Diamond-Lenow (2026)
+- 类型: 论文 · 身体与感官: 整体身心
+- 核心想法: 像瑜伽这样的修习，既可能规训身体，也可能帮助它抵抗；走向哪一边，取决于人们如何去做。
+- 作品内容: 从女性主义、去殖民与酷儿视角回顾十年的批判瑜伽研究。作者借用 Eve Sedgwick 的修复性阅读，提出“具身修复”：认识本身就是一种身体修习。
+- 实现方式: 对《Race and Yoga》及相关研究的文献回顾，以修复而非挑错的方式阅读。
+- 视角: 身体政治, 照护与疗愈
+- 论文: https://doi.org/10.5070/i9.68558 (Critical Yoga Studies (2026))
+- 项目主页: https://doi.org/10.5070/i9.68558
+
 #### 放空头脑，活在当下：一项关于习武的长期感官自我民族志（Free your mind and be in the moment: A sensory longitudinal autoethnography of learning martial arts） — David Calvey (2026)
 - 类型: 论文 · 身体与感官: 动作与动觉, 触摸与压力
 - 核心想法: 武术的技艺是在身体与身体之间学会的，靠一刻一刻被协商的触碰；它可以从修习内部来研究。
@@ -1627,6 +1636,16 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 - 视角: 第一人称与亲身感受, 调谐与鉴赏
 - 论文: https://arxiv.org/abs/2609.09960 (RiCE Workshop (arXiv 2026))
 
+#### 艺术与科学中作为物质的身体：一部“转化物质”的自我民族志（The Body as Matter in Art and Science: An Autoethnography of Transmattering） — Karolina Żyniewicz (2026)
+- 类型: 书与文章 · 身体与感官: 整体身心
+- 核心想法: 当你的一部分活在培养皿里，“第一人称”便没有了清晰的边界。
+- 作品内容: 一位艺术家在生物实验室里以自己的身体为主题与材料的自述，其中包括作品 safe suicide：从艺术家自己的血液中分离免疫细胞。书中把物质、意义与语言之间的转化称为“transmattering”。
+- 实现方式: 对实验室艺术实践的自我民族志；2026 年 12 月发表于 Mosaic 的文章《From the body to data and back》延续了这一叙述。
+- 视角: 第一人称与亲身感受, 超越人类, 陌生化
+- 论文: https://doi.org/10.1007/978-3-032-13665-7 (Palgrave Macmillan, 2026)
+- 图片: https://www.pismowidok.org/assets/cache/images/issues/2022/32/zyniewicz/safe-suicide-i-photo-pawel-jozwiak-1200x630-32d.jpg
+- 项目主页: https://doi.org/10.1007/978-3-032-13665-7
+
 #### 第一人称复数：研究集体创造力的主体间视角与方法（The First Person Plural: Perspectives and Methods for an Intersubjective Approach to the Science of Collective Creativity） — Annika Lübbert (2026)
 - 类型: 方法与工具包 · 身体与感官: 整体身心, 动作与动觉
 - 核心想法: 在第一人称与第三人称方法之间，还有一个“我们”：共同经历却感受不同的时刻，被感受为“生成性的摩擦”，正是研究集体意义建构的地方。
@@ -1855,6 +1874,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 ### 身体风暴与具身草图
 
 借由运动的身体、道具与游戏来构思。
+
+#### 从被感受的经验到机器人设计：表现性动作与形态的具身技法（From Felt Experience to Robotic Design: Embodied Techniques for Expressive Movement and Shape） — Chang Shu (2026)
+- 类型: 方法与工具包 · 身体与感官: 动作与动觉, 姿态、平衡与本体感, 多出来的肢体与身体延伸
+- 核心想法: 在赋予一个盒子情感之前，先卸下自己惯常的动作，当一会儿盒子。
+- 作品内容: 一种从设计师自己的身体出发、为非人形机器人设计动作的方法。先用 Augusto Boal 戏剧中的游戏练习松动惯常的动作，再穿上身体延伸物与包裹物，感受以另一种形体移动是怎样的。
+- 实现方式: “去机械化”练习加可穿戴身体延伸工具包，在一个双立方体表情机器人的工作坊中测试，并以解释现象学分析进行研究。
+- 视角: 陌生化, 动作与表达, 第一人称与亲身感受
+- 论文: https://doi.org/10.1145/3800645.3812918 (DIS 2026)
+- 项目主页: https://doi.org/10.1145/3800645.3812918
 
 #### 气味手势卡（Smell Gesture Cards） — Anran Feng (2026)
 - 类型: 方法与工具包 · 身体与感官: 动作与动觉, 整体身心
@@ -2498,6 +2526,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 - 论文: https://doi.org/10.15187/adr.2026.11.39.4.135 (Archives of Design Research 39(4))
 - 项目主页: https://aodr.org/_common/do.php?a=full&b=12&bidx=4605&aidx=51637
 
+#### Light by Breath：在重建的 XR 空间中以呼吸维持可见（Light by Breath: Breath-Driven Visibility Maintenance for Embodied Presence in Reconstructed XR Spaces） — Yuan Feng (2026)
+- 类型: 研究原型 · 身体与感官: 呼吸, 光与视觉
+- 核心想法: 当“看见”需要付出气息，你会走得更慢，也会注意到那个正在观看的身体。
+- 作品内容: 在一条由三维扫描重建的黑暗虚拟走廊里，只有呼气时你才看得见。每一次对着吹嘴的呼气都会照亮附近的粒子；气息一停，空间便暗下去。
+- 实现方式: 带压力传感的 3D 打印呼吸装置，配合 Unity 体积光；12 名参与者报告其临场感与体力消耗都高于手柄，行走也更慢。
+- 视角: 延展的身体, 调谐与鉴赏
+- 论文: https://doi.org/10.1145/3798063.3839128 (UbiComp/ISWC 2026 Companion)
+- 项目主页: https://doi.org/10.1145/3798063.3839128
+
 #### Respire 2.0 — Mirjana Prpa, Philippe Pasquier (2026)
 - 类型: 艺术作品与装置 · 身体与感官: 呼吸, 嗓音、声音与聆听, 光与视觉
 - 核心想法: 与你一起呼吸、而非对你的呼吸作出评判的声音，让呼吸被感受为栖居于一个活的身体之中。
@@ -2566,6 +2603,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 ### 回触：热、振动与形变
 
 作用于皮肤与身体的技术：热、振动、充气结构、形变表面。
+
+#### ArtClue：用于具身艺术治疗的气动可穿戴（ArtClue: A Pneumatic Wearable for Embodied Art Therapy） — Emanuela Corti, Martijn ten Bhömer (2026)
+- 类型: 研究原型 · 身体与感官: 触摸与压力, 形变与充气, 疼痛与内在感觉
+- 核心想法: 身体地图不必停留在纸上：把画出的感受以触碰还给身体，注意力便回到它出发的地方。
+- 作品内容: 你先向对话代理描述身体的感受，再把它画在人形轮廓上；一件柔软的充气背心随即在你刚刚标出的肩部或下背部施加压力。酸、痒、痛各有不同的充气模式，画笔颜色则决定节奏。
+- 实现方式: 由网页身体地图画布、把描述归为三类感觉的大语言模型，以及背心中的六组 TPU 气囊组成；作者将其定位为实验性探针，不宣称疗效。
+- 视角: 会回触的技术, 第一人称与亲身感受, 照护与疗愈
+- 论文: https://doi.org/10.1145/3798063.3838831 (UbiComp/ISWC 2026 Companion)
+- 项目主页: https://doi.org/10.1145/3798063.3838831
 
 #### Qìfield：把气外化为掌心的触觉场（Qìfield） — Wei Lan, Kai Kunze (2026)
 - 类型: 研究原型 · 身体与感官: 振动与触觉反馈, 肌肉张力（肌电）, 动作与动觉
@@ -2660,6 +2706,16 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 
 能感知与触碰的衣物和柔软材料：胸衣、衬衫、电子织物。
 
+#### AtmoSpheres 01 — Grace Grothaus (2026)
+- 类型: 艺术作品与装置 · 身体与感官: 呼吸, 光与视觉
+- 核心想法: 空气质量在开始“呼吸”之前只是一个数字；穿在胸前，城市的空气便被看作身体的一部分。
+- 作品内容: 一件胸前带有发光双肺的衣物，与城市的空气一同呼吸。空气洁净时，它以绿色缓缓起伏；靠近严重的黑碳污染时，则变成紫色的急促喘息。
+- 实现方式: 光学颗粒物传感器驱动 3D 打印织物中的柔性 LED 灯带，颜色与脉动速度对应空气质量阈值；适合日光下的户外穿着。
+- 视角: 超越人类, 延展的身体, 身体政治
+- 论文: https://doi.org/10.1145/3798063.3838823 (UbiComp/ISWC 2026 Companion)
+- 图片: https://www.yorku.ca/yfile/wp-content/uploads/sites/889/2025/04/Close-up-MyAirWear-prototype-1024x683.jpg
+- 项目主页: https://www.yorku.ca/yfile/2026/09/11/york-led-project-makes-invisible-pollution-visible/
+
 #### 镜中，穿着我自己的身体（Inside the Mirror, Wearing My Own Body） — Pavel Karpashevich, Kristina Höök (2026)
 - 类型: 论文 · 身体与感官: 形变与充气, 触摸与压力, 整体身心
 - 核心想法: 关注被感受到的、暧昧的体验，会揭示出用户体验框架遗漏的“怪物”类别；这类体验值得设计去关注，而不是被消除。
@@ -2668,6 +2724,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 - 视角: 陌生化, 身心一体, 超越人类
 - 论文: https://doi.org/10.1145/3772318.3790753 (CHI 2026)
 - 图片: https://figures.semanticscholar.org/46f2883425394b2f11137ff595de6bd8992ef412/6-Figure5-1.png https://figures.semanticscholar.org/46f2883425394b2f11137ff595de6bd8992ef412/5-Figure2-1.png
+
+#### The Visible Invisible：以脉搏信号驱动的表现性软性可穿戴（The Visible Invisible: A PPG-Informed Soft Wearable for Expressive Body-Signal Display） — Anastasia Nikolova, Margaret Minsky (2026)
+- 类型: 研究原型 · 身体与感官: 心跳, 呼吸, 光与视觉
+- 核心想法: 展示身体内部可以是表达，而不是读数：一幅跟随你节拍的解剖图。
+- 作品内容: 一件把身体“由内翻到外”的衣物：密集的解剖刺绣、3D 打印的肋骨与脊柱，以及织物下像含氧血液一样流动的红蓝灯光。设计师亲自穿着它，指尖传感器让脉搏信号决定灯光的节拍。
+- 实现方式: 指戴式 PPG 传感器与腕戴微控制器；信号变化作为与呼吸相关的提示，驱动刺绣织物下的 LED 图案。作者通过制作过程与一次校内展示活动进行反思。
+- 视角: 身体数据与模糊性, 第一人称与亲身感受, 陌生化
+- 论文: https://doi.org/10.1145/3798063.3839216 (UbiComp/ISWC 2026 Companion)
+- 项目主页: https://doi.org/10.1145/3798063.3839216
 
 #### 呼吸之翼（The Breathing Wings） — Vasiliki Tsaknaki (2021)
 - 类型: 研究原型 · 身体与感官: 形变与充气, 触摸与压力, 呼吸
@@ -5428,6 +5493,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 - 视频: https://www.youtube.com/watch?v=3I_pCsqDNNs
 - 项目主页: https://doi.org/10.1145/3831349
 
+#### The Unsaid：经由电容面部首饰走向具身感知（The Unsaid: Toward Embodied Perception Through Capacitive Face Jewelry） — Maya İdil Soylu (2026)
+- 类型: 研究原型 · 身体与感官: 肌肉张力（肌电）, 光与视觉
+- 核心想法: 你的脸一直在动；让你看见这些动作，并不需要告诉你“你在感受什么”。
+- 作品内容: 一件像眼镜一样佩戴的面部首饰，在眉部与脸颊有四个接触点。面部的活动大多不为佩戴者察觉，作品把它呈现为一个抽象头像上不断变化的色彩。
+- 实现方式: 3D 打印框架上的四个导电触点记录电容变化；作品刻意不做情绪推断。
+- 视角: 身体数据与模糊性, 调谐与鉴赏, 陌生化
+- 论文: https://doi.org/10.1145/3798063.3838837 (UbiComp/ISWC 2026 Companion)
+- 项目主页: https://doi.org/10.1145/3798063.3838837
+
 #### 分数先开口：日常生活中与可穿戴健康评分的权威协商（When the Score Speaks First: Negotiating the Authority of Wearable Wellness Scores in Everyday Life） — Guangrui Fan (2026)
 - 类型: 论文 · 身体与感官: 整体身心, 心跳
 - 核心想法: 健康评分是一种被协商的权威：可以信而不从，也可以疑而照用，被感受的身体始终参与这场协商。
@@ -6791,6 +6865,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 - 视角: 照护与疗愈, 身体数据与模糊性, 第一人称与亲身感受
 - 论文: https://doi.org/10.1145/3829807.3829841 (NordiCHI 2026)
 
+#### PainScape：经期疼痛的具身视觉表达与语义转译系统（PainScape: Embodied Visual Expression and Semantic Translation System for Menstrual Pain） — Yixuan Wang (2026)
+- 类型: 研究原型 · 身体与感官: 疼痛与内在感觉, 私密与激素的身体, 触摸与压力
+- 核心想法: 疼痛难以化约为一到十的数字；让人亲手表达一次，再帮忙把它带给别人。
+- 作品内容: 使用者用手指画出自己的经期疼痛，动态画笔来自五种身体隐喻。系统随后为不同的听者起草对这幅画的说明，使用者可以修改、重新生成或拒绝。
+- 实现方式: 隐喻取自 6,800 条社交媒体帖子与 140 人的问卷；结合生成式画笔与撰写草稿的语言模型；41 人参与研究，医学生指出了虚构临床细节的风险。
+- 视角: 第一人称与亲身感受, 身体政治, 照护与疗愈
+- 论文: https://doi.org/10.1145/3798063.3837212 (UbiComp/ISWC 2026 Companion)
+- 项目主页: https://doi.org/10.1145/3798063.3837212
+
 #### 渗漏的身体在场：来月经的孩子与作为工作场所的学校（The Leaky Body is Present: Menstruating Children and School as a Workplace） — Lise Ulrik Andreasen (2026)
 - 类型: 论文 · 身体与感官: 私密与激素的身体
 - 核心想法: 会渗漏的身体被周围的节奏与设施所塑造；为月经做设计，要从课表与厕所开始，而不只是产品。
@@ -7468,6 +7551,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 - 视角: 调谐与鉴赏, 照护与疗愈
 - 论文: https://doi.org/10.1145/3803855 (ACM Transactions on Computer-Human Interaction, 2026)
 
+#### SWEAR+：以仿生多模态交互对多汗症产生具身共情（SWEAR+: Sensing Wearable for Emotional Affective Response - Embodied Empathy for Hyperhidrosis through Bioinspired Multimodal Interaction） — Yin Chang, Mengyao Guo (2026)
+- 类型: 研究原型 · 身体与感官: 温度与热, 皮肤电与唤醒
+- 核心想法: 有些状况之所以被误解，是因为旁人从未感受过；皮肤上的模拟可以打开这场对话。
+- 作品内容: 一件可穿戴首饰，让没有多汗症的人体会到过度出汗的生活。它识别穿着者的情绪，并由热响应的流体装置产生出汗般的身体感觉。
+- 实现方式: 把实时情绪识别与热响应流体执行器相连；由六人试用，包括患者、患者的亲近者以及不了解该病的人。
+- 视角: 身体间性, 情感回路, 照护与疗愈
+- 论文: https://doi.org/10.1145/3798063.3837265 (UbiComp/ISWC 2026 Companion)
+- 项目主页: https://doi.org/10.1145/3798063.3837265
+
 #### 与承压的身体对话（Conversations With The Stressed Body） — Xinglin Sun (2025)
 - 类型: 方法与工具包 · 身体与感官: 整体身心, 触摸与压力, 疼痛与内在感觉
 - 核心想法: 从身体感受出发，压力更容易被说出来：身体打开了一条仅靠语言会被堵住的自我表露之路。
@@ -7700,6 +7792,15 @@ Focusing（体会聚焦）、身体经验疗法（SE）、Hakomi，以及以身�
 ### 衰老与照护
 
 处在照护关系中的身体：老年人、照护者、照护中的触碰。
+
+#### 声音之岛（Sound Island）（Sound Island） — Tongxin Sun (2026)
+- 类型: 研究原型 · 身体与感官: 呼吸, 嗓音、声音与聆听, 触摸与压力
+- 核心想法: 气息是几乎人人仍拥有的乐器；不设错音，年长的听众便成了演奏者。
+- 作品内容: 养老社区里的老人对着一只电子海螺呼吸，在虚拟现实中奏出音乐。体验从聆听与自身记忆相连的音乐开始，再过渡到用气息演奏，没有对错之分。
+- 实现方式: 在持续照料退休社区进行参与式设计；以实体海螺、分阶段体验以及现实与虚拟之间的“安全房间”构成；经专家评估，并与住民、音乐治疗师和工作人员试用。
+- 视角: 调谐与鉴赏, 照护与疗愈, 愉悦与游戏
+- 论文: https://doi.org/10.1145/3798063.3837139 (UbiComp/ISWC 2026 Companion)
+- 项目主页: https://doi.org/10.1145/3798063.3837139
 
 #### Mano — Sanne Beijer (2025)
 - 类型: 研究原型 · 身体与感官: 温度与热, 触摸与压力
@@ -8812,6 +8913,16 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - 视角: 超越人类, 愉悦与游戏, 调谐与鉴赏
 - 论文: https://doi.org/10.1145/3800645.3813057 (DIS 2026)
 
+#### POROUS MATTER（多孔之物）（POROUS MATTER） — Anna Anderegg (2025)
+- 类型: 表演、舞蹈与音乐 · 身体与感官: 整体身心, 动作与动觉, 光与视觉
+- 核心想法: 你感觉为“一个”的身体，其实早已是一群生命；舞蹈能让这些同伴变得可感。
+- 作品内容: 一场沉浸式舞蹈表演，把身体看作由微生物、真菌与细胞群落组成的生态系统。四位表演者在镜子、屏幕与声音之间移动，身影不断增殖、碎裂，在固态与流态之间摆荡；观众可以在空间里自由走动。
+- 实现方式: 与苏黎世大学的研究者共同发展编舞，结合影像、镜面、Marco Barotti 的声音设计与可走动的观演空间。
+- 视角: 超越人类, 陌生化, 动作与表达
+- 展出与获奖: Kunsthaus Biel, December 2025 (premiere); Zürcher Theater Spektakel, August 2026; Science Gallery Bengaluru, December 2026; Serendipity Arts Festival, December 2026
+- 图片: https://theaterspektakel.ch/fileadmin/user_upload/Festival_2026/Bilder_Programmzeitung/Hauptprogramm__Pourous_Matter__B236mm__o_ansetzen.jpg
+- 项目主页: https://theaterspektakel.ch/en/program26/production/anna-anderegg-porous-matter
+
 #### 庄周之梦（The Dream of Zhuang Zhou） — Shuai Zou (2025)
 - 类型: 艺术作品与装置 · 身体与感官: 光与视觉, 新感官与替代感官, 整体身心
 - 核心想法: 庄子的“物化”可以被演绎为一连串身体的变形，让自我与其他物种之间的界线被亲身感到，而不只是被论证。
@@ -9409,6 +9520,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Marina Abramović** (2) — 行为艺术家. 出生于塞尔维亚的行为艺术家，自 1970 年代初起以耐力、在场以及表演者与观众的关系为创作核心。 https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87
 - **Maurice Merleau-Ponty** (2) — 法兰西学院哲学家（1908–1961）. 法国现象学家，主张知觉是身体对世界的亲身投入，晚期又把身体与世界描述为同一块“肉身”（la chair）。 https://en.wikipedia.org/wiki/Maurice_Merleau-Ponty
 - **Mehmet Aydın Baytaş** (2) — 人机交互研究者与设计师；曾在科奇大学与查尔默斯理工大学研究人与无人机交互. Mehmet Aydın Baytaş 研究社交无人机的设计，是 Drone Chi 的合著者。
+- **Mengyao Guo** (2) — 哈尔滨工业大学（深圳）未来设计学院与澳门大学研究者. Mengyao Guo 设计能回应呼吸等身体信号的疗愈型 XR 体验。
 - **Moshé Feldenkrais** (2) — 物理学家、柔道教师，费登奎斯方法创始人. 摩谢·费登奎斯（1904–1984）是物理学家和柔道黑带，他发展出一种通过缓慢、专注的动作来学习的方法，以“动中觉察”团体课和手把手的“功能整合”来教授。 https://feldenkrais-method.org
 - **Muhammad Umair** (2) — 兰卡斯特大学人机交互研究者（AffecTech 网络）. Muhammad Umair 在欧盟 AffecTech 网络中设计基于材料的情感界面以支持情绪调节，并与 Höök 团队合作研究生物数据与执行。
 - **Nancy Stark Smith** (2) — 舞者，接触即兴与《Contact Quarterly》的共同创始人. 南希·斯塔克·史密斯（1952–2020）是接触即兴最早的参与者之一，《Contact Quarterly》的共同编辑，也是 Underscore 的创造者。 https://en.wikipedia.org/wiki/Nancy_Stark_Smith
@@ -9476,10 +9588,12 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Amy Huggard** (1) — 设计师；Exertion Games Lab 校友（皇家墨尔本理工大学）. 游戏设计师，主导了《Musical Embrace》，一款由陌生人拥抱枕头状控制器来玩的游戏。
 - **Ana Carolina Navarro** (1) — 里约热内卢联邦大学生物医学工程项目研究者. 研究身体动作教育，尤其是在健康与艺术专业中的 Bartenieff 基本动作。
 - **Ana Paiva** (1) — 里斯本大学高等理工学院教授（GAIPS，INESC-ID）. Ana Paiva 在里斯本领导情感智能体与社交机器人研究。在欧盟 SAFIRA 项目中，Paiva 的团队与 Höök 的 SICS 团队一起做出了 SenToy。
+- **Anastasia Nikolova** (1) — 香港科技大学（广州）设计师. 亲手制作并穿着表现性软性可穿戴作品的设计师。
 - **Andreia Valente** (1) — 里斯本大学高等理工学院 ITI / LARSyS 人机交互研究者. 研究可穿戴触觉生物反馈及其对感知与表现的影响。
 - **Andrés Lucero** (1) — 阿尔托大学交互设计教授. 交互设计研究者，研究参与式、游戏化与第一人称的设计方法。
 - **Angela Chang** (1) — 设计师与研究者；曾在 MIT 媒体实验室 Tangible Media Group. Angela Chang 设计了 ComTouch，一种在通话中加入触碰的振动触觉装置。
 - **Ann Cvetkovich** (1) — 卡尔顿大学文学、艺术与文化比较研究所教授. 女性主义与酷儿研究学者，著有《情感档案》（An Archive of Feelings，2003）和《抑郁：一种公共感受》（Depression: A Public Feeling，2012），是“公共感受”（Public Feelings）研究网络成员。 https://www.dukeupress.edu/learning-from-the-high-priestess
+- **Anna Anderegg** (1) — 编舞家. 瑞士编舞家，作品游走于舞蹈、影像、声音与空间装置之间。
 - **Anna Eaglin** (1) — 人机交互设计研究者（研究时就读于印第安纳大学）. 与 Shaowen Bardzell 一起研究情趣用品及其使用者的设计研究者。
 - **Anna Halprin** (1) — 编舞家，后现代舞蹈与疗愈舞蹈的先驱. 安娜·哈普林（1920–2021）创立旧金山舞者工作坊，与劳伦斯·哈普林共同发展 RSVP 循环，并于 1978 年与女儿达莉亚共同创立塔玛帕学院。 https://en.wikipedia.org/wiki/Anna_Halprin
 - **Annika Lübbert** (1) — 瓦赫宁根大学与阿姆斯特丹先进都市方案研究所研究者. 与 Asaf Bachrach、Julien Laroche、Katrin Heimann、Lior Noy 等人合作，用基于动作的群体方案研究人际协调与集体创造力。
@@ -9516,6 +9630,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Catherine D'Ignazio** (1) — 麻省理工学院城市科学与规划副教授，Data + Feminism Lab 主任. 研究女性主义数据实践的学者、艺术家与设计师，《数据女性主义》（2020）合著者。
 - **Cathy Treadaway** (1) — 卡迪夫城市大学创意实践教授，LAUGH 项目负责人. 研究慈悲设计、游戏化物件以及晚期失智者安适的设计研究者。
 - **Chan Qiu** (1) — 南方科技大学研究者. 南方科技大学的设计研究者，研究面向内感受觉察与睡眠的多感官生物反馈。
+- **Chang Shu** (1) — 伦敦艺术大学创意计算学院研究者. 把戏剧练习带入机器人动作设计的研究者。
 - **Chaolu Wang** (1) — 舞蹈与机器人领域的艺术研究者. 艺术研究者，工作于舞蹈、人形机器人与实时影像之间。
 - **Charles Windlin** (1) — 瑞典皇家理工学院（KTH）交互设计研究者. Charles Windlin 设计并制作了 Soma Bits——实验室用来“用身体画草图”的加热、振动与形变执行器套件。
 - **Charlotte Selver** (1) — 感官觉察教师. 夏洛特·塞尔弗（1901–2003）在柏林师从埃尔莎·金德勒，1938 年移居美国，以“感官觉察”之名教授这一工作，1963 年起也在伊莎兰学院任教。 https://www.sensoryawareness.org
@@ -9523,6 +9638,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Cheng Man-ch'ing** (1) — 太极拳家、画家、诗人与医师（1902–1975）. 杨澄甫弟子，创编三十七式简化太极拳，先在台湾、1964 年起在纽约传授。 https://en.wikipedia.org/wiki/Cheng_Man-ch%27ing
 - **Chia-An Fan** (1) — 东京大学稻见·檜山研究室研究者. 人机交互研究者，研究可穿戴附加机械臂及其佩戴感受。
 - **Chinese Health Qigong Association** (1) — 国家体育总局主管的健身气功全国性组织. 在 2000 年代初把八段锦、易筋经、五禽戏、六字诀等传统功法整理为“健身气功”标准套路的机构。 https://en.wikipedia.org/wiki/Baduanjin_qigong
+- **Chloe Diamond-Lenow** (1) — 纽约州立大学奥尼昂塔分校学者. 女性主义与酷儿研究学者。
 - **Chris Elsden** (1) — 爱丁堡大学设计信息学研究员. 人机交互研究者，研究个人数据、记忆，以及关于数据驱动未来的思辨设计。
 - **Chris Woebken** (1) — 设计师与研究者；Extrapolation Factory 联合创始人. Chris Woebken 是出生于德国的设计师，从事思辨与参与式未来设计。 https://www.chriswoebken.com
 - **Christian Boltanski** (1) — 艺术家（1944–2021）. 法国艺术家，以照片、衣物、灯泡和声音制作关于记忆、缺席与死亡的装置。
@@ -9583,6 +9699,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Elke Reinhuber** (1) — 香港城市大学创意媒体学院副教授. Elke Reinhuber 是媒体艺术家与研究者，从事扩延电影、沉浸式媒体与具身决策的创作研究。
 - **Ellen Pearlman** (1) — 新媒体艺术家、策展人与研究者. 美国艺术家与作者，创作脑机接口与人工智能歌剧，写作关于监控、身体与意识的议题。
 - **Elsa Gindler** (1) — 体操教师，身体教育先驱. 埃尔莎·金德勒（1885–1961）是柏林的体操教师，她与海因里希·雅各比合作的“对人的工作”通过自我观察探索坐、站、走。 https://en.wikipedia.org/wiki/Elsa_Gindler
+- **Emanuela Corti** (1) — 西交利物浦大学工业设计系设计师、研究者. 西交利物浦大学的设计师，从事可穿戴与交互纺织品设计。
 - **Emi Tamaki** (1) — H2L 公司创始人兼 CEO；曾就读于东京大学暦本实验室. 研究者与创业者，制作了用肌肉电刺激驱动手指的 PossessedHand，并创立了身体共享公司 H2L。
 - **Emilie Conrad** (1) — 舞者，Continuum 创始人. 艾米莉·康拉德（1934–2014）是舞者，在海地生活多年后于 1967 年创立 Continuum，一种以呼吸、声音和流体微动作为主的修习。 https://continuummovement.com
 - **Erin Gee** (1) — 艺术家与作曲家. 加拿大艺术家与作曲家，自制生物传感器与机器人乐器，让情绪与身体状态可被听见。 https://eringee.net
@@ -9616,6 +9733,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Giulio Jacucci** (1) — 赫尔辛基大学计算机科学教授. 人机交互研究者，研究生理计算、隐式交互与信息检索；曾牵头欧盟 Symbiotic 研究网络，并主编 Symbiotic Interaction 会议论文集。 https://www.helsinki.fi/en/about-us/people/people-finder/giulio-jacucci-9076
 - **Gonçalo Abreu e Santos** (1) — 现象学与精神病理学研究者. 研究梅洛-庞蒂的身体现象学及其对临床精神医学的意义。
 - **Gopinaath Kannabiran** (1) — 哥本哈根信息技术大学交互设计研究者. 把酷儿、生态女性主义与性的视角带入人机交互与计算艺术。
+- **Grace Grothaus** (1) — 约克大学艺术家、研究者. 创作环境感知主题可穿戴与装置的艺术家，主持 We Are Air Aware 项目。
 - **Grisha Coleman** (1) — 编舞家与媒体艺术家，美国东北大学. 编舞家、作曲者与媒体艺术家，作品包括 echo::system 与 Rehearsal for Everyday Life，把动作、声音与环境联系在一起。
 - **Grégoire Courtine** (1) — 洛桑联邦理工学院神经科学教授；.NeuroRestore 联合主任. 神经科学家，与神经外科医生 Jocelyne Bloch 合作，开发脊髓电刺激与脑-脊髓接口，帮助瘫痪者恢复行走。
 - **Guangrui Fan** (1) — 太原科技大学研究者. 研究人们如何与消费级可穿戴设备及其评分共处。
@@ -9705,6 +9823,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Ka Kei Lee** (1) — 皇家墨尔本理工大学设计学院研究者. 游戏设计研究者，创作关于非人类具身的虚拟现实游戏。
 - **Kareth Schaffer** (1) — 编舞家. 常驻柏林的编舞家，与作曲家 Jonas Hauer 合作的《蝙蝠之舞》（Bat Dances，2026）在“八月舞蹈节”首演。 https://www.visitberlin.de/en/event/bat-dances
 - **Karin Bogdanova** (1) — 代尔夫特理工大学工业设计工程学院 AI DeMoS 实验室研究者. 代尔夫特理工大学的设计研究者，借助实用主义美学与服务使用者的经验研究基于人工智能的心理健康工具。
+- **Karolina Żyniewicz** (1) — 艺术家、研究者. 在生物实验室中创作的艺术家与研究者，常以自己的身体为材料。
 - **Kate Marsh** (1) — 舞蹈艺术家与研究者，考文垂大学舞蹈研究中心（C-DaRE）. 残障舞蹈艺术家与研究者，其关于具身性的研究主张：残障舞者在与自身身体和辅助技术一起运动方面拥有独特的专长。
 - **Kate Truitt** (1) — 临床心理学家，Truitt Institute. 研究以触摸为基础、结合神经科学的创伤治疗方法。
 - **Katherine Rees** (1) — 可穿戴技术与舞蹈人类学方向的设计师与研究者. 结合舞蹈人类学、感官民族志与可穿戴原型制作来研究创作过程的研究者。
@@ -9730,6 +9849,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Laura Devendorf** (1) — 科罗拉多大学博尔德分校 ATLAS 研究所与信息科学系副教授，Unstable Design Lab 负责人. Laura Devendorf 是设计师与艺术家，研究编织、智能织物与人机混合制造。 https://unstable.design
 - **Laura Forlano** (1) — 美国东北大学艺术与设计、传播学教授. 美国设计研究者与作者，研究残障、女性主义技术科学，以及与自动胰岛素系统共同生活。 https://www.lauraforlano.org/
 - **Laura Mojica** (1) — 生成认知（enactive）取向的哲学学者. 哲学学者，曾在墨西哥城的都会自治大学（UAM）和冲绳科学技术大学院大学（OIST）工作，研究规范性、人造物与感觉运动整合的生成认知解释。 https://doi.org/10.1007/s11097-025-10103-5
+- **Laurah E. Klepinger** (1) — 尤蒂卡大学学者. 研究瑜伽、性别与具身的学者。
 - **Laurence J. Kirmayer** (1) — 麦吉尔大学 James McGill 讲席教授，社会与跨文化精神医学部主任. 文化精神医学家，研究具身性、隐喻、安慰剂效应以及文化对病痛体验的塑造。
 - **Lee Bul** (1) — 艺术家. 韩国艺术家，横跨表演、雕塑与装置，关注技术、性别、乌托邦与身体。 https://en.wikipedia.org/wiki/Lee_Bul
 - **Lenart Škof** (1) — 斯洛文尼亚科佩尔科研中心哲学与宗教研究所所长. 斯洛文尼亚呼吸哲学与伦理学学者，著有《亲近之息：主体间性、伦理与和平》（Breath of Proximity，2015），并合编《呼吸的氛围》（Atmospheres of Breathing，2018）。 https://link.springer.com/referencework/10.1007/978-3-031-75780-8
@@ -9760,6 +9880,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Manyi Pei** (1) — 上海戏剧学院舞台美术系研究者. Manyi Pei 在上海戏剧学院研究视觉艺术与舞台美术。
 - **Marcelo M. Wanderley** (1) — 麦吉尔大学音乐技术教授；IDMIL 实验室. 音乐技术研究者，以数字乐器、手势与演奏者身体方面的研究著称。
 - **Marcel·lí Antúnez Roca** (1) — 艺术家；La Fura dels Baus 联合创始人. 加泰罗尼亚艺术家，离开 La Fura dels Baus 后创作“机电表演”，让外骨骼、机器人与观众共同操控身体。 https://www.marceliantunez.com/
+- **Margaret Minsky** (1) — 香港科技大学（广州）研究者. 以早期计算触觉研究著称，现从事可穿戴与具身交互研究。
 - **Margherita Pevere** (1) — 生物艺术艺术家与研究者. 意大利艺术家，以活体物质、细菌以及会渗漏、会衰老的身体进行创作。
 - **Mariam Hassib** (1) — 人机交互研究者（HeartChat 期间在慕尼黑大学）. 人机交互研究者，研究用于沟通的生理传感，以及情感与脑机界面。
 - **Marian Chace** (1) — 舞者，舞动治疗的奠基人. 玛丽安·蔡斯（1896–1970）出身丹尼肖恩舞蹈学校，1942 年起在圣伊丽莎白医院与精神科病人一起跳舞，1966 年成为美国舞蹈治疗协会首任主席。 https://en.wikipedia.org/wiki/Marian_Chace
@@ -9775,6 +9896,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Marta Matamala-Gomez** (1) — 巴塞罗那大学认知、发展与教育心理学系研究者. 神经科学研究者，以虚拟现实与感觉反馈研究身体表征、疼痛与康复。
 - **Marta Pyvovarenko** (1) — 乌克兰创伤心理学者. 乌克兰创伤研究者，专长于创伤后应激障碍（PTSD）的康复，并培训心理健康从业者。 https://www.routledge.com/The-Body-Remembers-Freedom-Somatic-Interventions-in-Times-of-Crisis/Kolcio-Pyvovarenko-Rose/p/book/9789815352290
 - **Marte Roel Lesur** (1) — i_mBODY 实验室（马德里卡洛斯三世大学）与苏黎世大学研究者，BeAnotherLab 成员. Marte Roel Lesur 横跨心理学与设计研究身体知觉与身体自我，也是 BeAnotherLab 团体的成员。
+- **Martijn ten Bhömer** (1) — 澳门大学设计研究者. 以智能纺织品与贴身交互研究著称的设计研究者。
 - **Martin Hachet** (1) — 法国国家信息与自动化研究所波尔多中心研究主任（Potioc 团队）. 研究面向学习、艺术与安适的有形与增强交互的学者。
 - **Martin Pleiß** (1) — 研究者；奥斯陆大学 RITMO 节奏、时间与运动跨学科研究中心博士. 研究虚拟现实中新异事物、感知与行动的现象学。
 - **Mary Overlie** (1) — 编舞家，“六观点”的开创者. 玛丽·奥弗利（1946–2020）是编舞家与教师，开创“六观点”（空间、形状、时间、情感、动作、故事），1978 年起在纽约大学实验剧场系教授。 https://en.wikipedia.org/wiki/Mary_Overlie
@@ -9789,10 +9911,10 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Max More** (1) — 哲学家；Extropy Institute 联合创始人. 生于英国的哲学家，通过 1990 年代的“外熵原则”塑造了当代超人类主义，曾领导 Alcor 生命延续基金会。
 - **Max Rheiner** (1) — 媒体艺术家；Birdly 创作者与 Somniacs 创始人；曾任教于苏黎世艺术大学. Max Rheiner 是瑞士媒体艺术家，在苏黎世艺术大学开发了 Birdly。
 - **Maxine Sheets-Johnstone** (1) — 俄勒冈大学哲学家，前舞者与编舞家. 由舞者转为现象学家，她主张运动而非静止的身体，才是思考、感受与自我的根基。 https://en.wikipedia.org/wiki/Maxine_Sheets-Johnstone
+- **Maya İdil Soylu** (1) — 毕尔肯大学设计师. 毕尔肯大学的设计师，制作具有传感功能的首饰。
 - **Melike Şahinol** (1) — 科学技术社会学研究者，伊斯坦布尔东方研究所（Orient-Institut Istanbul）. 社会学研究者，研究人类增强、脑机接口研究与为儿童 3D 打印的假肢，把身体与技术合在一起看作「身体技术」（somatechnics）。
 - **Mencius** (1) — 儒家哲学家（约前 372–前 289）. 儒家亚圣，主张性善，认为道德生命如身体一般需要以气与日常修养来滋养。 https://en.wikipedia.org/wiki/Mencius
 - **Mengxi Liu** (1) — 德国人工智能研究中心（DFKI）与凯泽斯劳滕-兰道大学研究者. 可穿戴计算研究者，研究生理感测与生物反馈。
-- **Mengyao Guo** (1) — 哈尔滨工业大学（深圳）未来设计学院与澳门大学研究者. Mengyao Guo 设计能回应呼吸等身体信号的疗愈型 XR 体验。
 - **Merce Cunningham** (1) — 编舞家（1919–2009）. 美国编舞家，使用偶然程序、影像以及自 1989 年起的 Life Forms 软件来创作舞蹈。 https://www.mercecunningham.org/
 - **Mia Huong Nguyen** (1) — 新加坡国立大学增强人类实验室博士研究者. 研究以肠胃为界面的交互：从腹部声音感知情绪，并用声音触觉反馈塑造胃部感受。 https://ahlab.org/projects/gutio/
 - **Michael Arnold Mages** (1) — 东北大学（波士顿）设计研究者. Michael Arnold Mages 是东北大学的设计研究者，与 Stephen Neely 合著《Somaesthetic Design》（2026）。
@@ -9959,6 +10081,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Tina Stromsted** (1) — 荣格分析师、舞蹈/动作治疗师与身体动作教育者. 美国荣格精神分析师、注册舞蹈/动作治疗师与身体动作教育者，临床实践约四十年；其 Soul's Body 中心把荣格深度心理工作、身体学与真实动作（Authentic Movement）结合在一起。 https://www.tinastromsted.com
 - **Tom Calvert** (1) — 西蒙弗雷泽大学交互艺术与技术学院荣休教授. 计算机科学家，领导西蒙弗雷泽大学团队开发了面向编舞家的人体动画工具 Life Forms（后称 DanceForms）。
 - **Tomáš Oramus** (1) — 布拉格表演艺术学院（AMU）研究者. 与 Petr Neubauer 合作，以游戏、声音与生理数据作为创作材料。
+- **Tongxin Sun** (1) — 清华大学未来实验室研究者. 清华大学研究者，与老年人共同设计音乐与实体交互体验。
 - **Tony Shu** (1) — 生物工程师；2024 年获麻省理工学院博士学位，Hugh Herr 生物机电组骨整合机械神经假肢研究的第一作者. 生物工程师，在麻省理工学院 Hugh Herr 团队开发骨锚定、由神经控制的腿部假肢。
 - **Tristan Braud** (1) — 香港科技大学助理教授. 增强现实与网络系统研究者，参与增强现实表演的创作。
 - **Tu Weiming** (1) — 儒家哲学家；哈佛大学与北京大学荣休教授. 当代新儒家代表人物，为现代世界重新诠释“修身”与“体知”。 https://en.wikipedia.org/wiki/Tu_Weiming
@@ -9994,8 +10117,10 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Yang Chengfu** (1) — 太极拳宗师（1883–1936）. 杨露禅之孙，定型了杨式大架太极拳，并在北京、上海、南京等地广泛传授。 https://en.wikipedia.org/wiki/Yang_Chengfu
 - **Yeup Hur** (1) — 埃因霍温理工大学工业设计系研究者. 设计研究者，为身体与动作导向的交互设计教学构建框架。
 - **Yi Je-ma** (1) — 朝鲜王朝医学家与思想家（1837–1900）. 朝鲜王朝时期医学家，在《东医寿世保元》（1894）中创立四象医学。 https://en.wikipedia.org/wiki/Yi_Je-ma
+- **Yin Chang** (1) — 上海建桥大学设计师、研究者. 设计能模拟身体状况的交互首饰。
 - **Yingtong Lu** (1) — 东南大学计算机科学与工程学院研究者. Zhuying Li 团队的人机交互研究者，设计社交身体游戏以及共享肢体、多余肢体的身体游戏。
 - **Yiran Zhao** (1) — 康奈尔大学博士研究者（People-Aware Computing Lab）. 移动健康研究者，研究在当下作用于身体的可穿戴设备，例如用情感触摸缓解焦虑。
+- **Yixuan Wang** (1) — 南开大学软件学院研究者. 南开大学研究者，研究帮助表达疼痛的交互工具。
 - **Yiyun Li** (1) — 普利茅斯大学舞蹈研究者. 舞蹈研究者，从事特定场域即兴、影像舞蹈与民族志。
 - **Yohta Kitagawa** (1) — 庆应义塾大学研究者. 设计研究者，关注公共物件中的生理痕迹与物质关系。
 - **Yoichi Ochiai** (1) — 媒体艺术家；筑波大学副教授（Digital Nature Group）. 日本媒体艺术家与计算机科学家（1987 年生），提出“计算机自然”（Digital Nature），把计算视为一种与物质、身体和风景融为一体的新自然。 https://digitalnature.slis.tsukuba.ac.jp/
@@ -10003,6 +10128,7 @@ Drone Chi、软体与充气机器人、用身体去感受的机器人。
 - **Yolande Strengers** (1) — 莫纳什大学数字技术与社会教授. 技术社会学者，研究智能家居、性别与亲密技术，《The Smart Wife》（2020）合著者。
 - **Yoon Kyung Shon** (1) — 马里兰大学帕克分校计算机科学研究者. 与 Pablo E. Paredes 合作，研究用于缓解压力的可穿戴电刺激。
 - **Yorghos Voutos** (1) — 西阿提卡大学信息与计算机工程系研究者. 研究舞蹈与文化遗产的知识表示，并与雅典大学的舞蹈哲学研究者合作。
+- **Yuan Feng** (1) — 中国美术学院设计师. 中国美术学院的设计师，以呼吸与扩展现实进行创作。
 - **Yuehui Long** (1) — 上海体育大学艺术学院研究者. 研究舞蹈、身体与数字技术。
 - **Yuheng Tao** (1) — 新加坡国立大学设计与工程学院研究者. 研究用于运动与呼吸的柔性气动可穿戴设备。
 - **Yun Ho** (1) — 芝加哥大学人机融合实验室博士生. 人机交互研究者与艺术家，制作辅助身体的肌肉电刺激系统，包括由 AI 生成的肌肉引导。 https://yunho7464.github.io/
