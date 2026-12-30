@@ -2,9 +2,9 @@
 
 > A catalog of soma design and somaesthetic interaction design, centred on Kristina Höök's lineage: research prototypes, design methods, somatic practices, artworks, performances and theory that treat body and mind as one soma, felt from within. Fields: foundations (somaesthetics, phenomenology, East Asian body-mind thought), somatic practices, soma design methods, somaesthetic interaction design, augmented and transhuman bodies, affective loops and biodata, movement and somatic art, intimate and feminist soma design, health and care, social soma, and soma with machines, AI and XR. Compiled by Reality Design Lab as idea material for designers, researchers, artists and students. Each work lists its core idea, how it works, and links to its paper, video and images.
 
-783 creators, 929 works (Foundations: Soma & Somaesthetics (82), Somatic Practices (75), Soma Design Methods (94), Somaesthetic Interaction Design (32), Augmented & Transhuman Soma (212), Affective Loops & Biodata (82), Movement, Dance & Somatic Art (119), Intimate, Feminist & Queer Soma (61), Health, Care & Wellbeing (46), Social & Collective Soma (42), Soma with Machines, AI & XR (84)), 779 with papers, 294 people, institutions & websites, updated 2026-12-27. Bilingual (English / Simplified Chinese).
+804 creators, 941 works (Foundations: Soma & Somaesthetics (82), Somatic Practices (77), Soma Design Methods (97), Somaesthetic Interaction Design (33), Augmented & Transhuman Soma (213), Affective Loops & Biodata (82), Movement, Dance & Somatic Art (121), Intimate, Feminist & Queer Soma (61), Health, Care & Wellbeing (46), Social & Collective Soma (45), Soma with Machines, AI & XR (84)), 791 with papers, 294 people, institutions & websites, updated 2026-12-30. Bilingual (English / Simplified Chinese).
 
-Built by Reality Design Lab (https://reality.design). How to cite: Reality Design Lab. Somatic Reality Inspire: a bilingual gallery of soma design. https://somatic.reality.design/ (updated 2026-12-27).
+Built by Reality Design Lab (https://reality.design). How to cite: Reality Design Lab. Somatic Reality Inspire: a bilingual gallery of soma design. https://somatic.reality.design/ (updated 2026-12-30).
 
 ## Full catalog
 
@@ -17,15 +17,15 @@ Built by Reality Design Lab (https://reality.design). How to cite: Reality Desig
 ## Fields
 
 - [Foundations: Soma & Somaesthetics](https://somatic.reality.design/#field-foundations): The ideas under soma design: the body-mind as one living whole, felt from within, and the philosophy of cultivating it. (82 works)
-- [Somatic Practices](https://somatic.reality.design/#field-practices): The practices soma designers train in and borrow from: movement education, meditation, breath, martial and dance traditions that treat body and mind as one. (75 works)
-- [Soma Design Methods](https://somatic.reality.design/#field-methods): How to design from the body: first-person inquiry, estrangement, somatic training of the designer, bodystorming, material exploration, articulating felt experience. (94 works)
-- [Somaesthetic Interaction Design](https://somatic.reality.design/#field-somaesthetic): Interactive systems that help us feel our own body-mind more richly: soma mats, breathing lights, heat, shape-change, sound and garments. (32 works)
-- [Augmented & Transhuman Soma](https://somatic.reality.design/#field-augmented): Technology that extends the felt body: extra limbs, new senses, muscles moved by computers, brain–computer interfaces, cyborg art, and the transhuman and posthuman ideas behind them, read from the soma rather than from the machine. (212 works)
+- [Somatic Practices](https://somatic.reality.design/#field-practices): The practices soma designers train in and borrow from: movement education, meditation, breath, martial and dance traditions that treat body and mind as one. (77 works)
+- [Soma Design Methods](https://somatic.reality.design/#field-methods): How to design from the body: first-person inquiry, estrangement, somatic training of the designer, bodystorming, material exploration, articulating felt experience. (97 works)
+- [Somaesthetic Interaction Design](https://somatic.reality.design/#field-somaesthetic): Interactive systems that help us feel our own body-mind more richly: soma mats, breathing lights, heat, shape-change, sound and garments. (33 works)
+- [Augmented & Transhuman Soma](https://somatic.reality.design/#field-augmented): Technology that extends the felt body: extra limbs, new senses, muscles moved by computers, brain–computer interfaces, cyborg art, and the transhuman and posthuman ideas behind them, read from the soma rather than from the machine. (213 works)
 - [Affective Loops & Biodata](https://somatic.reality.design/#field-affect): Emotion as a bodily, felt process: affective loops, biosignals as design material, interoception, and the ambiguity of body data. (82 works)
-- [Movement, Dance & Somatic Art](https://somatic.reality.design/#field-movement): The moving body in dance, performance, sport, play and art, and the computing built around it. (119 works)
+- [Movement, Dance & Somatic Art](https://somatic.reality.design/#field-movement): The moving body in dance, performance, sport, play and art, and the computing built around it. (121 works)
 - [Intimate, Feminist & Queer Soma](https://somatic.reality.design/#field-intimate): Designing for bodies that design has ignored or made taboo: menstruation, pleasure, fertility, menopause, queer and trans bodies. (61 works)
 - [Health, Care & Wellbeing](https://somatic.reality.design/#field-care): Somatic approaches to pain, rehabilitation, stress and mental health, where feeling better starts from feeling more. (46 works)
-- [Social & Collective Soma](https://somatic.reality.design/#field-social): Intercorporeality: feeling each other's bodies through mediated touch, shared breath and heartbeat, and collective movement. (42 works)
+- [Social & Collective Soma](https://somatic.reality.design/#field-social): Intercorporeality: feeling each other's bodies through mediated touch, shared breath and heartbeat, and collective movement. (45 works)
 - [Soma with Machines, AI & XR](https://somatic.reality.design/#field-machines-xr): Soma design meets drones, robots, machine learning, virtual bodies and more-than-human others. (84 works)
 
 ## Website

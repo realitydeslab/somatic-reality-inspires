@@ -1,0 +1,1129 @@
+{
+ "batch": "latest-2026-12j",
+ "creators": [
+  {
+   "id": "alexandra-baybutt",
+   "name": "Alexandra Baybutt",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Somatic movement educator and researcher, University College London",
+   "role_zh": "伦敦大学学院身心动作教育者、研究者",
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "bio": "Movement educator and researcher, certified as a Laban/Bartenieff Movement Analyst in 2010.",
+   "bio_zh": "动作教育者与研究者，2010 年获拉班／巴特尼夫动作分析师认证。",
+   "why": "Brings Laban/Bartenieff work to musicians, so that playing starts from the moving body.",
+   "why_zh": "把拉班／巴特尼夫动作体系带给音乐家，让演奏从运动的身体开始。",
+   "disciplines": [
+    "somatics",
+    "dance"
+   ],
+   "links": {
+    "site": "https://alexandrabaybutt.co.uk/"
+   },
+   "connected_to": [
+    "maya-felixbrodt"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "maya-felixbrodt",
+   "name": "Maya Felixbrodt",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Violist, composer and performer; founder of Moving Strings",
+   "role_zh": "中提琴手、作曲者与表演者，Moving Strings 创始人",
+   "based": "Amsterdam, NL",
+   "based_zh": "阿姆斯特丹，荷兰",
+   "bio": "Amsterdam-based violist and experimental musician who works across music, movement and improvisation.",
+   "bio_zh": "常驻阿姆斯特丹的中提琴手与实验音乐人，创作横跨音乐、动作与即兴。",
+   "why": "Founded an ensemble whose musicians move as part of making sound.",
+   "why_zh": "创立了一个让音乐家以动作参与发声的合奏团体。",
+   "disciplines": [
+    "art",
+    "somatics"
+   ],
+   "links": {
+    "site": "https://www.movingstrings.com/"
+   },
+   "connected_to": [
+    "alexandra-baybutt"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "belinda-johnson",
+   "name": "Belinda Johnson",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Sociologist, RMIT University; Dancekin Collective",
+   "role_zh": "皇家墨尔本理工大学社会学者，Dancekin Collective 成员",
+   "based": "Melbourne, AU",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "Researcher in RMIT's Social Equity Research Centre whose work joins applied sociology, lived experience and dance.",
+   "bio_zh": "皇家墨尔本理工大学社会公平研究中心研究者，把应用社会学、生活经验与舞蹈结合起来。",
+   "why": "Treats dancing together as a way of doing social research on disability.",
+   "why_zh": "把一起跳舞当作研究残障议题的社会学方法。",
+   "disciplines": [
+    "dance",
+    "health"
+   ],
+   "links": {},
+   "connected_to": [
+    "tamara-borovica",
+    "tristan-sinclair"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tamara-borovica",
+   "name": "Tamara Borovica",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, RMIT University; Dancekin Collective",
+   "role_zh": "皇家墨尔本理工大学研究者，Dancekin Collective 成员",
+   "based": "Melbourne, AU",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "RMIT researcher who works with creative and embodied methods.",
+   "bio_zh": "皇家墨尔本理工大学研究者，采用创造性与具身的研究方法。",
+   "why": "Co-develops a dance-somatic form of sociological inquiry with dancers with Down syndrome.",
+   "why_zh": "与唐氏综合征舞者共同发展一种舞蹈—身心式的社会学探究。",
+   "disciplines": [
+    "dance",
+    "health"
+   ],
+   "links": {},
+   "connected_to": [
+    "belinda-johnson",
+    "tristan-sinclair"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "tristan-sinclair",
+   "name": "Tristan Sinclair",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Dance artist and choreographer; founder of Dancekin Collective",
+   "role_zh": "舞蹈艺术家、编舞者，Dancekin Collective 创始人",
+   "based": "Melbourne, AU",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "Dance artist who established Dancekin Collective in 2025, after research workshops at RMIT.",
+   "bio_zh": "舞蹈艺术家，在皇家墨尔本理工大学的研究工作坊之后，于 2025 年创立 Dancekin Collective。",
+   "why": "Builds an ensemble in which dancers with Down syndrome help set the artistic direction.",
+   "why_zh": "建立了一个由唐氏综合征舞者共同决定艺术方向的舞团。",
+   "disciplines": [
+    "dance"
+   ],
+   "links": {},
+   "connected_to": [
+    "belinda-johnson",
+    "tamara-borovica"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "daniela-perazzo",
+   "name": "Daniela Perazzo",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Dance scholar, Kingston University London",
+   "role_zh": "伦敦金斯顿大学舞蹈学者",
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "bio": "Dance scholar interested in the politics of movement.",
+   "bio_zh": "关注动作之政治性的舞蹈学者。",
+   "why": "Asks what somatic practice can offer to institutions that usually think only in concepts.",
+   "why_zh": "追问身心修习能为习惯只用概念思考的机构带来什么。",
+   "disciplines": [
+    "dance",
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "elinor-rowlands",
+   "name": "Elinor Rowlands",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Artist and practice-based researcher, Nottingham Trent University",
+   "role_zh": "诺丁汉特伦特大学艺术家、实践型研究者",
+   "based": "London, UK",
+   "based_zh": "伦敦，英国",
+   "bio": "Autistic multidisciplinary artist working with text, voice, recorded media and live performance; founder of Magical Women.",
+   "bio_zh": "自闭症跨媒介艺术家，以文字、声音、录制媒介与现场表演创作，Magical Women 的创办者。",
+   "why": "Develops stimming, the repeated self-soothing movement, as an artistic and somatic method.",
+   "why_zh": "把自我刺激行为（stimming，反复的自我安抚动作）发展为艺术与身心方法。",
+   "disciplines": [
+    "art",
+    "somatics"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "vidmina-stasiulyte",
+   "name": "Vidmina Stasiulytė",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Fashion and textile researcher, University of Borås",
+   "role_zh": "布罗斯大学时装与纺织研究者",
+   "based": "Borås, SE",
+   "based_zh": "布罗斯，瑞典",
+   "bio": "Researcher of sonic fashion, whose 2020 doctoral thesis at the University of Borås was titled Wearing Sound.",
+   "bio_zh": "声音时装研究者，2020 年在布罗斯大学完成博士论文 Wearing Sound。",
+   "why": "Designs and describes clothes by how they sound to the person wearing them.",
+   "why_zh": "从穿着者听到的声音出发，设计并描述衣物。",
+   "disciplines": [
+    "design",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [
+    "sally-e-dean",
+    "charlotte-ostergaard"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "charlotte-ostergaard",
+   "name": "Charlotte Østergaard",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Costume and textile artist-researcher, Lund University",
+   "role_zh": "隆德大学服装与纺织艺术研究者",
+   "based": "Lund, SE",
+   "based_zh": "隆德，瑞典",
+   "bio": "Researcher-practitioner in textile and costume.",
+   "bio_zh": "从事纺织与戏服实践的研究者。",
+   "why": "Explores costume as something bodies sense and move with together.",
+   "why_zh": "探索戏服如何成为身体共同感受、共同运动的对象。",
+   "disciplines": [
+    "design",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [
+    "vidmina-stasiulyte",
+    "sally-e-dean"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "sally-e-dean",
+   "name": "Sally E. Dean",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Somatic practitioner and performance researcher, Oslo National Academy of the Arts",
+   "role_zh": "奥斯陆国立艺术学院身心实践者、表演研究者",
+   "based": "Oslo, NO",
+   "based_zh": "奥斯陆，挪威",
+   "bio": "Performer, teacher and researcher working between somatics, costume and performance.",
+   "bio_zh": "在身心学、戏服与表演之间工作的表演者、教师与研究者。",
+   "why": "Designs costume from the sensation it gives the wearer.",
+   "why_zh": "从穿着者的感受出发设计戏服。",
+   "disciplines": [
+    "somatics",
+    "dance"
+   ],
+   "links": {
+    "site": "https://www.sallyedean.com/"
+   },
+   "connected_to": [
+    "vidmina-stasiulyte",
+    "charlotte-ostergaard"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "allison-tzaphira-stern",
+   "name": "Allison (Tzaphira) Stern",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Dance activist and independent researcher",
+   "role_zh": "舞蹈行动者、独立研究者",
+   "based": "Israel",
+   "based_zh": "以色列",
+   "bio": "Independent researcher and facilitator of somatic movement and dance improvisation.",
+   "bio_zh": "独立研究者，带领身心动作与舞蹈即兴。",
+   "why": "Examines honestly where somatic work stops being enough under political violence.",
+   "why_zh": "坦诚地检视身心工作在政治暴力之下何处不再足够。",
+   "disciplines": [
+    "dance",
+    "somatics"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "jenna-hubbard",
+   "name": "Jenna Hubbard",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Dance artist and independent scholar",
+   "role_zh": "舞蹈艺术家、独立学者",
+   "based": "UK",
+   "based_zh": "英国",
+   "bio": "Dance artist-researcher who led The Moving Canvas Project with Adele Keeley at Arts University Bournemouth.",
+   "bio_zh": "舞蹈艺术研究者，与 Adele Keeley 在伯恩茅斯艺术大学共同主持 The Moving Canvas Project。",
+   "why": "Works on what dancers feel when drawing and moving happen at once.",
+   "why_zh": "研究舞者在绘画与动作同时发生时的感受。",
+   "disciplines": [
+    "dance"
+   ],
+   "links": {},
+   "connected_to": [
+    "adele-keeley"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "adele-keeley",
+   "name": "Adele Keeley",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Costume researcher, Arts University Bournemouth",
+   "role_zh": "伯恩茅斯艺术大学戏服研究者",
+   "based": "Bournemouth, UK",
+   "based_zh": "伯恩茅斯，英国",
+   "bio": "Costume and performance design academic at Arts University Bournemouth.",
+   "bio_zh": "伯恩茅斯艺术大学的戏服与表演设计学者。",
+   "why": "Turns costume into a surface that is drawn on while it is worn.",
+   "why_zh": "把戏服变成穿在身上时被描画的表面。",
+   "disciplines": [
+    "design",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [
+    "jenna-hubbard"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "adesola-akinleye",
+   "name": "Adesola Akinleye",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Choreographer and dance scholar, Texas Woman's University",
+   "role_zh": "得克萨斯女子大学编舞家、舞蹈学者",
+   "based": "Denton, US",
+   "based_zh": "丹顿，美国",
+   "bio": "Dance artist and scholar who co-directs DancingStrong Movement Lab with Helen Kindred.",
+   "bio_zh": "舞蹈艺术家与学者，与 Helen Kindred 共同主持 DancingStrong Movement Lab。",
+   "why": "Thinks of the body as made with its place, from Africanist and Indigenous relational philosophy.",
+   "why_zh": "从非洲与原住民的关系哲学出发，把身体理解为与地方共同生成。",
+   "disciplines": [
+    "dance",
+    "philosophy"
+   ],
+   "links": {},
+   "connected_to": [
+    "helen-kindred"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "helen-kindred",
+   "name": "Helen Kindred",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Dance artist and researcher, Northern School of Contemporary Dance",
+   "role_zh": "北方当代舞蹈学院舞蹈艺术家、研究者",
+   "based": "Leeds, UK",
+   "based_zh": "利兹，英国",
+   "bio": "Dance artist and educator who co-directs DancingStrong Movement Lab with Adesola Akinleye.",
+   "bio_zh": "舞蹈艺术家与教育者，与 Adesola Akinleye 共同主持 DancingStrong Movement Lab。",
+   "why": "Writes movement scores that train attention to place.",
+   "why_zh": "撰写训练人感知地方的动作谱。",
+   "disciplines": [
+    "dance",
+    "somatics"
+   ],
+   "links": {},
+   "connected_to": [
+    "adesola-akinleye"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "elina-hytonen-ng",
+   "name": "Elina Hytönen-Ng",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Ethnomusicologist, University of Eastern Finland",
+   "role_zh": "东芬兰大学民族音乐学者",
+   "based": "Finland",
+   "based_zh": "芬兰",
+   "bio": "Ethnomusicologist who studies contemporary lamenting in Finland, partly by learning it.",
+   "bio_zh": "民族音乐学者，研究当代芬兰的哭歌，并亲自学习这门传统。",
+   "why": "Describes from within what lamenting does to breath, voice and body.",
+   "why_zh": "从内部描述哭歌如何作用于呼吸、嗓音与身体。",
+   "disciplines": [
+    "philosophy",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "ying-lan-sertori",
+   "name": "Ying-Lan Sertori",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Interior design researcher, RMIT University",
+   "role_zh": "皇家墨尔本理工大学室内设计研究者",
+   "based": "Melbourne, AU",
+   "based_zh": "墨尔本，澳大利亚",
+   "bio": "Researcher in interior design at RMIT School of Architecture and Urban Design.",
+   "bio_zh": "皇家墨尔本理工大学建筑与城市设计学院的室内设计研究者。",
+   "why": "Proposes moving and improvising as a way to decide whether and how to design a place.",
+   "why_zh": "主张以动作与即兴来判断一个地方是否需要设计、如何设计。",
+   "disciplines": [
+    "design"
+   ],
+   "links": {},
+   "connected_to": [],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "adan-coronado-toloba",
+   "name": "Adan Coronado Toloba",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Movement teacher, RESAD; doctoral researcher, Universidad Rey Juan Carlos",
+   "role_zh": "西班牙皇家高等戏剧学院（RESAD）动作教师，胡安·卡洛斯国王大学博士研究者",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Actor, dancer and movement teacher who has taught at Estudio Schinca and researches bodily expression.",
+   "bio_zh": "演员、舞者与动作教师，曾在 Estudio Schinca 任教，研究身体表现。",
+   "why": "Reconstructs the teaching logic of the Schinca method.",
+   "why_zh": "重建 Schinca 方法的教学逻辑。",
+   "disciplines": [
+    "dance",
+    "somatics"
+   ],
+   "links": {},
+   "connected_to": [
+    "liuba-gonzalez-cid"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "liuba-gonzalez-cid",
+   "name": "Liuba González Cid",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Theatre researcher, Universidad Rey Juan Carlos",
+   "role_zh": "胡安·卡洛斯国王大学戏剧研究者",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Theatre researcher and co-author of the study of the Schinca method.",
+   "bio_zh": "戏剧研究者，Schinca 方法研究的合著者。",
+   "why": "Links conscious body work to expression on stage.",
+   "why_zh": "把有意识的身体训练与舞台表现联系起来。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "links": {},
+   "connected_to": [
+    "adan-coronado-toloba"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "paula-ferreira-gonzalez",
+   "name": "Paula Ferreira González",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Neuro AI and Robotics Group, Cajal Neuroscience Center (CSIC)",
+   "role_zh": "卡哈尔神经科学中心（CSIC）神经人工智能与机器人组研究者",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Researcher on how people experience lower-limb exoskeletons.",
+   "bio_zh": "研究人如何体验下肢外骨骼。",
+   "why": "Measures whether an assisted step still feels like one's own.",
+   "why_zh": "测量被辅助的一步是否仍让人觉得是自己迈出的。",
+   "disciplines": [
+    "engineering",
+    "health"
+   ],
+   "links": {},
+   "connected_to": [
+    "pablo-lanillos"
+   ],
+   "discovered_via": "seed"
+  },
+  {
+   "id": "pablo-lanillos",
+   "name": "Pablo Lanillos",
+   "name_zh": "",
+   "kind": "person",
+   "role": "Researcher, Neuro AI and Robotics Group, Cajal Neuroscience Center (CSIC)",
+   "role_zh": "卡哈尔神经科学中心（CSIC）神经人工智能与机器人组研究者",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Researcher on body perception and the self in humans and robots.",
+   "bio_zh": "研究人与机器人的身体感知与自我。",
+   "why": "Connects the science of body ownership with robot design.",
+   "why_zh": "把身体拥有感的科学与机器人设计连接起来。",
+   "disciplines": [
+    "engineering"
+   ],
+   "links": {},
+   "connected_to": [
+    "paula-ferreira-gonzalez"
+   ],
+   "discovered_via": "seed"
+  }
+ ],
+ "works": [
+  {
+   "id": "alexandra-baybutt--moving-strings-play-as-we-are",
+   "creator_ids": [
+    "alexandra-baybutt",
+    "maya-felixbrodt"
+   ],
+   "title": "Moving Strings and Play as We Are",
+   "year": 2026,
+   "field": "movement",
+   "sub": "somatic-art",
+   "also": [
+    "somaesthetic",
+    "practices"
+   ],
+   "modalities": [
+    "voice-sound",
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "Musicians rehearse, compose and perform as moving bodies in two linked projects, an ensemble and a workshop practice. The article draws no line between knowledge of the body and knowledge as a body, and counts performer, instrument and sound as one 'body'.",
+   "description_zh": "在两个相连的项目（一个合奏团体与一套工作坊实践）中，音乐家以运动的身体来排练、创作和演出。文章不区分“关于身体的知识”与“作为身体的知识”，并把演奏者、乐器与声音视为同一个“身体”。",
+   "idea_en": "Classical training puts the sound above the musician; starting from movement gives the musician's body back to the music.",
+   "idea_zh": "古典训练把声音置于音乐家之上；从动作出发，音乐家的身体才回到音乐之中。",
+   "method": "Practice research that applies the Laban/Bartenieff Movement System and dance improvisation to rehearsing, creating and performing music.",
+   "method_zh": "实践型研究，把拉班／巴特尼夫动作体系与舞蹈即兴用于音乐的排练、创作与演出。",
+   "keywords": [
+    "Laban/Bartenieff",
+    "somatic sound practice",
+    "improvisation",
+    "ensemble",
+    "musicians"
+   ],
+   "source_url": "https://www.movingstrings.com/",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [
+    "Gaudeamus Festival 2023"
+   ],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00166_1",
+    "doi": "10.1386/jdsp_00166_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices 18.2 (2026)",
+    "title": "Moving Strings and Play as We Are: Interdisciplinary somatic sound practice-research"
+   },
+   "images": [
+    "https://www.movingstrings.com/uploads/1/0/4/7/10476159/f-lice-hofhuizen-gaudeamus-dag-3-8-sept-2023-1408.jpg"
+   ]
+  },
+  {
+   "id": "belinda-johnson--becoming-dancekin",
+   "creator_ids": [
+    "belinda-johnson",
+    "tamara-borovica",
+    "tristan-sinclair"
+   ],
+   "title": "Becoming Dancekin",
+   "year": 2026,
+   "field": "social",
+   "sub": "collective",
+   "also": [
+    "movement",
+    "care"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "body-politics",
+    "care-healing"
+   ],
+   "kind": "paper",
+   "description": "Dancekin is a Melbourne ensemble of dancers with and without Down syndrome that grew out of research workshops. The article is an archive of that work, with workshop and performance photographs, fragments of process and commentary, and treats dancing together as a way of doing sociology.",
+   "description_zh": "Dancekin 是墨尔本的一个舞团，由有和没有唐氏综合征的舞者组成，源自一系列研究工作坊。文章是这项工作的档案，包含工作坊与演出照片、过程片段与评述，并把一起跳舞当作一种社会学实践。",
+   "idea_en": "Differences between bodies are what a group can compose with, not something to smooth out.",
+   "idea_zh": "身体之间的差异正是一个群体可以用来编创的材料，而不必被抹平。",
+   "method": "Integrated dance workshops and performances, read with Deleuze, Braidotti and Haraway and documented with the dancers.",
+   "method_zh": "融合舞蹈工作坊与演出，结合德勒兹、布拉伊多蒂与哈拉维的理论，并与舞者共同记录。",
+   "keywords": [
+    "Down syndrome",
+    "integrated dance",
+    "kin-making",
+    "disability arts",
+    "dance sociology"
+   ],
+   "source_url": "https://www.rmit.edu.au/research/impact/what-dance-ideas-do-you-like",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00168_1",
+    "doi": "10.1386/jdsp_00168_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices 18.2 (2026)",
+    "title": "Becoming Dancekin: Dance, Down syndrome and interdisciplinary worlding"
+   },
+   "images": [
+    "https://s7ap1.scene7.com/is/image/rmit/dancekin-1220x732?wid=800",
+    "https://s7ap1.scene7.com/is/image/rmit/dancekin-3-1220x732?wid=800"
+   ]
+  },
+  {
+   "id": "daniela-perazzo--political-somatics",
+   "creator_ids": [
+    "daniela-perazzo"
+   ],
+   "title": "Towards a political somatics",
+   "year": 2026,
+   "field": "social",
+   "sub": "collective",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-politics",
+    "intercorporeality"
+   ],
+   "kind": "paper",
+   "description": "A dance scholar and Charles O'Malley of the United Nations Development Programme look back on four years of conversation about what somatic practice could bring to international development. They write about policy, and also about how it feels to enter a dialogue between two fields.",
+   "description_zh": "一位舞蹈学者与联合国开发计划署的 Charles O'Malley 回顾四年的对话：身心修习能为国际发展工作带来什么。他们讨论政策，也写下进入两个领域之间的对话时身体的感受。",
+   "idea_en": "Changing a system also takes people who can sense what they carry into the room.",
+   "idea_zh": "改变一个系统，也需要人能察觉自己把什么带进了房间。",
+   "method": "Reflective dialogue between dance studies and systems thinking, drawing on Systemic and Family Constellations as a phenomenological method.",
+   "method_zh": "舞蹈研究与系统思维之间的反思性对话，并借用系统与家庭排列作为一种现象学方法。",
+   "keywords": [
+    "political somatics",
+    "international development",
+    "systems thinking",
+    "Constellations"
+   ],
+   "source_url": "https://doi.org/10.1386/jdsp_00169_1",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00169_1",
+    "doi": "10.1386/jdsp_00169_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices 18.2 (2026)",
+    "title": "Towards a political somatics: Exploring the intersections between embodied knowledge and international development practice"
+   }
+  },
+  {
+   "id": "elinor-rowlands--the-tarot-walk",
+   "creator_ids": [
+    "elinor-rowlands"
+   ],
+   "title": "The Tarot Walk",
+   "year": 2026,
+   "field": "methods",
+   "sub": "first-person",
+   "also": [
+    "movement",
+    "care"
+   ],
+   "modalities": [
+    "movement",
+    "touch",
+    "voice-sound"
+   ],
+   "lenses": [
+    "first-person",
+    "body-politics"
+   ],
+   "kind": "method",
+   "description": "A walk in which drawing Tarot cards steers where to go and what to notice, while walkers stim, make sound, move and write. Made with autistic and cross-modal artists, it treats repetition and failure as ways of knowing a place.",
+   "description_zh": "一种行走方法：抽取塔罗牌来决定去哪里、留意什么，行走者同时做自我刺激动作、发声、运动和书写。它与自闭症及跨感官艺术家共同发展，把重复与失败当作认识一个地方的方式。",
+   "idea_en": "Stimming, often treated as something to suppress, can be a method for sensing and composing.",
+   "idea_zh": "常被要求压抑的自我刺激动作，可以成为感知与创作的方法。",
+   "method": "Practice research from lived experience, combining walking, card drawing and improvisation with sound, movement and text.",
+   "method_zh": "基于亲身经验的实践型研究，把行走、抽牌与声音、动作、文字的即兴结合起来。",
+   "keywords": [
+    "stimming",
+    "autism",
+    "walking",
+    "Tarot",
+    "crip time",
+    "neurodivergent somatics"
+   ],
+   "source_url": "https://www.researchcatalogue.net/view/4016201/4016202",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00170_1",
+    "doi": "10.1386/jdsp_00170_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices 18.2 (2026)",
+    "title": "The Tarot Walk: Stimming, somatic poetics and collaboration"
+   }
+  },
+  {
+   "id": "vidmina-stasiulyte--sonic-textiles-somatic-listening",
+   "creator_ids": [
+    "vidmina-stasiulyte",
+    "charlotte-ostergaard",
+    "sally-e-dean"
+   ],
+   "title": "Sonic textiles and somatic listening",
+   "year": 2026,
+   "field": "somaesthetic",
+   "sub": "garments",
+   "also": [
+    "movement",
+    "methods"
+   ],
+   "modalities": [
+    "voice-sound",
+    "touch",
+    "movement"
+   ],
+   "lenses": [
+    "attunement",
+    "intercorporeality"
+   ],
+   "kind": "paper",
+   "description": "Four practitioners from fashion, music, costume and somatics spend three days wearing, moving with and listening to textiles that make sound. They compare how each field describes the same cloth, and arrive at sonic costume as a choreographic practice.",
+   "description_zh": "来自时装、音乐、戏服与身心学的四位实践者用三天时间穿着、舞动并聆听会发声的织物。他们比较各自领域如何描述同一块布，由此提出“声音戏服”这种编舞实践。",
+   "idea_en": "Listen to a garment with the whole body and it stops being a covering and becomes a partner.",
+   "idea_zh": "用整个身体去聆听一件衣物，它便不再是覆盖物，而成为伙伴。",
+   "method": "Three-day practice-based workshop with two linked activities, co-defining and co-ideating, recorded through discussion and notation; also with Kristin Norderval.",
+   "method_zh": "为期三天的实践工作坊，包含“共同定义”与“共同构想”两项相连的活动，以讨论和记谱记录；Kristin Norderval 亦为参与者。",
+   "keywords": [
+    "sonic fashion",
+    "somatic listening",
+    "costume",
+    "textiles",
+    "interdisciplinary workshop"
+   ],
+   "source_url": "https://doi.org/10.1386/jdsp_00171_1",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00171_1",
+    "doi": "10.1386/jdsp_00171_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices 18.2 (2026)",
+    "title": "Sonic textiles and somatic listening: Interdisciplinary frictions between fashion, music, costume and performance"
+   }
+  },
+  {
+   "id": "allison-tzaphira-stern--somatic-peacemaking",
+   "creator_ids": [
+    "allison-tzaphira-stern"
+   ],
+   "title": "(Im)possibilities of somatic peacemaking in occupied Jerusalem",
+   "year": 2026,
+   "field": "social",
+   "sub": "collective",
+   "also": [
+    "practices"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-politics",
+    "intercorporeality",
+    "first-person"
+   ],
+   "kind": "paper",
+   "description": "An Israeli dance activist reflects on a year of somatic movement classes for Palestinian women in East Jerusalem, led together with a Palestinian yoga instructor and ending in a joint session with Jewish-Israeli dancers. The studio gave temporary calm and closeness, which proved fragile against the violence outside.",
+   "description_zh": "一位以色列舞蹈行动者反思在东耶路撒冷为巴勒斯坦女性开设的一年身心动作课程。课程与一位巴勒斯坦瑜伽教师共同带领，最后与犹太裔以色列舞者进行了一次联合练习。工作室带来短暂的平静与亲近，但在外部暴力面前十分脆弱。",
+   "idea_en": "Attunement between bodies cannot settle a conflict; it can show what is missing and keep other futures imaginable.",
+   "idea_zh": "身体之间的调谐无法解决冲突，但能显出缺失之物，让别样的未来仍可想象。",
+   "method": "Reflexive first-person account grounded in feminist research ethics and anti-normalisation frameworks.",
+   "method_zh": "以女性主义研究伦理与反正常化框架为基础的第一人称反思。",
+   "keywords": [
+    "somatic movement",
+    "East Jerusalem",
+    "co-resistance",
+    "kinaesthetic empathy",
+    "feminist ethics"
+   ],
+   "source_url": "https://doi.org/10.1386/jdsp_00172_1",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00172_1",
+    "doi": "10.1386/jdsp_00172_1",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices 18.2 (2026)",
+    "title": "(Im)possibilities of somatic peacemaking in occupied Jerusalem: An Israeli dance activist’s reflexive perspective"
+   }
+  },
+  {
+   "id": "jenna-hubbard--the-moving-canvas-project",
+   "creator_ids": [
+    "jenna-hubbard",
+    "adele-keeley"
+   ],
+   "title": "The Moving Canvas Project",
+   "year": 2023,
+   "field": "movement",
+   "sub": "somatic-art",
+   "also": [
+    "somaesthetic"
+   ],
+   "modalities": [
+    "touch",
+    "movement",
+    "light-vision"
+   ],
+   "lenses": [
+    "movement-expression",
+    "touching-back"
+   ],
+   "kind": "performance",
+   "description": "Dancers in cream cotton jumpsuits draw on themselves and each other with marker pens while they improvise. The pressure of the nib comes through the cloth onto the skin, so choreography and costume are made in the same gesture; a documentary film and text followed in 2026.",
+   "description_zh": "舞者穿着米白色棉质连体服，一边即兴起舞，一边用马克笔在自己和彼此身上作画。笔尖的压力透过布料落在皮肤上，编舞与戏服在同一个动作中生成；2026 年又发表了纪录片与文字。",
+   "idea_en": "A drawn line can be felt before it is seen, so the dancer is at once pen, paper and mover.",
+   "idea_zh": "一条线可以先被感到、再被看见，于是舞者同时是笔、是纸，也是运动者。",
+   "method": "Participatory workshops with the adult community dance company Co-Evo, ending in a performance, followed by semi-structured interviews with the dancers.",
+   "method_zh": "与成人社区舞团 Co-Evo 进行参与式工作坊并以演出收尾，之后对舞者进行半结构化访谈。",
+   "keywords": [
+    "performance drawing",
+    "costume",
+    "improvisation",
+    "community dance",
+    "Co-Evo"
+   ],
+   "source_url": "https://research.aub.ac.uk/id/eprint/422",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1386/jdsp_00174_3",
+    "doi": "10.1386/jdsp_00174_3",
+    "arxiv": "",
+    "venue": "Journal of Dance & Somatic Practices 18.2 (2026)",
+    "title": "Interdisciplinary practice in moving and mark-making"
+   },
+   "images": [
+    "https://research.aub.ac.uk/422/3.haslightboxThumbnailVersion/Moving%20Canvas%20Project-30.jpg",
+    "https://research.aub.ac.uk/422/1.haslightboxThumbnailVersion/Moving%20Canvas%20Project-3.jpg"
+   ],
+   "video": {
+    "url": "https://vimeo.com/872876300"
+   }
+  },
+  {
+   "id": "adesola-akinleye--dancing-place",
+   "creator_ids": [
+    "adesola-akinleye",
+    "helen-kindred"
+   ],
+   "title": "Dancing Place: Scores of the City, Scores of the Shore",
+   "year": 2026,
+   "field": "methods",
+   "sub": "somatic-training",
+   "also": [
+    "movement",
+    "foundations"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "attunement",
+    "more-than-human",
+    "extended-body"
+   ],
+   "kind": "publication",
+   "description": "A book of movement scores for sensing where you are, made over six years of dancing in cities and on shores. The first part tells how it feels to be in and belong to a place; the second gives scores that readers can use.",
+   "description_zh": "一本用来感知“身在何处”的动作谱，来自六年间在城市与海岸的舞蹈实践。前半部分讲述身处并归属于一个地方的感受，后半部分给出读者可以使用的动作谱。",
+   "idea_en": "A place is something you do with your body, and a score is a tool for noticing it.",
+   "idea_zh": "地方是你用身体做出来的，而动作谱是察觉它的工具。",
+   "method": "Somatic movement inquiry with scores in the research project Concrete-Water-Flesh, written through dance ethnography, Black feminism and new materialism.",
+   "method_zh": "在研究项目 Concrete-Water-Flesh 中以动作谱进行身心探究，并以舞蹈民族志、黑人女性主义与新物质主义书写。",
+   "keywords": [
+    "movement scores",
+    "eco-somatics",
+    "site-specific dance",
+    "Black feminism",
+    "Concrete-Water-Flesh"
+   ],
+   "source_url": "https://www.intellectbooks.com/dancing-place",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://www.intellectbooks.com/dancing-place",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Intellect Books (2026)",
+    "title": "Dancing Place: Scores of the City, Scores of the Shore"
+   },
+   "images": [
+    "https://www.intellectbooks.com/assets/1a88c6c2/9781835951842-182805-800x600.jpg"
+   ]
+  },
+  {
+   "id": "elina-hytonen-ng--embodied-knowledge-of-the-lamenter",
+   "creator_ids": [
+    "elina-hytonen-ng"
+   ],
+   "title": "The Embodied Knowledge of the Lamenter",
+   "year": 2026,
+   "field": "practices",
+   "sub": "somatic-therapy",
+   "also": [
+    "foundations",
+    "social"
+   ],
+   "modalities": [
+    "voice-sound",
+    "breath",
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "Early research on laments studied the words and said little about the lamenter's body. This chapter listens to how present-day lamenters in Finland describe the physical experience, alongside the author's own experience of lamenting courses between 2018 and 2021.",
+   "description_zh": "早期的哭歌研究关注歌词，很少谈及哭唱者的身体。这一章倾听当代芬兰哭唱者如何描述这种身体经验，并结合作者在 2018 至 2021 年间参加哭歌课程的亲身体会。",
+   "idea_en": "Lamenting is a trained way of letting grief move through the whole body, not only a text about grief.",
+   "idea_zh": "哭歌是一种让悲伤流经整个身体的训练，而不只是关于悲伤的文字。",
+   "method": "Analysis of interviews with lamenters combined with autoethnography.",
+   "method_zh": "对哭唱者访谈的分析，结合自我民族志。",
+   "keywords": [
+    "lament",
+    "itkuvirsi",
+    "grief",
+    "voice",
+    "autoethnography",
+    "Finland"
+   ],
+   "source_url": "https://doi.org/10.23985/ses.2020.c3405",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.23985/ses.2020.c3405",
+    "doi": "10.23985/ses.2020.c3405",
+    "arxiv": "",
+    "venue": "Suomen etnomusikologisen seuran julkaisuja (2026)",
+    "title": "The Embodied Knowledge of the Lamenter"
+   }
+  },
+  {
+   "id": "ying-lan-sertori--movement-led-interior-futures",
+   "creator_ids": [
+    "ying-lan-sertori"
+   ],
+   "title": "Movement-Led Interior Futures",
+   "year": 2026,
+   "field": "methods",
+   "sub": "embodied-ideation",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "posture-balance"
+   ],
+   "lenses": [
+    "movement-expression",
+    "body-politics"
+   ],
+   "kind": "paper",
+   "description": "An essay that asks interior designers to begin with moving rather than with a survey drawing. Walking, reaching, leaning, circling and kneeling into a place become ways to decide if, how, where and when to design.",
+   "description_zh": "一篇文章，请室内设计师从运动开始，而不是从测绘图开始。行走、伸手、倾斜、绕圈、跪入一个地方，都成为判断是否设计、如何设计、在哪里以及何时设计的方式。",
+   "idea_en": "The body can ask a place whether it needs designing at all; a property plan cannot.",
+   "idea_zh": "身体可以询问一个地方究竟需不需要设计，产权图却做不到。",
+   "method": "Critical essay on colonial survey and title documents in Australia, answered with experiments in movement-led improvisation.",
+   "method_zh": "批判性地审视澳大利亚殖民时期的测绘与产权文件，并以动作主导的即兴实验作为回应。",
+   "keywords": [
+    "improvisation",
+    "interior design",
+    "decolonial design",
+    "land",
+    "design pedagogy"
+   ],
+   "source_url": "https://journal.idea-edu.com/index.php/home/article/view/627",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.37113/ij.v23i1.627",
+    "doi": "10.37113/ij.v23i1.627",
+    "arxiv": "",
+    "venue": "IDEA Journal 23.1 (2026)",
+    "title": "Movement-Led Interior Futures"
+   }
+  },
+  {
+   "id": "adan-coronado-toloba--metodo-schinca",
+   "creator_ids": [
+    "adan-coronado-toloba",
+    "liuba-gonzalez-cid"
+   ],
+   "title": "Movimiento y sentido en el método Schinca",
+   "year": 2026,
+   "field": "practices",
+   "sub": "movement-education",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "posture-balance",
+    "whole-soma"
+   ],
+   "lenses": [
+    "body-mind-unity",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "A close reading of the Schinca method, a Spanish system of bodily expression for the stage. It follows how 'conscious gymnastics' leads through a bridge exercise into improvisation, where organised movement starts to carry meaning.",
+   "description_zh": "对 Schinca 方法的细读，这是西班牙一套用于舞台的身体表现体系。文章追踪“有意识的体操”如何经由一个“桥梁练习”进入即兴，让有组织的动作开始承载意义。",
+   "idea_en": "Expression is not added to a trained body; it emerges when sensing and moving are given room to explore.",
+   "idea_zh": "表现力并不是加在受训身体上的东西，而是在感觉与动作获得探索空间时浮现出来。",
+   "method": "Theoretical and analytical study of the method's teaching sequence: conscious gymnastics, movement vocabulary, bridge exercise and guided improvisation.",
+   "method_zh": "对该方法教学序列的理论分析：有意识的体操、动作词汇、桥梁练习与引导式即兴。",
+   "keywords": [
+    "Marta Schinca",
+    "expresión corporal",
+    "gimnasia consciente",
+    "actor training",
+    "improvisation"
+   ],
+   "source_url": "https://www.resad.com/Acotaciones.new/index.php/ACT/article/view/1092",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.32621/acotaciones.2026.57.09",
+    "doi": "10.32621/acotaciones.2026.57.09",
+    "arxiv": "",
+    "venue": "Acotaciones 57 (2026)",
+    "title": "Movimiento y sentido en el método Schinca: una lectura pedagógica"
+   }
+  },
+  {
+   "id": "paula-ferreira-gonzalez--embodiment-of-an-ankle-exoskeleton",
+   "creator_ids": [
+    "paula-ferreira-gonzalez",
+    "pablo-lanillos"
+   ],
+   "title": "Assessing Embodiment of an Ankle Exoskeleton",
+   "year": 2026,
+   "field": "augmented",
+   "sub": "body-integration",
+   "also": [
+    "care",
+    "machines-xr"
+   ],
+   "modalities": [
+    "movement",
+    "muscle",
+    "extra-body"
+   ],
+   "lenses": [
+    "extended-body",
+    "touching-back"
+   ],
+   "kind": "paper",
+   "description": "People wear a robotic ankle that moves for them, helps them, resists them or lets them move alone, and the study asks when the step still feels like theirs. With assistance, the implicit sense of agency stayed close to that of self-made movement; when the robot resisted, people reported more agency than the implicit measure showed.",
+   "description_zh": "人们穿上一只机器踝关节，它会代替、协助或抵抗穿戴者的动作，或让人自行运动；研究追问：什么时候这一步仍然像是自己的。在协助模式下，内隐的能动感接近自主动作；而当机器抵抗时，人们自述的能动感高于内隐测量的结果。",
+   "idea_en": "A machine can help a body without taking the movement away, and what people say they feel may differ from what their timing shows.",
+   "idea_zh": "机器可以帮助身体而不夺走动作；而人们说出的感受，可能与他们的时间知觉所显示的不同。",
+   "method": "Four control modes on healthy participants, assessed with temporal binding, joint position matching and ratings of agency and body ownership.",
+   "method_zh": "让健康参与者体验四种控制模式，以时间绑定、关节位置匹配以及能动感与身体拥有感评分进行评估。",
+   "keywords": [
+    "exoskeleton",
+    "sense of agency",
+    "body ownership",
+    "temporal binding",
+    "wearable robotics"
+   ],
+   "source_url": "https://arxiv.org/abs/2612.45039",
+   "code_url": "",
+   "collections": [],
+   "exhibited": [],
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.45039",
+    "doi": "",
+    "arxiv": "2612.45039",
+    "venue": "arXiv (2026)",
+    "title": "Assessing Embodiment of an Ankle Exoskeleton: Can Wearable Robotic Assistance Preserve Agency?"
+   }
+  }
+ ],
+ "leads": [
+  {
+   "name": "Bowen & González — Repli, we fold (JDSP 18.2, Dec 2026)",
+   "why": "Artist pages on the hysteric figure, folding and the lived body; text and image only, abstract too thin to describe the work.",
+   "link": "https://doi.org/10.1386/jdsp_00167_1",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lisa Jean Moore — The Unknowable Body (Polity 2026)",
+   "why": "Sociologist's book on illness and the limits of knowing one's body; publisher page did not load, date varies between shops.",
+   "link": "https://www.politybooks.com/bookdetail?book_slug=the-unknowable-body--9781509570744",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Lossius, Andreasson, Andersson — Between Bodily Disruption and Immersion (Stress and Health 2026)",
+   "why": "Merleau-Pontian interviews with 20 women runners on stress; sport and health research more than design.",
+   "link": "https://doi.org/10.1002/smi.70253",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Bofylatos — Soil, Skin, Breath, Stone (INMATERIAL 11.22, Dec 2026)",
+   "why": "Introspective research through design with living materials; fits More than Human Inspire better.",
+   "link": "https://doi.org/10.46516/inmaterial.v11.386",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Kim & Na — Exteriorization of Bodily Action and Sensory Feedback in the Interactive Artwork 'Growth' (2026)",
+   "why": "Korean interactive artwork on bodily action and feedback; no abstract or media found.",
+   "link": "https://doi.org/10.34144/eds.46.14",
+   "found_via": "seed",
+   "status": "open"
+  },
+  {
+   "name": "Pistolas et al. — Dimensions of Experiencing a Turrell Skyspace (Empirical Studies of the Arts 2026)",
+   "why": "143 people compare a Skyspace and a garden on well-being and embodied experience; psychology of art.",
+   "link": "https://doi.org/10.1177/02762374261513105",
+   "found_via": "seed",
+   "status": "open"
+  }
+ ]
+}
