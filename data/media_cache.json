@@ -17919,5 +17919,78 @@
   "type": "arxiv",
   "error": "HTTPError: HTTP Error 429: Unknown Error",
   "unverified": true
+ },
+ "img:https://dansenshus-api.transforms.svdcdn.com/production/Host-2026/Foto-Tale-Hendnes-2026-76.jpg?w=1250&q=80&auto=format&fit=min&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1779187761&s=bd92745633495a117a8eb117f069c5f9": {
+  "url": "https://dansenshus-api.transforms.svdcdn.com/production/Host-2026/Foto-Tale-Hendnes-2026-76.jpg?w=1250&q=80&auto=format&fit=min&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1779187761&s=bd92745633495a117a8eb117f069c5f9",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/webp"
+ },
+ "doi:10.1080/2159676x.2026.2783718": {
+  "doi": "10.1080/2159676x.2026.2783718",
+  "ok": true,
+  "type": "doi",
+  "title": "Investigating embodied experiences of self-quantification in running: an epistemological and reflexive analysis of real-time self-explicitation and running interview methods",
+  "year": 2026,
+  "venue": "Qualitative Research in Sport, Exercise and Health",
+  "url": "https://doi.org/10.1080/2159676x.2026.2783718"
+ },
+ "doi:10.1177/16094069261522741": {
+  "doi": "10.1177/16094069261522741",
+  "ok": true,
+  "type": "doi",
+  "title": "Body Mapping of Sensed Vocalisations Among Pregnant Women: A Protocol for a Visual, Body-Based Qualitative Study",
+  "year": 2026,
+  "venue": "International Journal of Qualitative Methods",
+  "url": "https://doi.org/10.1177/16094069261522741"
+ },
+ "doi:10.26742/panggung.v4i36.5127": {
+  "doi": "10.26742/panggung.v4i36.5127",
+  "ok": true,
+  "type": "doi",
+  "title": "Body, Dance, and Identity: An Autoethnography of Dancing Experience in the Ngarot Tradition",
+  "year": 2026,
+  "venue": "Panggung",
+  "url": "https://doi.org/10.26742/panggung.v4i36.5127"
+ },
+ "doi:10.1080/02614367.2026.2784152": {
+  "doi": "10.1080/02614367.2026.2784152",
+  "ok": true,
+  "type": "doi",
+  "title": "Carrying fear: a career-long phenomenology of embodied navigational knowledge in expert tree climbing",
+  "year": 2026,
+  "venue": "Leisure Studies",
+  "url": "https://doi.org/10.1080/02614367.2026.2784152"
+ },
+ "doi:10.1038/s41746-026-03344-4": {
+  "doi": "10.1038/s41746-026-03344-4",
+  "ok": true,
+  "type": "doi",
+  "title": "Beyond language: embodiment, interpersonal synchrony, and multisensory interaction in AI-mediated psychotherapy",
+  "year": 2026,
+  "venue": "npj Digital Medicine",
+  "url": "https://doi.org/10.1038/s41746-026-03344-4"
+ },
+ "arxiv:2403.02972": {
+  "arxiv": "2403.02972",
+  "ok": true,
+  "type": "arxiv",
+  "error": "HTTPError: HTTP Error 429: Unknown Error",
+  "unverified": true
+ },
+ "img:https://inbetweentime.co.uk/wp-content/uploads/2026/05/breathe-2-1024x682.jpg": {
+  "url": "https://inbetweentime.co.uk/wp-content/uploads/2026/05/breathe-2-1024x682.jpg",
+  "ok": true,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ "doi:10.17323/3034-2031-2026-12-10-31": {
+  "doi": "10.17323/3034-2031-2026-12-10-31",
+  "ok": true,
+  "type": "doi",
+  "title": "SENSORY DIVERSITY AND DISABILITY ART: HOLDING THE UNTRANSLATABLE",
+  "year": 2026,
+  "venue": "HSE University Journal of Art &amp; Design",
+  "url": "https://doi.org/10.17323/3034-2031-2026-12-10-31"
  }
 }

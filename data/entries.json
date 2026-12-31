@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "taxonomy": {
   "fields": [
    {
@@ -11660,6 +11660,232 @@
    "work_count": 1
   },
   {
+   "id": "chollada-phinitduang",
+   "links": {},
+   "connected_to": [],
+   "name": "Chollada Phinitduang",
+   "kind": "person",
+   "role": "Dancer and choreographer",
+   "role_zh": "舞者、编舞",
+   "based": "Norway",
+   "based_zh": "挪威",
+   "bio": "Dancer and choreographer whose full-length work was developed through an Art Lab at Davvi, a centre for performing arts in northern Norway, and premiered at Dansens Hus, Oslo.",
+   "bio_zh": "舞者与编舞，其长篇作品始于挪威北部表演艺术中心 Davvi 的 Art Lab，并在奥斯陆 Dansens Hus 首演。",
+   "why": "Puts the tracking watch on a dancer and asks what speed does to a body.",
+   "why_zh": "把追踪手表戴在舞者身上，追问速度对身体做了什么。",
+   "disciplines": [
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "yuxi-jiang",
+   "links": {},
+   "connected_to": [],
+   "name": "Yuxi Jiang",
+   "kind": "person",
+   "role": "Performance artist-researcher",
+   "role_zh": "表演艺术研究者",
+   "based": "Madrid, ES",
+   "based_zh": "马德里，西班牙",
+   "bio": "Artist-researcher working with improvisation, autoethnography and database aesthetics; staged a performance from the study in Madrid in 2025.",
+   "bio_zh": "以即兴、自我民族志与数据库美学进行创作和研究，2025 年在马德里把研究搬上舞台。",
+   "why": "Treats the dancing body as a live archive that rewrites itself.",
+   "why_zh": "把舞动的身体看作会自我改写的活档案。",
+   "disciplines": [
+    "dance",
+    "art"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "milianie-lage-matos",
+   "links": {},
+   "connected_to": [],
+   "name": "Milianie Lage Matos",
+   "kind": "person",
+   "role": "Dancer, dance teacher and doctoral researcher, Federal University of Bahia",
+   "role_zh": "舞者、舞蹈教师，巴伊亚联邦大学博士研究者",
+   "based": "Salvador, BR",
+   "based_zh": "萨尔瓦多，巴西",
+   "bio": "Dance teacher and doctoral researcher in performing arts at the Federal University of Bahia, and guest researcher in philosophy at the University of the Basque Country.",
+   "bio_zh": "舞蹈教师，巴伊亚联邦大学表演艺术博士研究者，并在巴斯克大学哲学系访学。",
+   "why": "Carries Brazilian somatic-performative research into a dance with plants.",
+   "why_zh": "把巴西的身心—表演研究带入与植物共舞的实践。",
+   "disciplines": [
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "rodrigo-cordeiro",
+   "links": {},
+   "connected_to": [],
+   "name": "Rodrigo Cordeiro",
+   "kind": "person",
+   "role": "Artist, teacher and researcher",
+   "role_zh": "艺术家、教师与研究者",
+   "based": "Portugal and France",
+   "based_zh": "葡萄牙与法国",
+   "bio": "Artist and teacher who writes from first-hand teaching and performance experience in Portugal and France.",
+   "bio_zh": "艺术家与教师，以自己在葡萄牙和法国的教学与表演经验为写作材料。",
+   "why": "Makes listening with the whole body the starting point of art teaching.",
+   "why_zh": "把用整个身体聆听作为艺术教学的起点。",
+   "disciplines": [
+    "art",
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "matthieu-quidu",
+   "links": {},
+   "connected_to": [],
+   "name": "Matthieu Quidu",
+   "kind": "person",
+   "role": "Sociologist of sport, Université Lyon 1",
+   "role_zh": "里昂第一大学体育社会学研究者",
+   "based": "Lyon, FR",
+   "based_zh": "里昂，法国",
+   "bio": "Researcher at Université Lyon 1 who studies self-quantification in running with socio-phenomenological methods.",
+   "bio_zh": "里昂第一大学研究者，以社会现象学方法研究跑步中的自我量化。",
+   "why": "Works out how to describe the bond between a runner and a watch while the run is going on.",
+   "why_zh": "探索如何在跑步进行时，描述跑者与手表之间的关系。",
+   "disciplines": [
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "laura-zinsser",
+   "links": {},
+   "connected_to": [],
+   "name": "Laura A. Zinsser",
+   "kind": "person",
+   "role": "Midwifery researcher",
+   "role_zh": "助产学研究者",
+   "based": "Germany",
+   "based_zh": "德国",
+   "bio": "Researcher in midwifery research and education who studies how pregnant women experience their own voice.",
+   "bio_zh": "从事助产学研究与教育，研究孕妇如何体验自己的声音。",
+   "why": "Uses body maps to show where a sung vowel is felt in a pregnant body.",
+   "why_zh": "用身体地图呈现一个元音在怀孕的身体里被感受到的位置。",
+   "disciplines": [
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "isad",
+   "links": {},
+   "connected_to": [],
+   "name": "Isad",
+   "kind": "person",
+   "role": "Topeng dancer and researcher, Universitas Sebelas Maret",
+   "role_zh": "面具舞（Topeng）舞者，三一一大学研究者",
+   "based": "Surakarta, ID",
+   "based_zh": "梭罗，印度尼西亚",
+   "bio": "Dancer and researcher who performs Topeng, the masked dance of West Java, in the Ngarot tradition of Lelea village.",
+   "bio_zh": "舞者与研究者，在 Lelea 村的 Ngarot 传统中表演西爪哇面具舞 Topeng。",
+   "why": "Writes about a village dance from inside the dancing body.",
+   "why_zh": "从舞动的身体内部书写一种村落舞蹈。",
+   "disciplines": [
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "xiuxia-liu",
+   "links": {},
+   "connected_to": [],
+   "name": "Xiuxia Liu",
+   "kind": "person",
+   "role": "Researcher, Xiamen University",
+   "role_zh": "厦门大学研究者",
+   "based": "Xiamen, CN",
+   "based_zh": "厦门，中国",
+   "bio": "Researcher at Xiamen University who studies lived experience in adventure recreation.",
+   "bio_zh": "厦门大学研究者，研究户外探险活动中的亲身体验。",
+   "why": "Listens to what a climber learned from staying afraid.",
+   "why_zh": "倾听一位攀树者从持续的恐惧中学到了什么。",
+   "disciplines": [
+    "health"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "jiang-xu",
+   "links": {},
+   "connected_to": [],
+   "name": "Jiang Xu",
+   "kind": "person",
+   "role": "Design researcher, Tongji University",
+   "role_zh": "同济大学设计研究者",
+   "based": "Shanghai, CN",
+   "based_zh": "上海，中国",
+   "bio": "Design researcher at the College of Design and Innovation, Tongji University, working with Gang Sun and Jingyu Xu on the relation of bodies and artefacts.",
+   "bio_zh": "同济大学设计创意学院的设计研究者，与 Gang Sun、Jingyu Xu 等人合作研究身体与人造物的关系。",
+   "why": "Offers a phenomenological concept for things that become part of the body.",
+   "why_zh": "为成为身体一部分的物提出一个现象学概念。",
+   "disciplines": [
+    "design",
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "helen-cole",
+   "links": {
+    "site": "https://inbetweentime.co.uk/artists/helen-cole"
+   },
+   "connected_to": [],
+   "name": "Helen Cole",
+   "kind": "person",
+   "role": "Artist, producer and founder of In Between Time",
+   "role_zh": "艺术家、制作人，In Between Time 创办人",
+   "based": "Bristol, UK",
+   "based_zh": "布里斯托，英国",
+   "bio": "Artist and producer who leads In Between Time, a Bristol organisation for live art and performance.",
+   "bio_zh": "艺术家与制作人，主持布里斯托的现场艺术与表演机构 In Between Time。",
+   "why": "Gathers strangers' breath into a dance nobody sees.",
+   "why_zh": "把陌生人的呼吸汇成一场看不见的舞蹈。",
+   "disciplines": [
+    "art",
+    "dance"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
+   "id": "alexandra-volodina",
+   "links": {},
+   "connected_to": [],
+   "name": "Alexandra V. Volodina",
+   "kind": "person",
+   "role": "Philosopher, Institute of Philosophy, Russian Academy of Sciences",
+   "role_zh": "俄罗斯科学院哲学研究所哲学研究者",
+   "based": "Moscow, RU",
+   "based_zh": "莫斯科，俄罗斯",
+   "bio": "Philosopher who writes on contemporary art, perception and the politics of the senses.",
+   "bio_zh": "哲学研究者，写作涉及当代艺术、感知与感官的政治。",
+   "why": "Reads disability art as a practice of translating between senses without pretending they match.",
+   "why_zh": "把残障艺术读作一种感官之间的翻译，且不假装它们彼此等同。",
+   "disciplines": [
+    "philosophy"
+   ],
+   "discovered_via": "seed",
+   "work_count": 1
+  },
+  {
    "id": "shin-hanagata",
    "links": {
     "site": "https://www.shinhanagata.com/en"
@@ -15378,7 +15604,7 @@
    "why_zh": "在实验性的身体知觉科学与身体设计中表达亲身感受的方法之间架起桥梁。",
    "based_zh": "马德里，西班牙",
    "discovered_via": "laia-turmo-vidal",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "petra-gemeinboeck",
@@ -18833,7 +19059,7 @@
     "philosophy"
    ],
    "discovered_via": "seed",
-   "work_count": 1
+   "work_count": 2
   },
   {
    "id": "henrik-ehrsson",
@@ -21045,6 +21271,61 @@
    ]
   },
   {
+   "id": "marte-roel-lesur--beyond-language",
+   "creator_ids": [
+    "marte-roel-lesur",
+    "bigna-lenggenhager"
+   ],
+   "title": "Beyond Language: Embodiment in AI-Mediated Psychotherapy",
+   "year": 2026,
+   "field": "care",
+   "sub": "stress-mental-health",
+   "also": [
+    "machines-xr",
+    "social"
+   ],
+   "modalities": [
+    "whole-soma",
+    "voice-sound"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "care-healing"
+   ],
+   "kind": "paper",
+   "description": "Therapy chatbots work in text, but a session with a person also runs on posture, timing, voice and two bodies falling into step. The authors, two of whom have long studied how the sense of one's own body can shift, set out what should be tested before a machine is given any of these.",
+   "description_zh": "治疗聊天机器人以文字工作，而与人面对面的治疗还依赖姿态、时机、声音，以及两个身体逐渐合拍。作者中有两位长期研究身体自我感如何改变；文章列出，在把这些交给机器之前，应当先检验什么。",
+   "idea_en": "What a therapist does without noticing, with breath, pause and posture, becomes a design decision once a machine does it.",
+   "idea_zh": "治疗师在不经意间用呼吸、停顿与姿态所做的事，一旦由机器来做，就成了设计决定。",
+   "method": "Perspective article drawing on embodied cognition, predictive processing and interpersonal neuroscience to propose a research agenda.",
+   "method_zh": "观点文章，借助具身认知、预测加工与人际神经科学，提出一份研究议程。",
+   "keywords": [
+    "psychotherapy",
+    "AI chatbots",
+    "interpersonal synchrony",
+    "multisensory interaction",
+    "embodied cognition"
+   ],
+   "source_url": "https://www.nature.com/articles/s41746-026-03344-4",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1038/s41746-026-03344-4",
+    "doi": "10.1038/s41746-026-03344-4",
+    "arxiv": "",
+    "venue": "npj Digital Medicine (2026)",
+    "title": "Beyond language: embodiment, interpersonal synchrony, and multisensory interaction in AI-mediated psychotherapy"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "超越语言：AI 介导心理治疗中的具身性",
+   "disciplines": [
+    "hci",
+    "health",
+    "philosophy"
+   ]
+  },
+  {
    "id": "nathalie-s-fari--bodies-in-place",
    "creator_ids": [
     "nathalie-s-fari"
@@ -21267,6 +21548,57 @@
    ]
   },
   {
+   "id": "laura-zinsser--body-mapping-vocalisations",
+   "creator_ids": [
+    "laura-zinsser"
+   ],
+   "title": "Body Mapping of Sensed Vocalisations Among Pregnant Women",
+   "year": 2026,
+   "field": "intimate",
+   "sub": "feminist-body",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "voice-sound",
+    "intimate-body"
+   ],
+   "lenses": [
+    "first-person",
+    "attunement"
+   ],
+   "kind": "method",
+   "description": "In the last months of pregnancy, women hum and sing six sounds, from 'm' to 'u'. After each one they paint on a body map where and how they felt it, and talk about it as they paint. The paper is the plan for the study; results are still to come.",
+   "description_zh": "在孕期的最后几个月，女性哼唱六个音，从“m”到“u”。每唱完一个，她们就在身体地图上画出自己在哪里、如何感受到它，并边画边谈。这篇论文是研究方案，结果尚未发表。",
+   "idea_en": "A voice is also a touch from inside, and a map can hold what is hard to say about it.",
+   "idea_zh": "声音也是一种来自内部的触碰，而地图能留住那些难以言说的部分。",
+   "method": "Protocol for a qualitative study combining six toned sounds, painted body maps and narrative interviews, grounded in Merleau-Ponty's lived body.",
+   "method_zh": "一项质性研究的方案：结合六个发声、绘制身体地图与叙事访谈，以 Merleau-Ponty 的“活的身体”为基础。",
+   "keywords": [
+    "body mapping",
+    "toning",
+    "pregnancy",
+    "midwifery",
+    "Merleau-Ponty"
+   ],
+   "source_url": "https://doi.org/10.1177/16094069261522741",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1177/16094069261522741",
+    "doi": "10.1177/16094069261522741",
+    "arxiv": "",
+    "venue": "International Journal of Qualitative Methods 25 (2026)",
+    "title": "Body Mapping of Sensed Vocalisations Among Pregnant Women: A Protocol for a Visual, Body-Based Qualitative Study"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "孕妇所感发声的身体地图",
+   "disciplines": [
+    "health"
+   ]
+  },
+  {
    "id": "xueting-luo--body-rhythm-martial-roots",
    "creator_ids": [
     "xueting-luo"
@@ -21373,6 +21705,110 @@
    "disciplines": [
     "health",
     "philosophy"
+   ]
+  },
+  {
+   "id": "isad--dancing-ngarot",
+   "creator_ids": [
+    "isad"
+   ],
+   "title": "Body, Dance, and Identity: Dancing in the Ngarot Tradition",
+   "year": 2026,
+   "field": "practices",
+   "sub": "dance-improvisation",
+   "also": [
+    "movement",
+    "methods"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person",
+    "movement-expression"
+   ],
+   "kind": "paper",
+   "description": "A Topeng dancer writes about performing in Ngarot, a gathering in Lelea, West Java, that welcomes the planting season and brings in the village's young people. Learning the dance also meant learning bodily awareness, confidence and a sense of responsibility to those watching.",
+   "description_zh": "一位 Topeng 舞者写下自己在 Ngarot 中的演出经历。这是西爪哇 Lelea 村迎接播种季节、由村中年轻人参与的聚会。学会这支舞，也意味着学会身体的觉察、自信，以及对观看者的责任。",
+   "idea_en": "A traditional dance is kept alive in how a body feels while doing it, as much as in the steps.",
+   "idea_zh": "一种传统舞蹈的延续，既在舞步里，也在身体起舞时的感受里。",
+   "method": "Autoethnography based on personal reflection, field notes, participant observation, interviews and performance records.",
+   "method_zh": "自我民族志，材料包括个人反思、田野笔记、参与观察、访谈与演出记录。",
+   "keywords": [
+    "Topeng",
+    "Ngarot",
+    "West Java",
+    "autoethnography",
+    "agrarian ritual"
+   ],
+   "source_url": "https://jurnal.isbi.ac.id/index.php/panggung/article/view/5127",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.26742/panggung.v4i36.5127",
+    "doi": "10.26742/panggung.v4i36.5127",
+    "arxiv": "",
+    "venue": "Panggung 4(36), 2026",
+    "title": "Body, Dance, and Identity: An Autoethnography of Dancing Experience in the Ngarot Tradition"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "身体、舞蹈与身份：在 Ngarot 传统中起舞",
+   "disciplines": [
+    "dance"
+   ]
+  },
+  {
+   "id": "milianie-lage-matos--body-plant",
+   "creator_ids": [
+    "milianie-lage-matos"
+   ],
+   "title": "Body-Plant: Ecoperformance and Expansion of Consciousness",
+   "year": 2026,
+   "field": "machines-xr",
+   "sub": "more-than-human",
+   "also": [
+    "movement",
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma",
+    "movement"
+   ],
+   "lenses": [
+    "more-than-human",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "A Brazilian dancer thinks through the dancing body beside plants. The article joins Ciane Fernandes's Somatic-Performative Research with Michael Marder's plant philosophy and the thought of Indigenous leader Ailton Krenak, and questions the hierarchy that puts mind over body and people over forest.",
+   "description_zh": "一位巴西舞者在植物旁边，以舞动的身体思考。文章把 Ciane Fernandes 的“身心—表演研究”、Michael Marder 的植物哲学与原住民领袖 Ailton Krenak 的思想放在一起，质疑把心置于身体之上、把人置于森林之上的等级。",
+   "idea_en": "If plants think without a head, a dancer can also let knowing spread through the whole body.",
+   "idea_zh": "如果植物没有头也能思考，舞者也可以让“知道”遍布全身。",
+   "method": "Artistic practice as research, using Somatic-Performative Research, in dialogue with plant philosophy and Indigenous thought.",
+   "method_zh": "以艺术实践为研究，采用身心—表演研究方法，并与植物哲学和原住民思想对话。",
+   "keywords": [
+    "ecoperformance",
+    "Somatic-Performative Research",
+    "Ciane Fernandes",
+    "plant philosophy",
+    "Ailton Krenak"
+   ],
+   "source_url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24682",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24682",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Corpo-grafías 14(14), 2026",
+    "title": "Cuerpo-planta: ecoperformance y expansión de la conciencia"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "身体—植物：生态表演与意识的扩展",
+   "disciplines": [
+    "dance"
    ]
   },
   {
@@ -21695,6 +22131,57 @@
    "disciplines": [
     "engineering",
     "hci"
+   ]
+  },
+  {
+   "id": "xiuxia-liu--carrying-fear",
+   "creator_ids": [
+    "xiuxia-liu"
+   ],
+   "title": "Carrying Fear",
+   "year": 2026,
+   "field": "foundations",
+   "sub": "phenomenology",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "pain-interoception"
+   ],
+   "lenses": [
+    "first-person",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "One expert tree climber looks back on a whole career in the canopy. Fear never went away: it changed from an enemy into a companion that helps the climber judge branch, height and body.",
+   "description_zh": "一位资深攀树者回顾自己在树冠间的整个生涯。恐惧从未消失，只是从敌人变成了同伴，帮助攀登者判断树枝、高度与自己的身体。",
+   "idea_en": "Fear can be a skilled sense; a design that only tries to remove it may remove what the body knows.",
+   "idea_zh": "恐惧可以是一种熟练的感觉；只想消除它的设计，也可能一并消除身体所知道的东西。",
+   "method": "Interpretative phenomenological analysis of a single expert climber's retrospective account, read with Merleau-Ponty.",
+   "method_zh": "对一位资深攀树者的回顾性叙述进行解释现象学分析，并结合 Merleau-Ponty 解读。",
+   "keywords": [
+    "tree climbing",
+    "fear",
+    "tacit knowledge",
+    "interpretative phenomenological analysis",
+    "Merleau-Ponty"
+   ],
+   "source_url": "https://doi.org/10.1080/02614367.2026.2784152",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1080/02614367.2026.2784152",
+    "doi": "10.1080/02614367.2026.2784152",
+    "arxiv": "",
+    "venue": "Leisure Studies (2026)",
+    "title": "Carrying fear: a career-long phenomenology of embodied navigational knowledge in expert tree climbing"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "带着恐惧攀登",
+   "disciplines": [
+    "health"
    ]
   },
   {
@@ -27870,6 +28357,58 @@
    ]
   },
   {
+   "id": "rodrigo-cordeiro--radical-listening",
+   "creator_ids": [
+    "rodrigo-cordeiro"
+   ],
+   "title": "Radical Listening and Creative Unlearning",
+   "year": 2026,
+   "field": "methods",
+   "sub": "somatic-training",
+   "also": [
+    "social"
+   ],
+   "modalities": [
+    "voice-sound",
+    "whole-soma"
+   ],
+   "lenses": [
+    "attunement",
+    "intercorporeality"
+   ],
+   "kind": "paper",
+   "description": "An art teacher describes classes and performances in Portugal and France built on deep listening, collective improvisation and work between body and technology. Listening is treated as hospitality: making room for another person before answering.",
+   "description_zh": "一位艺术教师记述在葡萄牙与法国的课堂和演出，它们建立在深度聆听、集体即兴以及身体与技术的结合之上。聆听在这里是一种好客：在回应之前，先为他人腾出位置。",
+   "idea_en": "Before learning a new skill, a group can practise unlearning: staying with what it hears until habit loosens.",
+   "idea_zh": "在学习新技能之前，一个群体可以先练习“去学习”：停留在所听见的东西里，直到习惯松动。",
+   "method": "Autoethnographic account of teaching and performance that combines deep listening, collective improvisation and body-technology work.",
+   "method_zh": "对教学与表演的自我民族志记述，结合深度聆听、集体即兴与身体—技术实践。",
+   "keywords": [
+    "deep listening",
+    "unlearning",
+    "collective improvisation",
+    "decolonial pedagogy",
+    "autoethnography"
+   ],
+   "source_url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24669",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24669",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Corpo-grafías 14(14), 2026",
+    "title": "Escucha radical y desaprendizaje creativo: hacia una pedagogía artística interfónica y decolonial"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "激进聆听与创造性的“去学习”",
+   "disciplines": [
+    "art",
+    "dance"
+   ]
+  },
+  {
    "id": "romman-jahandideh--reading-a-remote-teammates-body",
    "creator_ids": [
     "romman-jahandideh"
@@ -27917,6 +28456,58 @@
    "title_zh": "读懂远程队友的身体",
    "disciplines": [
     "hci"
+   ]
+  },
+  {
+   "id": "matthieu-quidu--running-interviews",
+   "creator_ids": [
+    "matthieu-quidu"
+   ],
+   "title": "Real-Time Self-Explicitation and Running Interviews",
+   "year": 2026,
+   "field": "methods",
+   "sub": "first-person",
+   "also": [
+    "affect",
+    "movement"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person",
+    "body-data"
+   ],
+   "kind": "method",
+   "description": "Runners and watches grow so close that neither is easy to describe alone. The researchers try two methods: speaking one's experience aloud while running with and without the watch, and interviewing someone while running beside them. They then compare what each method lets people say.",
+   "description_zh": "跑者与手表彼此贴合得太紧，很难单独描述其中一方。研究者尝试了两种方法：在戴表与不戴表跑步时说出自己的体验，以及一边陪跑一边访谈；然后比较每种方法能让人说出什么。",
+   "idea_en": "Take the device off and run again: its absence shows what it had been doing to your attention.",
+   "idea_zh": "摘下设备再跑一次：它的缺席会显出它一直在如何影响你的注意力。",
+   "method": "Reflexive comparison of two in-motion methods drawn from socio-phenomenology and carnal sociology, including how the recording devices change the run.",
+   "method_zh": "对两种源自社会现象学与“肉身社会学”的动态方法做反思性比较，也讨论记录设备如何改变跑步本身。",
+   "keywords": [
+    "running",
+    "smartwatch",
+    "self-quantification",
+    "explicitation",
+    "carnal sociology"
+   ],
+   "source_url": "https://doi.org/10.1080/2159676X.2026.2783718",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.1080/2159676X.2026.2783718",
+    "doi": "10.1080/2159676x.2026.2783718",
+    "arxiv": "",
+    "venue": "Qualitative Research in Sport, Exercise and Health (2026)",
+    "title": "Investigating embodied experiences of self-quantification in running: an epistemological and reflexive analysis of real-time self-explicitation and running interview methods"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "实时自我阐明与跑步访谈",
+   "disciplines": [
+    "health"
    ]
   },
   {
@@ -28612,6 +29203,58 @@
    "title_zh": "感知并调节一口饮品的感觉：喉部热反馈",
    "disciplines": [
     "hci"
+   ]
+  },
+  {
+   "id": "alexandra-volodina--holding-the-untranslatable",
+   "creator_ids": [
+    "alexandra-volodina"
+   ],
+   "title": "Sensory Diversity and Disability Art: Holding the Untranslatable",
+   "year": 2026,
+   "field": "care",
+   "sub": "neuro-motor",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "new-senses",
+    "touch",
+    "voice-sound"
+   ],
+   "lenses": [
+    "body-politics",
+    "estrangement"
+   ],
+   "kind": "paper",
+   "description": "The essay follows multisensory art projects that carry a work from sight into sound, movement and touch. It argues that such translation should stay inexact, so that people with different senses share a space without their experiences being made the same.",
+   "description_zh": "文章讨论一些多感官艺术项目：它们把作品从视觉带入声音、动作与触觉。作者认为这种翻译应当保持不精确，让感官不同的人共享一个空间，而不必把各自的体验变成同一种。",
+   "idea_en": "Access can keep the gap between two senses open and make something of it, where a perfect copy would hide it.",
+   "idea_zh": "无障碍可以让两种感官之间的缝隙保持敞开，并从中生出东西；完美的复制只会把它掩盖。",
+   "method": "Philosophical essay using Haraway's situated knowledge and Sedgwick's reparative reading to discuss multisensory disability art.",
+   "method_zh": "哲学论文，以 Haraway 的情境知识与 Sedgwick 的修复式阅读讨论多感官残障艺术。",
+   "keywords": [
+    "disability art",
+    "sensory translation",
+    "multisensory",
+    "situated knowledge",
+    "reparative reading"
+   ],
+   "source_url": "https://jad.hse.ru/en/article/view/45088",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://doi.org/10.17323/3034-2031-2026-12-10-31",
+    "doi": "10.17323/3034-2031-2026-12-10-31",
+    "arxiv": "",
+    "venue": "HSE University Journal of Art & Design 12 (2026)",
+    "title": "Sensory Diversity and Disability Art: Holding the Untranslatable"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "感官多样性与残障艺术：保留不可译之物",
+   "disciplines": [
+    "philosophy"
    ]
   },
   {
@@ -31391,6 +32034,56 @@
    "title_zh": "穿过身体，越过屏幕：在混合现实的相遇中把我们画在一起",
    "disciplines": [
     "art",
+    "dance"
+   ]
+  },
+  {
+   "id": "chollada-phinitduang--to-be-a-body",
+   "creator_ids": [
+    "chollada-phinitduang"
+   ],
+   "title": "To Be a Body, Is to Be Tied to a Certain World",
+   "year": 2026,
+   "field": "movement",
+   "sub": "dance-tech",
+   "also": [
+    "affect"
+   ],
+   "modalities": [
+    "movement",
+    "voice-sound"
+   ],
+   "lenses": [
+    "body-data",
+    "movement-expression"
+   ],
+   "kind": "performance",
+   "description": "A solo dancer moves among tall translucent banners and puts on what look like fitness watches at wrist and ankle, so that each movement makes sound and the sound changes the next movement. Slow, meditative passages give way to fast repetition as the banners turn and carry projected video.",
+   "description_zh": "一位独舞者在高大的半透明布幅之间移动，并在手腕与脚踝戴上形似运动手表的设备：每个动作都会发出声音，声音又改变下一个动作。缓慢、冥想般的段落逐渐让位于快速的重复，布幅随之转动，映出影像。",
+   "idea_en": "A tracker can be turned from counting a body to answering it, and then the pull of speed becomes something you feel.",
+   "idea_zh": "追踪设备可以不再计数身体，而是回应身体；这时，速度的牵引便成了能被感受到的东西。",
+   "method": "Movement sensors worn on wrist and ankle drive live sound by Lars Andreas Nilssen, within a moving textile installation by Lawrence Malstaf and video by Aleksander Johan Andreassen.",
+   "method_zh": "佩戴在手腕与脚踝的动作传感器驱动 Lars Andreas Nilssen 的现场声音，舞台上是 Lawrence Malstaf 的活动织物装置与 Aleksander Johan Andreassen 的影像。",
+   "keywords": [
+    "wearable sensors",
+    "fitness tracking",
+    "slowness",
+    "dance",
+    "textile scenography"
+   ],
+   "source_url": "https://www.dansenshus.com/en/performances/to-be-a-body-is-to-be-tied-to-a-certain-world",
+   "code_url": "",
+   "exhibited": [
+    "Dansens Hus, Oslo 2026",
+    "Insomnia Festival, Tromsø 2026"
+   ],
+   "images": [
+    "https://dansenshus-api.transforms.svdcdn.com/production/Host-2026/Foto-Tale-Hendnes-2026-76.jpg?w=1250&q=80&auto=format&fit=min&crop=focalpoint&fp-x=0.5&fp-y=0.5&dm=1779187761&s=bd92745633495a117a8eb117f069c5f9"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "身为身体，就是系于某个世界",
+   "disciplines": [
     "dance"
    ]
   },
@@ -34445,6 +35138,58 @@
     "art",
     "dance",
     "hci"
+   ]
+  },
+  {
+   "id": "yuxi-jiang--i-move-therefore-i-remember",
+   "creator_ids": [
+    "yuxi-jiang"
+   ],
+   "title": "I Move Therefore I Remember",
+   "year": 2025,
+   "field": "movement",
+   "sub": "dance-tech",
+   "also": [
+    "methods"
+   ],
+   "modalities": [
+    "movement",
+    "whole-soma"
+   ],
+   "lenses": [
+    "first-person",
+    "movement-expression"
+   ],
+   "kind": "performance",
+   "description": "Thirty-two days of improvising alone, filmed and written up in body journals, become a live performance. The analysis is projected as a score in the form of code, the floor is mirror paper, layered folk-dance skirts serve as wearable datasets, and the audience reads the journal aloud.",
+   "description_zh": "三十二天的独自即兴，被拍摄并写成身体日记，最后变成一场现场演出：分析结果以代码形式的乐谱投影出来，地面铺着镜面纸，层叠的民间舞裙成为可穿的数据集，观众则朗读日记片段。",
+   "idea_en": "A body does not store the past; it finds its way back to it by moving, and arrives somewhere slightly different each time.",
+   "idea_zh": "身体并不储存过去；它通过动作重新找到过去，而每次抵达的地方都略有不同。",
+   "method": "A 32-day autoethnographic improvisation study, analysed thematically and staged as a 'body-database' shared between dancer, apparatus and audience.",
+   "method_zh": "为期 32 天的自我民族志即兴研究，经主题分析后，以舞者、装置与观众共享的“身体数据库”形式上演。",
+   "keywords": [
+    "body-database",
+    "improvisation",
+    "autoethnography",
+    "body journal",
+    "participatory performance"
+   ],
+   "source_url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24670",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://revistas.udistrital.edu.co/index.php/CORPO/article/view/24670",
+    "doi": "",
+    "arxiv": "",
+    "venue": "Corpo-grafías 14(14), 2026",
+    "title": "Me muevo, luego recuerdo: performar el cuerpo-base de datos como una interfaz en vivo"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "我动故我记得",
+   "disciplines": [
+    "art",
+    "dance"
    ]
   },
   {
@@ -38205,6 +38950,58 @@
    "disciplines": [
     "engineering",
     "hci"
+   ]
+  },
+  {
+   "id": "jiang-xu--bodioid",
+   "creator_ids": [
+    "jiang-xu"
+   ],
+   "title": "Bodioid",
+   "year": 2024,
+   "field": "augmented",
+   "sub": "transhuman-thought",
+   "also": [
+    "foundations"
+   ],
+   "modalities": [
+    "whole-soma",
+    "extra-body"
+   ],
+   "lenses": [
+    "extended-body",
+    "body-mind-unity"
+   ],
+   "kind": "paper",
+   "description": "A Shanghai design group proposes the word 'bodioid' for the unity that forms when a body and an artefact join while staying different. They follow tools, machines and cyborgs as three stages of that joining. A new article in Design Studies (volume 109) carries the idea over to wearables.",
+   "description_zh": "上海的一个设计研究团队提出“bodioid”一词，指身体与人造物在保持差异的同时结合而成的统一体。他们把工具、机器与赛博格看作这种结合的三个阶段。Design Studies 第 109 卷的新文章把这一概念用到可穿戴设备上。",
+   "idea_en": "An artefact can join the body in two ways: by extending it, or by mirroring it back to itself.",
+   "idea_zh": "人造物可以用两种方式加入身体：延伸它，或把它映照给它自己。",
+   "method": "Philosophical analysis based on phenomenology and technological mediation, naming two mechanisms, extension and mirroring.",
+   "method_zh": "基于现象学与技术中介理论的哲学分析，提出“延伸”与“镜映”两种机制。",
+   "keywords": [
+    "bodioid",
+    "phenomenology",
+    "technological mediation",
+    "cyborg",
+    "wearables"
+   ],
+   "source_url": "https://doi.org/10.1016/j.destud.2026.101462",
+   "code_url": "",
+   "exhibited": [],
+   "paper": {
+    "url": "https://arxiv.org/abs/2403.02972",
+    "doi": "",
+    "arxiv": "2403.02972",
+    "venue": "arXiv 2024",
+    "title": "Bodioid: philosophical reflections on the hybrid of bodies and artefacts towards post-human"
+   },
+   "video": {},
+   "images": [],
+   "title_zh": "Bodioid（类身体）",
+   "disciplines": [
+    "design",
+    "philosophy"
    ]
   },
   {
@@ -53281,6 +54078,58 @@
    "disciplines": [
     "hci",
     "health"
+   ]
+  },
+  {
+   "id": "helen-cole--breathe",
+   "creator_ids": [
+    "helen-cole"
+   ],
+   "title": "Breathe",
+   "year": 2015,
+   "field": "social",
+   "sub": "synchrony",
+   "also": [
+    "movement"
+   ],
+   "modalities": [
+    "breath",
+    "voice-sound",
+    "light-vision"
+   ],
+   "lenses": [
+    "intercorporeality",
+    "attunement"
+   ],
+   "kind": "artwork",
+   "description": "People dance alone in one-to-one sessions until they are out of breath, and only the sound is kept. In a dark space, visitors listen as these unseen dancers pant and move around them in pulsing light. A new version is being made for the reopening of Jacobs Wells Baths in Bristol in 2027.",
+   "description_zh": "人们在一对一的场次里独自跳舞，直到气喘吁吁，而留下来的只有声音。在黑暗的空间里，观众在脉动的灯光中，听见这些看不见的舞者在身边喘息、移动。新版本正为布里斯托 Jacobs Wells Baths 于 2027 年重新开放而制作。",
+   "idea_en": "Breath alone is enough to feel that another body is in the room.",
+   "idea_zh": "仅凭呼吸，就足以感到房间里有另一个身体。",
+   "method": "Recordings of breath and movement from trained and untrained dancers, layered in surround sound with light; produced with Alex Bradley.",
+   "method_zh": "录下受过训练与未受训练的舞者的呼吸与动作，以环绕声叠加并配合灯光；与 Alex Bradley 共同制作。",
+   "keywords": [
+    "breath",
+    "sound installation",
+    "ghost dance",
+    "one-to-one performance",
+    "exhaustion"
+   ],
+   "source_url": "https://inbetweentime.co.uk/project/breathe/",
+   "code_url": "",
+   "exhibited": [
+    "Venice International Performance Art Week 2016",
+    "In Between Time Festival, Bristol 2017"
+   ],
+   "images": [
+    "https://inbetweentime.co.uk/wp-content/uploads/2026/05/breathe-2-1024x682.jpg"
+   ],
+   "video": {},
+   "paper": {},
+   "title_zh": "呼吸（Breathe）",
+   "disciplines": [
+    "art",
+    "dance"
    ]
   },
   {
@@ -79083,6 +79932,29 @@
   }
  ],
  "updates": [
+  {
+   "id": "2026-12-31",
+   "date": "2026-12-31",
+   "title": "31 December 2026: a tracker that answers the dancer, a body as database, breath without bodies, fear carried up a tree",
+   "title_zh": "2026 年 12 月 31 日：会回应舞者的追踪手表、作为数据库的身体、看不见身体的呼吸，以及带上树的恐惧",
+   "summary": "Twelve new works. On stage and in the gallery: Chollada Phinitduang's dance with tracking watches, Yuxi Jiang's I Move Therefore I Remember, and Helen Cole's Breathe (2015), now being remade for Jacobs Wells Baths in Bristol. Methods: interviewing runners while they run, body maps of the sounds pregnant women sing, and radical listening as art teaching. Also a Topeng dancer's autoethnography, a Brazilian ecoperformance with plants, a career of fear in tree climbing, embodiment in AI psychotherapy, the concept of the bodioid, and disability art that keeps translation between the senses inexact.",
+   "summary_zh": "十二项新作品。舞台与展厅：Chollada Phinitduang 戴着追踪手表的舞蹈、Yuxi Jiang 的 I Move Therefore I Remember，以及 Helen Cole 的 Breathe（2015），它正为布里斯托的 Jacobs Wells Baths 重新制作。方法：在跑步中访谈跑者、为孕妇哼唱的声音绘制身体地图，以及把激进聆听作为艺术教学。此外还有一位 Topeng 舞者的自我民族志、巴西的植物生态表演、攀树生涯中的恐惧、AI 心理治疗中的具身性、“bodioid”概念，以及让感官之间的翻译保持不精确的残障艺术。",
+   "works": [
+    "marte-roel-lesur--beyond-language",
+    "laura-zinsser--body-mapping-vocalisations",
+    "isad--dancing-ngarot",
+    "milianie-lage-matos--body-plant",
+    "xiuxia-liu--carrying-fear",
+    "rodrigo-cordeiro--radical-listening",
+    "matthieu-quidu--running-interviews",
+    "alexandra-volodina--holding-the-untranslatable",
+    "chollada-phinitduang--to-be-a-body",
+    "yuxi-jiang--i-move-therefore-i-remember",
+    "jiang-xu--bodioid",
+    "helen-cole--breathe"
+   ],
+   "media": []
+  },
   {
    "id": "2026-12-30",
    "date": "2026-12-30",

@@ -19,6 +19,7 @@ alexander-refsum-jensenius | Alexander Refsum Jensenius | 1 works
 alexander-toet | Alexander Toet | 1 works
 alexandra-baybutt | Alexandra Baybutt | 1 works
 alexandra-teixeira-riggs | Alexandra Teixeira Riggs | 1 works
+alexandra-volodina | Alexandra V. Volodina | 1 works
 alexis-block | Alexis E. Block | 1 works
 alice-haynes | Alice Haynes | 2 works
 alice-vittoria | Alice Vittoria | 1 works
@@ -82,7 +83,7 @@ bernhard-maurer | Bernhard Maurer | 1 works
 bernhard-riecke | Bernhard E. Riecke | 1 works
 bessel-van-der-kolk | Bessel van der Kolk | 1 works
 bettina-nissen | Bettina Nissen | 1 works
-bigna-lenggenhager | Bigna Lenggenhager | 1 works
+bigna-lenggenhager | Bigna Lenggenhager | 2 works
 bilge-serdar | Bilge Serdar | 1 works
 bks-iyengar | B. K. S. Iyengar | 1 works
 bo-hong | Bo Hong | 1 works
@@ -115,6 +116,7 @@ cheng-man-ching | Cheng Man-ch'ing | 1 works
 chia-an-fan | Chia-An Fan | 1 works
 chinese-health-qigong-association | Chinese Health Qigong Association | 1 works
 chloe-diamond-lenow | Chloe Diamond-Lenow | 1 works
+chollada-phinitduang | Chollada Phinitduang | 1 works
 chris-elsden | Chris Elsden | 1 works
 chris-woebken | Chris Woebken | 1 works
 christian-boltanski | Christian Boltanski | 1 works
@@ -246,6 +248,7 @@ hans-moravec | Hans Moravec | 1 works
 harshadha-balasubramanian | Harshadha Balasubramanian | 1 works
 hee-ran-lee | Hee-Ran Lee | 1 works
 heidi-biggs | Heidi R. Biggs | 1 works
+helen-cole | Helen Cole | 1 works
 helen-kindred | Helen Kindred | 1 works
 helen-payne | Helen Payne | 1 works
 helena-qing-huang | Helena Qing Huang | 1 works
@@ -279,6 +282,7 @@ interaxon | InteraXon | 1 works
 irene-kaklopoulou | Irene Kaklopoulou | 1 works
 iris-marion-young | Iris Marion Young | 1 works
 irmgard-bartenieff | Irmgard Bartenieff | 2 works
+isad | Isad | 1 works
 j-c-r-licklider | J. C. R. Licklider | 1 works
 j-smeltzer | J. Smeltzer | 1 works
 jack-reynolds | Jack Reynolds | 1 works
@@ -305,6 +309,7 @@ jeremy-frey | Jérémy Frey | 2 works
 jerome-bel | Jérôme Bel | 1 works
 jiabao-li | Jiabao Li | 6 works
 jiage-yin | Jiage Yin | 1 works
+jiang-xu | Jiang Xu | 1 works
 jiaxin-he | Jiaxin He | 1 works
 jiayi-shen | Jiayi Shen | 1 works
 jin-moen | Jin Moen | 2 works
@@ -388,6 +393,7 @@ lancel-maat | Lancel & Maat | 2 works
 laura-devendorf | Laura Devendorf | 1 works
 laura-forlano | Laura Forlano | 1 works
 laura-mojica | Laura Mojica | 1 works
+laura-zinsser | Laura A. Zinsser | 1 works
 laurah-klepinger | Laurah E. Klepinger | 1 works
 laurence-kirmayer | Laurence J. Kirmayer | 1 works
 lee-bul | Lee Bul | 1 works
@@ -453,7 +459,7 @@ marlot-meyer | Marlot Meyer | 1 works
 marshmallow-laser-feast | Marshmallow Laser Feast | 3 works
 marta-matamala-gomez | Marta Matamala-Gomez | 1 works
 marta-pyvovarenko | Marta Pyvovarenko | 1 works
-marte-roel-lesur | Marte Roel Lesur | 1 works
+marte-roel-lesur | Marte Roel Lesur | 2 works
 martijn-ten-bhomer | Martijn ten Bhömer | 1 works
 martin-hachet | Martin Hachet | 1 works
 martin-jonsson | Martin Jonsson | 3 works
@@ -467,6 +473,7 @@ mat-dalgleish | Mat Dalgleish | 1 works
 matthew-botvinick | Matthew Botvinick | 1 works
 matthew-willsey | Matthew S. Willsey | 1 works
 matthias-oostrik | Matthias Oostrik | 3 works
+matthieu-quidu | Matthieu Quidu | 1 works
 maurice-merleau-ponty | Maurice Merleau-Ponty | 2 works
 max-more | Max More | 1 works
 max-rheiner | Max Rheiner | 1 works
@@ -491,6 +498,7 @@ michi-kanda | Michi Kanda | 1 works
 miet-warlop | Miet Warlop | 1 works
 mikko-salminen | Mikko Salminen | 1 works
 miles-greenberg | Miles Greenberg | 1 works
+milianie-lage-matos | Milianie Lage Matos | 1 works
 milica-zec | Milica Zec | 1 works
 min-tanaka | Min Tanaka | 1 works
 minghong-zhang | Minghong Zhang | 1 works
@@ -615,6 +623,7 @@ robert-gaunt | Robert A. Gaunt | 3 works
 robert-stock | Robert Stock | 1 works
 robin-bekrater-bodmann | Robin Bekrater-Bodmann | 1 works
 robin-heron | Robin Héron | 1 works
+rodrigo-cordeiro | Rodrigo Cordeiro | 1 works
 rohit-khot | Rohit Ashok Khot | 5 works
 romain-nith | Romain Nith | 5 works
 romman-jahandideh | Romman Jahandideh | 1 works
@@ -761,6 +770,7 @@ xinglin-sun | Xinglin Sun | 2 works
 xinyi-angela-zhao | Xinyi Angela Zhao | 1 works
 xinyi-huang | Xinyi Huang | 1 works
 xinyi-li | Xinyi Li | 1 works
+xiuxia-liu | Xiuxia Liu | 1 works
 xueting-luo | Xueting Luo | 1 works
 yalin-wang | Yalin Wang | 2 works
 yang-chengfu | Yang Chengfu | 1 works
@@ -792,6 +802,7 @@ yun-ho | Yun Ho | 1 works
 yunsun-shim | Yunsun Shim | 1 works
 yusuke-kawashima | Yusuke Kawashima | 1 works
 yuting-xue | Yuting Xue | 1 works
+yuxi-jiang | Yuxi Jiang | 1 works
 yves-candau | Yves Candau | 2 works
 zeami-motokiyo | Zeami Motokiyo | 1 works
 zhao-zhao | Zhao Zhao | 1 works

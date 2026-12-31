@@ -1952,6 +1952,78 @@
   "batch": "latest-2026-12j"
  },
  {
+  "name": "Brandalise — Postcarding: Embodied modes of design inquiry (Design Studies 109, 2027)",
+  "why": "Postcards as an embodied mode of design inquiry; abstract not readable, bodily angle unverified.",
+  "link": "https://doi.org/10.1016/j.destud.2026.101460",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Panton — The Interdependent Body: Yoga, Aging, and Collective Care (Critical Yoga Studies 10.1, Dec 2026)",
+  "why": "Strong fit for practices and ageing; eScholarship blocks automated reading and no abstract is indexed. Same issue: Musial & Griggs, What is Critical Yoga Studies? (10.5070/i9.71186).",
+  "link": "https://doi.org/10.5070/i9.68390",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Birgönül — ÖTEKİ installation (Iconarp 14.2, Dec 2026)",
+  "why": "Reflective, motion-lit modular installation on otherness, Istanbul; article uses design documentation only, no visitor experience.",
+  "link": "https://doi.org/10.15320/iconarp.2026.386",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Mavromatis — Tango-Gestalt Operational Model, TANGOM (SSRN, 2026)",
+  "why": "Links Argentine tango with Gestalt relational processes; untested hypothesis preprint.",
+  "link": "https://doi.org/10.2139/ssrn.7832299",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Horlacher — The Embodiment of Piano Phase (Music Theory Spectrum, Dec 2026)",
+  "why": "Kinesthetic analysis of De Keersmaeker's Fase; music theory. Consider adding Fase (1982) itself.",
+  "link": "https://doi.org/10.1093/mts/mtag064",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Sivić — As minimal as it gets: the essentially embodied self (Horizon 14.2)",
+  "why": "Merleau-Pontian argument that the minimal self is bodily; philosophy of mind, publication date in the record is inconsistent.",
+  "link": "https://doi.org/10.21638/2226-5260-2026-14-2-448-473",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Gürlesin — Sound, Breath, and Relational Being (Worldviews 30.3, Nov 2026)",
+  "why": "Listening and breath in Rumi's Mathnawi through Konuk's commentary; textual more than practised.",
+  "link": "https://doi.org/10.1163/15685357-bja10009",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Didonet — Glosario Especulativo de Movimientos Vegetales (Corpo-grafías 14, 2026)",
+  "why": "Glossary of movements from studying leaves; fits More than Human Inspire as well.",
+  "link": "https://doi.org/10.14483/25909398.25415",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
+  "name": "Alokla, Russell, Sharbafi, Seyfarth — Feldenkrais-based movement intervention (Sports Biomechanics, 2026)",
+  "why": "Neuromuscular changes after a Feldenkrais lesson; abstract not indexed.",
+  "link": "https://doi.org/10.1080/14763141.2026.2686357",
+  "found_via": "seed",
+  "status": "open",
+  "batch": "latest-2026-12k"
+ },
+ {
   "name": "Nina Davies — Image Syncers (2025; Prix Ars Electronica 2026 Interactive Art + Honorary Mention)",
   "why": "Dancers reproduce AI-generated movement by hand; first shown 2025 (Future Gallery, Western Front 2026), so outside the date window. Strong dance-tech candidate.",
   "link": "https://archive.aec.at/prix/319490/",
